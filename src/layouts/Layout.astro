@@ -13,9 +13,10 @@ interface Props {
 	type?: 'website' | 'article';
 	image?: string;
 	publishedDate?: Date;
+	noindex?: boolean;
 }
 
-const { title, description, type, image, publishedDate } = Astro.props;
+const { title, description, type, image, publishedDate, noindex = false } = Astro.props;
 const currentPath = Astro.url.pathname;
 ---
 
@@ -23,13 +24,18 @@ const currentPath = Astro.url.pathname;
 	<head>
 		<meta charset="utf-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<meta name="theme-color" content="#1B365D" />
 		<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
-		<Seo title={title} description={description} type={type} image={image} publishedDate={publishedDate} />
+		<link rel="alternate icon" href="/favicon.ico" />
+		<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+		<Seo title={title} description={description} type={type} image={image} publishedDate={publishedDate} noindex={noindex} />
 		<script type="application/ld+json" is:inline set:html={JSON.stringify({
 			'@context': 'https://schema.org',
 			'@type': 'LegalService',
 			name: 'MAAW LAW',
 			url: 'https://www.maawlaw.com',
+			logo: 'https://www.maawlaw.com/favicon.svg',
+			image: 'https://www.maawlaw.com/downloads/mark-warner_color.jpg',
 			description: 'Boutique international business and regulatory law firm advising on international competition, foreign investment, and international trade.',
 			address: [
 				{ '@type': 'PostalAddress', addressLocality: 'Toronto', addressRegion: 'ON', addressCountry: 'CA' },
@@ -37,6 +43,12 @@ const currentPath = Astro.url.pathname;
 			],
 			telephone: '+1.416.274.5957',
 			email: 'info@maawlaw.com',
+			sameAs: [
+				'https://twitter.com/maawlaw',
+				'https://ca.linkedin.com/pub/mark-warner/56/84/14a',
+				'https://flip.it/0B14E'
+			],
+			priceRange: '$$$$'
 		})} />
 	</head>
 	<body class="bg-base-100 text-base-content min-h-screen flex flex-col overflow-x-hidden selection:bg-accent/20 selection:text-primary">

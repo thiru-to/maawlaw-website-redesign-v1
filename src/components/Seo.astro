@@ -5,34 +5,52 @@ interface Props {
 	type?: 'website' | 'article';
 	image?: string;
 	publishedDate?: Date;
+	noindex?: boolean;
 }
 
-const { title, description, type = 'website', image, publishedDate } = Astro.props;
+const { title, description, type = 'website', image, publishedDate, noindex = false } = Astro.props;
 
 const siteName = 'MAAW LAW';
 const tagline = 'International Business and Regulatory Law';
-const fullTitle = title === siteName ? `${siteName} | ${tagline}` : `${title} | ${siteName}`;
+const cleanTitle = title.trim();
+
+let fullTitle = cleanTitle;
+if (cleanTitle === siteName || cleanTitle === `${siteName} | ${tagline}`) {
+	fullTitle = `${siteName} | ${tagline}`;
+} else if (cleanTitle.toLowerCase().endsWith(`| ${siteName.toLowerCase()}`)) {
+	fullTitle = cleanTitle;
+} else {
+	fullTitle = `${cleanTitle} | ${siteName}`;
+}
+
 const pathname = Astro.url.pathname === '/' || Astro.url.pathname.endsWith('/')
 	? Astro.url.pathname
 	: `${Astro.url.pathname}/`;
 const canonicalUrl = new URL(pathname, Astro.site);
-const ogImageUrl = image ? new URL(image, Astro.site) : undefined;
+const ogImageUrl = image 
+	? new URL(image, Astro.site) 
+	: new URL('/downloads/mark-warner_color.jpg', Astro.site);
 ---
 
 <title>{fullTitle}</title>
 <meta name="description" content={description} />
 <link rel="canonical" href={canonicalUrl} />
+<meta name="robots" content={noindex ? 'noindex, nofollow' : 'index, follow'} />
 
 <meta property="og:type" content={type} />
+<meta property="og:locale" content="en_US" />
 <meta property="og:title" content={fullTitle} />
 <meta property="og:description" content={description} />
 <meta property="og:url" content={canonicalUrl} />
 <meta property="og:site_name" content={siteName} />
-{ogImageUrl && <meta property="og:image" content={ogImageUrl} />}
+<meta property="og:image" content={ogImageUrl} />
 
-<meta name="twitter:card" content={ogImageUrl ? 'summary_large_image' : 'summary'} />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:site" content="@maawlaw" />
+<meta name="twitter:creator" content="@maawlaw" />
 <meta name="twitter:title" content={fullTitle} />
 <meta name="twitter:description" content={description} />
-{ogImageUrl && <meta name="twitter:image" content={ogImageUrl} />}
+<meta name="twitter:image" content={ogImageUrl} />
 
 {publishedDate && <meta property="article:published_time" content={publishedDate.toISOString()} />}
+
