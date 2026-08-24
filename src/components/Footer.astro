@@ -8,45 +8,15 @@ const year = new Date().getFullYear();
 
 <footer class="bg-neutral text-white border-t border-slate-700/80">
 	<div class="site-shell py-12 md:py-16">
-		<div class="grid gap-10 md:grid-cols-3 md:gap-12">
-		<div class="grid gap-10 md:grid-cols-4">
+		<div class="grid gap-10 sm:grid-cols-2 md:grid-cols-4 md:gap-8 lg:gap-12 items-start">
 			<!-- Brand Column -->
 			<div class="space-y-4">
 				<a href="/" class="text-white inline-flex transition-opacity hover:opacity-90" aria-label="MAAW LAW home">
-					<Logo class="h-8 w-auto text-white" />
+					<Logo class="h-10 w-auto text-white" />
 				</a>
 				<p class="text-xs text-slate-200 leading-relaxed max-w-sm">
 					International Business and Regulatory Law boutique in Toronto, Canada and New York, NY.
 				</p>
-				<div class="flex gap-3 pt-1">
-					<a
-						href="https://twitter.com/maawlaw"
-						target="_blank"
-						rel="noopener noreferrer"
-						class="flex h-8 w-8 items-center justify-center rounded-sm bg-white/15 text-white hover:bg-primary transition-colors"
-						aria-label="Twitter / X @maawlaw"
-					>
-						<Icon name="lucide:twitter" class="h-4 w-4 text-white" />
-					</a>
-					<a
-						href="https://ca.linkedin.com/pub/mark-warner/56/84/14a"
-						target="_blank"
-						rel="noopener noreferrer"
-						class="flex h-8 w-8 items-center justify-center rounded-sm bg-white/15 text-white hover:bg-primary transition-colors"
-						aria-label="Mark Warner on LinkedIn"
-					>
-						<Icon name="lucide:linkedin" class="h-4 w-4 text-white" />
-					</a>
-					<a
-						href="https://flip.it/0B14E"
-						target="_blank"
-						rel="noopener noreferrer"
-						class="flex h-8 w-8 items-center justify-center rounded-sm bg-white/15 text-white hover:bg-primary transition-colors"
-						aria-label="Mark Warner on Flipboard"
-					>
-						<Icon name="lucide:rss" class="h-4 w-4 text-white" />
-					</a>
-				</div>
 			</div>
 
 			<!-- Contact Column -->
@@ -90,10 +60,9 @@ const year = new Date().getFullYear();
 				</nav>
 			</div>
 
-			<!-- Social Column -->
-			<div class="space-y-3 md:justify-self-end">
-				<h2 class="text-white text-xs font-bold tracking-widest uppercase md:text-right">Follow Us</h2>
-				<div class="flex gap-3 md:justify-end">
+			<!-- Social Column (Right-aligned, top-aligned with section titles) -->
+			<div class="flex md:justify-end items-start">
+				<div class="flex gap-3">
 					<a
 						href="https://twitter.com/maawlaw"
 						target="_blank"
@@ -134,8 +103,3 @@ const year = new Date().getFullYear();
 		</div>
 	</div>
 </footer>
-
-
-
-
-
