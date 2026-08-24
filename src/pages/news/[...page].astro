@@ -21,7 +21,7 @@ const { page } = Astro.props;
 	<Hero variant="static" title="News" kicker="Commentary" images={[heroImage]} alts={['Classical stone columns']} />
 
 	<section class="site-shell py-16 md:py-20">
-		<div class="mx-auto max-w-3xl">
+		<div class="mx-auto w-full max-w-7xl">
 			{
 				page.data.map((article) => (
 					<ArticleCard

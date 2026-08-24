@@ -98,8 +98,8 @@
 
 	@media (min-width: 90rem) {
 		.site-shell {
-			/* Tailwind has no built-in 8xl token; 90rem is our large-screen shell. */
-			max-width: 90rem;
+			/* Tailwind's 7xl token is 80rem; use it for large-screen shells. */
+			max-width: 80rem;
 			padding-inline: 2rem;
 		}
 	}

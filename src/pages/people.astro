@@ -29,7 +29,7 @@ const personJsonLd = {
 	<Hero variant="static" title="People" titleAs="p" kicker="The principal" images={[heroImage]} alts={['New York City skyline at sunset']} />
 
 	<section class="site-shell py-16 text-center md:py-20">
-		<div class="mx-auto max-w-3xl">
+		<div class="mx-auto w-full max-w-7xl">
 			<Image src={markWarnerPhoto} alt={name} widths={[192, 384]} sizes="192px" class="border-base-300 mx-auto mb-6 aspect-[11/14] w-48 rounded-sm border object-cover shadow-sm" />
 			<h1 class="font-serif text-3xl font-bold">{name}</h1>
 			{title && <p class="text-accent mb-6 text-sm font-semibold tracking-[0.18em] uppercase">{title}</p>}
@@ -66,7 +66,7 @@ const personJsonLd = {
 
 	<section class="bg-base-200/60 border-base-300 border-t">
 		<div class="site-shell py-16 md:py-20">
-			<div class="mx-auto max-w-3xl">
+			<div class="mx-auto w-full max-w-7xl">
 				<Accordion sections={sections} />
 			</div>
 		</div>

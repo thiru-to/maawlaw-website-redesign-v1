@@ -37,7 +37,7 @@ const articleJsonLd = {
 <Layout title={title} description={excerpt} type="article" publishedDate={date}>
 	<script type="application/ld+json" is:inline set:html={JSON.stringify(articleJsonLd)} />
 	<article class="site-shell py-16 md:py-20">
-		<div class="mx-auto max-w-2xl">
+		<div class="mx-auto w-full max-w-7xl">
 			<div class="mb-4 flex items-center gap-3 text-xs">
 				<TagBadge label={category} />
 				<time datetime={isoDate} class="text-base-content/60">{displayDate}</time>
