@@ -1,0 +1,9 @@
+allowBuilds:
+  esbuild: set this to true or false
+  workerd: set this to true or false
+minimumReleaseAgeExclude:
+  - '@astrojs/cloudflare@14.2.4'
+  - '@astrojs/markdown-satteri@0.3.8'
+  - '@iconify-json/lucide@1.2.126'
+  - astro@7.2.5
+  - daisyui@5.7.22

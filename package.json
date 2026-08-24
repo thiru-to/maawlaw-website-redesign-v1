@@ -23,6 +23,7 @@
     "@tailwindcss/vite": "^4.3.3",
     "astro": "^7.2.5",
     "astro-icon": "^1.2.0",
+    "cloudflare": "^7.1.0",
     "daisyui": "^5.7.22",
     "tailwindcss": "^4.3.3"
   },
