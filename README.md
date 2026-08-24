@@ -1,43 +1,44 @@
-# Astro Starter Kit: Minimal
+# MAAW LAW
+
+Website for [MAAW LAW](https://www.maawlaw.com), a boutique international business and regulatory law firm in Toronto and New York.
+
+Built with [Astro](https://astro.build), Tailwind CSS, and daisyUI. Deployed to Cloudflare.
+
+## Local development
+
+Requires Node 22.12 or newer.
 
 ```sh
-bun create astro@latest -- --template minimal
+bun install
+bun astro dev --background
 ```
 
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
+The site is served at `http://localhost:4321`.
 
-## 🚀 Project Structure
+| Command | Action |
+| --- | --- |
+| `bun astro dev` | Start the development server |
+| `bun astro dev --background` | Start the server as a background process |
+| `bun astro dev stop` | Stop the background server |
+| `bun astro check` | Type-check the project |
+| `bun run build` | Production build to `./dist/` |
+| `bun run preview` | Preview the production build |
+| `bun run deploy` | Build and deploy with Wrangler |
 
-Inside of your Astro project, you'll see the following folders and files:
+## Project structure
 
 ```text
-/
-├── public/
-├── src/
-│   └── pages/
-│       └── index.astro
-└── package.json
+src/
+├── assets/images/   Brand, hero, and people photography
+├── components/      Shared UI
+├── content/         Articles, about, people, and services
+├── data/            Navigation
+├── layouts/         Page shell
+└── pages/           Routes
 ```
 
-Astro looks for `.astro` or `.md` files in the `src/pages/` directory. Each page is exposed as a route based on its file name.
+Hero photographs are 16:9 WebP files. Re-encode replacements with:
 
-There's nothing special about `src/components/`, but that's where we like to put any Astro/React/Vue/Svelte/Preact components.
-
-Any static assets, like images, can be placed in the `public/` directory.
-
-## 🧞 Commands
-
-All commands are run from the root of the project, from a terminal:
-
-| Command                   | Action                                           |
-| :------------------------ | :----------------------------------------------- |
-| `bun install`             | Installs dependencies                            |
-| `bun dev`             | Starts local dev server at `localhost:4321`      |
-| `bun build`           | Build your production site to `./dist/`          |
-| `bun preview`         | Preview your build locally, before deploying     |
-| `bun astro ...`       | Run CLI commands like `astro add`, `astro check` |
-| `bun astro -- --help` | Get help using the Astro CLI                     |
-
-## 👀 Want to learn more?
-
-Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+```sh
+bun scripts/optimize-heroes.mjs
+```

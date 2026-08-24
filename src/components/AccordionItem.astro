@@ -1,0 +1,74 @@
+---
+interface Entry {
+	org: string;
+	dates?: string;
+	description?: string;
+	url?: string;
+}
+
+interface Group {
+	label: string;
+	items: string[];
+}
+
+interface Props {
+	id: string;
+	title: string;
+	kind: 'list' | 'grouped-list' | 'timeline' | 'text';
+	paragraphs?: string[];
+	items?: string[];
+	groups?: Group[];
+	entries?: Entry[];
+	open?: boolean;
+}
+
+const { id, title, kind, paragraphs, items, groups, entries, open = false } = Astro.props;
+---
+
+<details id={id} class="collapse-arrow bg-base-100 border-base-300 collapse border" open={open}>
+	<summary class="collapse-title min-h-11 text-base font-semibold tracking-wide uppercase md:text-lg">
+		{title}
+	</summary>
+	<div class="collapse-content">
+		<div class="prose-sm max-w-none space-y-4 pb-2 text-sm leading-relaxed md:text-base">
+			{kind === 'text' && paragraphs?.map((p) => <p>{p}</p>)}
+
+			{kind === 'list' && items && (
+				<ul class="list-disc space-y-1.5 pl-5 marker:text-primary">
+					{items.map((item) => (
+						<li>{item}</li>
+					))}
+				</ul>
+			)}
+
+			{kind === 'grouped-list' &&
+				groups?.map((group) => (
+					<div>
+						<h3 class="text-primary mb-2 text-sm font-semibold uppercase">{group.label}</h3>
+						<ul class="list-disc space-y-1.5 pl-5 marker:text-primary">
+							{group.items.map((item) => (
+								<li>{item}</li>
+							))}
+						</ul>
+					</div>
+				))}
+
+			{kind === 'timeline' &&
+				entries?.map((entry) => (
+					<div class="border-primary/30 border-l-2 pl-4">
+						<p class="font-semibold">
+							{entry.url ? (
+								<a href={entry.url} target="_blank" rel="noopener noreferrer" class="hover:text-primary">
+									{entry.org}
+								</a>
+							) : (
+								entry.org
+							)}
+							{entry.dates && <span class="text-base-content/60 font-normal"> — {entry.dates}</span>}
+						</p>
+						{entry.description && <p class="text-base-content/80 mt-1">{entry.description}</p>}
+					</div>
+				))}
+		</div>
+	</div>
+</details>

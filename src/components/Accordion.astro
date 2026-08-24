@@ -1,0 +1,36 @@
+---
+import AccordionItem from './AccordionItem.astro';
+
+interface Section {
+	id: string;
+	title: string;
+	kind: 'list' | 'grouped-list' | 'timeline' | 'text';
+	paragraphs?: string[];
+	items?: string[];
+	groups?: { label: string; items: string[] }[];
+	entries?: { org: string; dates?: string; description?: string; url?: string }[];
+}
+
+interface Props {
+	sections: Section[];
+}
+
+const { sections } = Astro.props;
+---
+
+<div class="flex flex-col gap-3">
+	{
+		sections.map((section, i) => (
+			<AccordionItem
+				id={section.id}
+				title={section.title}
+				kind={section.kind}
+				paragraphs={section.paragraphs}
+				items={section.items}
+				groups={section.groups}
+				entries={section.entries}
+				open={i === 0}
+			/>
+		))
+	}
+</div>

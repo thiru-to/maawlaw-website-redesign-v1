@@ -1,17 +1,87 @@
 ---
+import Layout from '../layouts/Layout.astro';
+import Hero from '../components/Hero.astro';
+import ArticleCard from '../components/ArticleCard.astro';
+import { Image } from 'astro:assets';
+import { getCollection } from 'astro:content';
 
+import toronto from '../assets/images/hero/toronto.webp';
+import nyc from '../assets/images/hero/nyc.webp';
+import paris from '../assets/images/hero/paris.webp';
+import capetown from '../assets/images/hero/capetown.webp';
+import rio from '../assets/images/hero/rio.webp';
+import bangkok from '../assets/images/hero/bangkok.webp';
+import markWarnerPhoto from '../assets/images/people/mark-warner-profile.webp';
+
+const heroImages = [toronto, nyc, paris, capetown, rio, bangkok];
+const heroAlts = [
+	'Toronto skyline with the CN Tower',
+	'New York City skyline at sunset',
+	'Eiffel Tower along the Seine in Paris',
+	'Cape Town and Table Mountain from the air',
+	'Rio de Janeiro harbour and Sugarloaf Mountain',
+	'Bangkok skyline along the Chao Phraya River',
+];
+
+const articles = (await getCollection('articles')).sort(
+	(a, b) => b.data.date.valueOf() - a.data.date.valueOf(),
+);
+const latestArticles = articles.slice(0, 3);
 ---
 
-<html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<link rel="icon" href="/favicon.ico" />
-		<meta name="viewport" content="width=device-width" />
-		<meta name="generator" content={Astro.generator} />
-		<title>Astro</title>
-	</head>
-	<body>
-		<h1>Astro</h1>
-	</body>
-</html>
+<Layout
+	title="MAAW LAW"
+	description="MAAW LAW is a boutique international business and regulatory law firm in Toronto, Canada and New York, NY advising on international competition, foreign investment, and international trade."
+>
+	<Hero variant="cycle" images={heroImages} alts={heroAlts} />
+
+	<section class="site-shell py-14 sm:py-16 md:py-20">
+		<div class="grid gap-10 md:grid-cols-[220px_1fr] md:items-start">
+			<Image
+				src={markWarnerPhoto}
+				alt="Mark Warner, Principal of MAAW LAW"
+				widths={[192, 220, 384, 440]}
+				sizes="(min-width: 768px) 220px, 192px"
+				class="border-base-300 mx-auto aspect-[11/14] w-48 rounded-sm border object-cover shadow-sm md:mx-0 md:w-full"
+			/>
+			<div>
+				<p class="text-accent mb-3 text-xs font-semibold tracking-[0.28em] uppercase">The firm</p>
+				<h1 class="font-serif mb-5 text-3xl font-bold tracking-wide md:text-4xl">About us</h1>
+				<p class="text-base-content/80 text-base leading-relaxed md:text-lg">
+					<strong class="text-base-content">MAAW</strong> is a boutique firm with focused expertise in
+					the magic circle of international competition, foreign investment, and international
+					trade. <strong class="text-base-content">Mark Warner</strong>, Principal of MAAW, is a
+					business-oriented, results-driven senior international business and regulatory expert with
+					private practice, government, and academic experience in Canada, the United States, Europe
+					and major emerging markets.
+				</p>
+				<a href="/about/" class="btn btn-outline btn-primary mt-6 min-h-11">
+					Read more about MAAW
+				</a>
+			</div>
+		</div>
+	</section>
+
+	<section class="bg-base-200 border-base-300 border-y">
+		<div class="site-shell py-14 sm:py-16 md:py-20">
+			<p class="text-accent mb-3 text-center text-xs font-semibold tracking-[0.28em] uppercase">Commentary</p>
+			<h2 class="font-serif mb-10 text-center text-3xl font-bold tracking-wide md:text-4xl">News</h2>
+			<div class="mx-auto max-w-3xl">
+				{
+					latestArticles.map((article) => (
+						<ArticleCard
+							title={article.data.title}
+							date={article.data.date}
+							category={article.data.category}
+							excerpt={article.data.excerpt}
+							href={`/${article.id}/`}
+						/>
+					))
+				}
+			</div>
+			<div class="mt-10 text-center">
+				<a href="/news/" class="btn btn-outline btn-primary min-h-11">View all news</a>
+			</div>
+		</div>
+	</section>
+</Layout>

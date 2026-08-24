@@ -1,0 +1,33 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Hero from '../components/Hero.astro';
+import Accordion from '../components/Accordion.astro';
+import { getCollection } from 'astro:content';
+import heroImage from '../assets/images/hero/chambers.webp';
+
+// The file() loader doesn't preserve JSON array order, so sort explicitly
+// to match the source order (Trade → Government Finance → Compliance → CSR → Governance → IP).
+const serviceOrder = [
+	'trade-competition-investment',
+	'government-finance-and-procurement',
+	'compliance',
+	'corporate-social-responsibility',
+	'corporate-governance',
+	'intellectual-property',
+];
+const services = await getCollection('services');
+const sections = services
+	.map((entry) => entry.data)
+	.sort((a, b) => serviceOrder.indexOf(a.id) - serviceOrder.indexOf(b.id));
+---
+
+<Layout
+	title="Services"
+	description="MAAW LAW's practice areas: trade, competition and investment law, government finance and procurement, compliance, corporate social responsibility, corporate governance, and intellectual property."
+>
+	<Hero variant="static" title="Services" kicker="Practice" images={[heroImage]} alts={['Classical stone columns']} />
+
+	<section class="mx-auto max-w-3xl px-4 py-16 md:px-6 md:py-20">
+		<Accordion sections={sections} />
+	</section>
+</Layout>

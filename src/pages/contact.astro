@@ -1,0 +1,74 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Hero from '../components/Hero.astro';
+import ContactForm from '../components/ContactForm.astro';
+import { Icon } from 'astro-icon/components';
+import heroImage from '../assets/images/hero/nyc.webp';
+
+const directionsUrl =
+	'https://www.google.com/maps/search/?api=1&query=' +
+	encodeURIComponent('MAAW LAW, Toronto, Canada');
+---
+
+<Layout title="Contact" description="Get in touch with MAAW LAW in Toronto, Canada and New York, NY.">
+	<Hero variant="static" title="Contact" kicker="Toronto · New York" images={[heroImage]} alts={['New York City skyline at sunset']} />
+
+	<section class="mx-auto grid max-w-5xl gap-12 px-4 py-16 md:grid-cols-[minmax(0,1fr)_minmax(0,1.4fr)] md:px-6 md:py-20">
+		<div>
+			<h2 class="font-serif mb-4 text-2xl font-bold">Contact information</h2>
+			<ul class="space-y-3 text-sm">
+				<li class="flex items-start gap-2">
+					<Icon name="lucide:map-pin" class="text-primary mt-0.5 h-4 w-4 shrink-0" />
+					<span>Toronto, Canada</span>
+				</li>
+				<li class="flex items-start gap-2">
+					<Icon name="lucide:phone" class="text-primary mt-0.5 h-4 w-4 shrink-0" />
+					<a href="tel:+14162745957" class="hover:text-primary">+1.416.274.5957</a>
+				</li>
+				<li class="flex items-start gap-2">
+					<Icon name="lucide:map-pin" class="text-primary mt-0.5 h-4 w-4 shrink-0" />
+					<span>New York, NY</span>
+				</li>
+				<li class="flex items-start gap-2">
+					<Icon name="lucide:phone" class="text-primary mt-0.5 h-4 w-4 shrink-0" />
+					<a href="tel:+19174455992" class="hover:text-primary">+1.917.445.5992</a>
+				</li>
+				<li>
+					<a href={directionsUrl} target="_blank" rel="noopener noreferrer" class="link link-primary inline-flex items-center gap-1 text-sm no-underline hover:underline">
+						<Icon name="lucide:navigation" class="h-4 w-4" /> Get Directions
+					</a>
+				</li>
+			</ul>
+
+			<hr class="border-base-300 my-6" />
+
+			<h2 class="font-serif mb-4 text-2xl font-bold">Email</h2>
+			<a href="mailto:info@maawlaw.com" class="hover:text-primary inline-flex min-h-11 items-center gap-2 text-sm">
+				<Icon name="lucide:mail" class="text-primary h-4 w-4" /> info@maawlaw.com
+			</a>
+
+			<hr class="border-base-300 my-6" />
+
+			<h2 class="font-serif mb-4 text-2xl font-bold">Social</h2>
+			<ul class="space-y-3 text-sm">
+				<li class="flex items-center gap-2">
+					<Icon name="lucide:twitter" class="text-primary h-4 w-4" />
+					<a href="https://twitter.com/maawlaw" target="_blank" rel="noopener noreferrer" class="hover:text-primary">@maawlaw</a>
+				</li>
+				<li class="flex items-center gap-2">
+					<Icon name="lucide:linkedin" class="text-primary h-4 w-4" />
+					<a href="https://ca.linkedin.com/pub/mark-warner/56/84/14a" target="_blank" rel="noopener noreferrer" class="hover:text-primary">Mark Warner</a>
+				</li>
+				<li class="flex items-center gap-2">
+					<Icon name="lucide:rss" class="text-primary h-4 w-4" />
+					<a href="https://flip.it/0B14E" target="_blank" rel="noopener noreferrer" class="hover:text-primary">Mark Warner Flipboard</a>
+				</li>
+			</ul>
+		</div>
+
+		<div>
+			<h2 class="font-serif mb-4 text-2xl font-bold">Send a message</h2>
+			<ContactForm />
+		</div>
+	</section>
+</Layout>

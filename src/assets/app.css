@@ -1,0 +1,120 @@
+@import "tailwindcss";
+@import "@fontsource-variable/montserrat";
+@import "@fontsource/libre-baskerville/400.css";
+@import "@fontsource/libre-baskerville/700.css";
+@plugin "@tailwindcss/typography";
+
+@plugin "daisyui" {
+	themes: maawlaw --default;
+}
+
+@plugin "daisyui/theme" {
+	name: "maawlaw";
+	default: true;
+	color-scheme: light;
+	--color-base-100: #ffffff;
+	--color-base-200: #f4f6f7;
+	--color-base-300: #e4eaed;
+	--color-base-content: #1a1a1a;
+	--color-primary: #2e677c;
+	--color-primary-content: #ffffff;
+	--color-secondary: #363636;
+	--color-secondary-content: #ffffff;
+	--color-accent: #9f824a;
+	--color-accent-content: #ffffff;
+	--color-neutral: #2b3141;
+	--color-neutral-content: #ffffff;
+	--color-info: #0693e3;
+	--color-info-content: #ffffff;
+	--color-success: #00d084;
+	--color-success-content: #ffffff;
+	--color-warning: #fcb900;
+	--color-warning-content: #1a1a1a;
+	--color-error: #cf2e2e;
+	--color-error-content: #ffffff;
+	--radius-selector: 0.25rem;
+	--radius-field: 0.25rem;
+	--radius-box: 0.25rem;
+	--border: 1px;
+}
+
+@theme {
+	--font-sans: "Montserrat Variable", ui-sans-serif, system-ui, sans-serif;
+	--font-serif: "Libre Baskerville", "Times New Roman", Times, serif;
+}
+
+@layer base {
+	html {
+		scroll-behavior: smooth;
+	}
+
+	@media (prefers-reduced-motion: reduce) {
+		html {
+			scroll-behavior: auto;
+		}
+	}
+
+	body {
+		font-family: var(--font-sans);
+		min-width: 20rem;
+		text-rendering: optimizeLegibility;
+		-webkit-font-smoothing: antialiased;
+	}
+
+	img,
+	video,
+	iframe {
+		max-width: 100%;
+	}
+
+	:focus-visible {
+		outline: 2px solid var(--color-primary);
+		outline-offset: 3px;
+	}
+
+	a[href],
+	button,
+	label[for],
+	summary {
+		cursor: pointer;
+	}
+}
+
+@layer components {
+	.site-shell {
+		width: 100%;
+		max-width: 72rem;
+		margin-inline: auto;
+		padding-inline: 1rem;
+	}
+
+	@media (min-width: 48rem) {
+		.site-shell {
+			padding-inline: 1.5rem;
+		}
+	}
+
+	@media (min-width: 90rem) {
+		.site-shell {
+			max-width: 80rem;
+			padding-inline: 2rem;
+		}
+	}
+}
+
+.skip-link {
+	position: absolute;
+	left: 1rem;
+	top: -100%;
+	z-index: 100;
+	border-radius: var(--radius-field);
+	background: var(--color-primary);
+	color: var(--color-primary-content);
+	padding: 0.75rem 1rem;
+	font-size: 0.875rem;
+	font-weight: 600;
+}
+
+.skip-link:focus {
+	top: 1rem;
+}

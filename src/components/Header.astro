@@ -1,0 +1,48 @@
+---
+import { Icon } from 'astro-icon/components';
+import Logo from './Logo.astro';
+import { navItems, isActivePath } from '../data/navigation';
+
+const currentPath = Astro.url.pathname;
+---
+
+<header class="border-base-300 bg-base-100/95 sticky top-0 z-30 border-b backdrop-blur-md">
+	<div class="navbar site-shell min-h-16 px-0">
+		<div class="navbar-start">
+			<a href="/" class="text-primary inline-flex min-h-11 items-center" aria-label="MAAW LAW home">
+				<Logo />
+			</a>
+		</div>
+
+		<div class="navbar-end">
+			<nav class="hidden md:block" aria-label="Primary">
+				<ul class="menu menu-horizontal px-0 text-sm font-medium tracking-wide uppercase">
+					{
+						navItems.map((item) => (
+							<li>
+								<a
+									href={item.href}
+									class:list={[
+										'min-h-11 rounded-none bg-transparent px-3 font-medium',
+										'hover:bg-transparent hover:text-primary',
+										isActivePath(currentPath, item.href)
+											? 'text-primary border-accent border-b-2'
+											: 'border-b-2 border-transparent',
+									]}
+									aria-current={isActivePath(currentPath, item.href) ? 'page' : undefined}
+								>
+									{item.label}
+								</a>
+							</li>
+						))
+					}
+				</ul>
+			</nav>
+
+			<label for="mobile-nav" class="btn btn-ghost btn-square drawer-button md:hidden" aria-label="Open menu">
+				<Icon name="lucide:menu" class="h-6 w-6" />
+			</label>
+		</div>
+	</div>
+	<div class="bg-accent h-0.5" aria-hidden="true"></div>
+</header>

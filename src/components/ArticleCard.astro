@@ -1,0 +1,29 @@
+---
+import TagBadge from './TagBadge.astro';
+
+interface Props {
+	title: string;
+	date: Date;
+	category: string;
+	excerpt: string;
+	href: string;
+	heading?: 'h2' | 'h3';
+}
+
+const { title, date, category, excerpt, href, heading: Heading = 'h3' } = Astro.props;
+
+const isoDate = date.toISOString();
+const displayDate = date.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' });
+---
+
+<article class="border-base-300 flex flex-col gap-2 border-b py-6 first:pt-0">
+	<div class="flex items-center gap-3 text-xs">
+		<TagBadge label={category} />
+		<time datetime={isoDate} class="text-base-content/60">{displayDate}</time>
+	</div>
+	<Heading class="text-lg leading-snug font-semibold md:text-xl">
+		<a href={href} class="hover:text-primary transition-colors duration-200">{title}</a>
+	</Heading>
+	<p class="text-base-content/70 text-sm leading-relaxed">{excerpt}</p>
+	<a href={href} class="link link-primary text-sm font-medium no-underline hover:underline">Read more &rarr;</a>
+</article>

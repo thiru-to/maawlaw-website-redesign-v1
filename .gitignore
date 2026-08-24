@@ -17,8 +17,22 @@ pnpm-debug.log*
 .env
 .env.production
 
+# wrangler
+.wrangler/
+.dev.vars
+
 # macOS-specific files
 .DS_Store
 
 # jetbrains setting folder
 .idea/
+
+.agents/
+
+# local agent/editor caches
+.claude/
+.cursor/
+.opencode/
+.pnpm-store/
+.vscode/settings.json
+.agents

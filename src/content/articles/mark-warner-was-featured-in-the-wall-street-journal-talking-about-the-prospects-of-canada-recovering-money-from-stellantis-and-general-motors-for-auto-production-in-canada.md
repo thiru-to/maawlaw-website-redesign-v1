@@ -1,0 +1,11 @@
+---
+title: "Mark Warner Was Featured in the Wall Street Journal Talking About the Prospects of Canada Recovering Money From Stellantis and General Motors For Auto Production in Canada"
+date: 2026-02-03
+category: "Media Recognition"
+tags: ["American Trade Lawyer", "Autos", "Batteries", "Canada-China Trade", "Canadian Trade Lawyer", "China", "CUSMA", "General Motors", "International Business Lawyer", "NAFTA", "Stellantis", "Supply Chains", "Tesla", "Trade Disputes", "Trade Lawyer", "Trade Negotiations", "Trade Remedies", "U.S.-China Trade", "USMCA"]
+excerpt: "Mark Warner was featured in the Wall Street Journal about the prospects of Canada recovering substantial sums of funds advanced to Stellantis and General Motors for auto production in Canada, and why even if it succeeds, it may come along with unintended consequences for future investments. (Febr…"
+sourceUrl: "https://www.wsj.com/business/autos/canada-to-claim-stellantis-gm-owe-hundreds-of-millions-to-government-8eb5be76"
+sourceName: "Wall Street Journal"
+---
+
+Mark Warner was featured in the [Wall Street Journal](https://www.wsj.com/business/autos/canada-to-claim-stellantis-gm-owe-hundreds-of-millions-to-government-8eb5be76) about the prospects of Canada recovering substantial sums of funds advanced to Stellantis and General Motors for auto production in Canada, and why even if it succeeds, it may come along with unintended consequences for future investments. (February 3, 2026) Mr. Warner is a Canadian and U.S. lawyer who has practiced in Toronto, Washington, New York and Brussels and has advised governments on trade policy and trade negotiations. Mark also previously worked on trade and competition issues as counsel in the [OECD Trade Directorate](http://www.oecd.org/tad/) where he participated in the negotiations of the [Multilateral Agreement on Investment](http://www.oecd.org/investment/internationalinvestmentagreements/multilateralagreementoninvestment.htm) and represented the OECD at meetings of the WTO [Working Group on Trade and Competition Policy](https://www.wto.org/english/tratop_e/comp_e/comp_e.htm) and the [Working Group on Trade and Investment](https://www.wto.org/english/tratop_e/invest_e/invest_e.htm).

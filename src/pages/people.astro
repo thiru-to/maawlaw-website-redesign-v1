@@ -1,0 +1,70 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Hero from '../components/Hero.astro';
+import Accordion from '../components/Accordion.astro';
+import { Image } from 'astro:assets';
+import { getCollection } from 'astro:content';
+import heroImage from '../assets/images/hero/nyc.webp';
+import markWarnerPhoto from '../assets/images/people/mark-warner-profile.webp';
+
+const [person] = await getCollection('people');
+const { name, title, bioParagraphs, admissions, education, languages, sections } = person.data;
+
+const personJsonLd = {
+	'@context': 'https://schema.org',
+	'@type': 'Person',
+	name,
+	jobTitle: title,
+	worksFor: { '@type': 'Organization', name: 'MAAW LAW', url: 'https://www.maawlaw.com' },
+	description: bioParagraphs[0],
+	url: 'https://www.maawlaw.com/people/',
+};
+---
+
+<Layout
+	title="People"
+	description={`${name} — ${bioParagraphs[0]?.slice(0, 140)}…`}
+>
+	<script type="application/ld+json" is:inline set:html={JSON.stringify(personJsonLd)} />
+	<Hero variant="static" title="People" titleAs="p" kicker="The principal" images={[heroImage]} alts={['New York City skyline at sunset']} />
+
+	<section class="mx-auto max-w-3xl px-4 py-16 text-center md:px-6 md:py-20">
+		<Image src={markWarnerPhoto} alt={name} widths={[192, 384]} sizes="192px" class="border-base-300 mx-auto mb-6 aspect-[11/14] w-48 rounded-sm border object-cover shadow-sm" />
+		<h1 class="font-serif text-3xl font-bold">{name}</h1>
+		{title && <p class="text-accent mb-6 text-sm font-semibold tracking-[0.18em] uppercase">{title}</p>}
+		<div class="mt-6 space-y-4 text-left text-base-content/80 leading-relaxed">
+			{bioParagraphs.map((paragraph) => <p>{paragraph}</p>)}
+		</div>
+
+		<div class="mt-10 grid gap-8 text-left sm:grid-cols-3">
+			{admissions && (
+				<div>
+					<h2 class="text-accent mb-2 text-sm font-semibold tracking-[0.16em] uppercase">Admissions</h2>
+					<ul class="text-sm text-base-content/80 space-y-1">
+						{admissions.map((a) => <li>{a}</li>)}
+					</ul>
+				</div>
+			)}
+			{education && (
+				<div>
+					<h2 class="text-accent mb-2 text-sm font-semibold tracking-[0.16em] uppercase">Education</h2>
+					<ul class="text-sm text-base-content/80 space-y-1">
+						{education.map((e) => <li>{e}</li>)}
+					</ul>
+				</div>
+			)}
+			{languages && (
+				<div>
+					<h2 class="text-accent mb-2 text-sm font-semibold tracking-[0.16em] uppercase">Languages</h2>
+					<p class="text-sm text-base-content/80">{languages}</p>
+				</div>
+			)}
+		</div>
+	</section>
+
+	<section class="bg-base-200/60 border-base-300 border-t">
+		<div class="mx-auto max-w-3xl px-4 py-16 md:px-6">
+			<Accordion sections={sections} />
+		</div>
+	</section>
+</Layout>
