@@ -6,6 +6,7 @@ interface Entry {
 	url?: string;
 }
 
+
 interface Group {
 	label: string;
 	items: string[];
@@ -25,29 +26,37 @@ interface Props {
 const { id, title, kind, paragraphs, items, groups, entries, open = false } = Astro.props;
 ---
 
-<details id={id} class="collapse-arrow bg-base-100 border-base-300 collapse border" open={open}>
-	<summary class="collapse-title min-h-11 text-base font-semibold tracking-wide uppercase md:text-lg">
-		{title}
+<details id={id} class="collapse collapse-arrow bg-base-100 border border-base-300 rounded-sm shadow-2xs transition-all duration-150 open:border-primary/40 open:bg-base-100" open={open}>
+	<summary class="collapse-title min-h-12 flex items-center px-5 py-3 font-sans text-sm sm:text-base font-bold text-[#363636] uppercase tracking-wide cursor-pointer hover:text-primary transition-colors">
+		<span>{title}</span>
 	</summary>
-	<div class="collapse-content">
-		<div class="prose-sm max-w-none space-y-4 pb-2 text-sm leading-relaxed md:text-base">
-			{kind === 'text' && paragraphs?.map((p) => <p>{p}</p>)}
+	<div class="collapse-content px-5 pb-5 pt-1">
+		<div class="border-t border-base-300/80 pt-4 space-y-4 text-xs sm:text-sm leading-relaxed text-[#555555]">
+			{kind === 'text' && paragraphs?.map((p) => (
+				<p class="leading-relaxed text-[#555555]">{p}</p>
+			))}
 
 			{kind === 'list' && items && (
-				<ul class="list-disc space-y-1.5 pl-5 marker:text-primary">
+				<ul class="space-y-2 list-disc list-outside pl-5 text-[#555555]">
 					{items.map((item) => (
-						<li>{item}</li>
+						<li class="leading-relaxed pl-1">
+							<span>{item}</span>
+						</li>
 					))}
 				</ul>
 			)}
 
 			{kind === 'grouped-list' &&
 				groups?.map((group) => (
-					<div>
-						<h3 class="text-primary mb-2 text-sm font-semibold uppercase">{group.label}</h3>
-						<ul class="list-disc space-y-1.5 pl-5 marker:text-primary">
+					<div class="space-y-2 pt-2 first:pt-0">
+						<h3 class="font-sans text-xs sm:text-sm font-bold text-[#363636] uppercase tracking-wider">
+							{group.label}
+						</h3>
+						<ul class="space-y-1.5 list-disc list-outside pl-5 text-[#555555]">
 							{group.items.map((item) => (
-								<li>{item}</li>
+								<li class="leading-relaxed pl-1">
+									<span>{item}</span>
+								</li>
 							))}
 						</ul>
 					</div>
@@ -55,20 +64,25 @@ const { id, title, kind, paragraphs, items, groups, entries, open = false } = As
 
 			{kind === 'timeline' &&
 				entries?.map((entry) => (
-					<div class="border-primary/30 border-l-2 pl-4">
-						<p class="font-semibold">
-							{entry.url ? (
-								<a href={entry.url} target="_blank" rel="noopener noreferrer" class="hover:text-primary">
-									{entry.org}
-								</a>
-							) : (
-								entry.org
-							)}
-							{entry.dates && <span class="text-base-content/60 font-normal"> — {entry.dates}</span>}
-						</p>
-						{entry.description && <p class="text-base-content/80 mt-1">{entry.description}</p>}
+					<div class="border-l-2 border-primary/40 pl-4 py-1.5 space-y-1">
+						<div class="flex flex-wrap items-baseline justify-between gap-2">
+							<p class="font-bold text-sm text-[#363636]">
+								{entry.url ? (
+									<a href={entry.url} target="_blank" rel="noopener noreferrer" class="hover:text-primary transition-colors underline decoration-primary/40 underline-offset-2">
+										{entry.org}
+									</a>
+								) : (
+									entry.org
+								)}
+							</p>
+							{entry.dates && <span class="text-[11px] font-semibold text-[#888888] uppercase tracking-wider">{entry.dates}</span>}
+						</div>
+						{entry.description && <p class="text-xs text-[#555555] leading-relaxed">{entry.description}</p>}
 					</div>
 				))}
 		</div>
 	</div>
 </details>
+
+
+

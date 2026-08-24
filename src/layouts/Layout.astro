@@ -39,7 +39,7 @@ const currentPath = Astro.url.pathname;
 			email: 'info@maawlaw.com',
 		})} />
 	</head>
-	<body class="bg-base-100 text-base-content overflow-x-hidden">
+	<body class="bg-base-100 text-base-content min-h-screen flex flex-col overflow-x-hidden selection:bg-accent/20 selection:text-primary">
 		<a href="#main" class="skip-link">Skip to content</a>
 		<div class="drawer">
 			<input id="mobile-nav" type="checkbox" class="drawer-toggle" />
@@ -50,37 +50,67 @@ const currentPath = Astro.url.pathname;
 				</main>
 				<Footer />
 			</div>
-			<div class="drawer-side z-40">
-				<label for="mobile-nav" aria-label="Close menu" class="drawer-overlay"></label>
-				<nav class="bg-base-100 min-h-full w-72 p-6" aria-label="Mobile">
-					<div class="mb-6 flex items-center justify-between gap-3">
-						<a href="/" class="text-primary inline-flex" aria-label="MAAW LAW home">
-							<Logo class="h-8 w-auto" />
-						</a>
-						<label for="mobile-nav" class="btn btn-ghost btn-square btn-sm" aria-label="Close menu">
-							<Icon name="lucide:x" class="h-5 w-5" />
-						</label>
+			<div class="drawer-side z-50">
+				<label for="mobile-nav" aria-label="Close menu" class="drawer-overlay bg-neutral/60 backdrop-blur-xs"></label>
+				<nav class="bg-base-100 min-h-full w-80 max-w-[85vw] p-6 flex flex-col justify-between shadow-2xl border-r border-base-200" aria-label="Mobile">
+					<div>
+						<div class="mb-6 flex items-center justify-between gap-3 border-b border-base-200 pb-4">
+							<a href="/" class="text-primary inline-flex" aria-label="MAAW LAW home">
+								<Logo class="h-8 w-auto" />
+							</a>
+							<label for="mobile-nav" class="btn btn-ghost btn-circle btn-sm" aria-label="Close menu">
+								<Icon name="lucide:x" class="h-5 w-5" />
+							</label>
+						</div>
+						<ul class="flex flex-col gap-1 text-sm font-semibold tracking-wider uppercase">
+							{
+								navItems.map((item) => (
+									<li>
+										<a
+											href={item.href}
+											class:list={[
+												'flex items-center justify-between px-4 py-3 rounded-md transition-colors',
+												isActivePath(currentPath, item.href) 
+													? 'bg-primary text-primary-content font-bold shadow-xs' 
+													: 'text-base-content/80 hover:bg-base-200 hover:text-primary',
+											]}
+											aria-current={isActivePath(currentPath, item.href) ? 'page' : undefined}
+										>
+											<span>{item.label}</span>
+											<Icon name="lucide:chevron-right" class="h-4 w-4 opacity-50" />
+										</a>
+									</li>
+								))
+							}
+						</ul>
+
+						<div class="mt-8 pt-6 border-t border-base-200">
+							<a href="/contact/" class="btn btn-primary w-full text-xs font-semibold tracking-wider uppercase rounded-sm">
+								Get In Touch
+							</a>
+						</div>
 					</div>
-					<ul class="menu w-full p-0 text-sm font-medium tracking-wide uppercase">
-						{
-							navItems.map((item) => (
-								<li>
-									<a
-										href={item.href}
-										class:list={[
-											'min-h-11',
-											isActivePath(currentPath, item.href) && 'text-primary font-semibold',
-										]}
-										aria-current={isActivePath(currentPath, item.href) ? 'page' : undefined}
-									>
-										{item.label}
-									</a>
-								</li>
-							))
-						}
-					</ul>
+
+					<div class="mt-8 pt-6 border-t border-base-200 space-y-4 text-xs text-base-content/70">
+						<div>
+							<p class="text-accent font-bold uppercase tracking-wider text-[10px] mb-1">Direct Contacts</p>
+							<p class="font-medium text-base-content">Toronto: +1.416.274.5957</p>
+							<p class="font-medium text-base-content">New York: +1.917.445.5992</p>
+							<p class="text-primary font-medium mt-1">info@maawlaw.com</p>
+						</div>
+
+						<div class="flex gap-3 pt-2">
+							<a href="https://twitter.com/maawlaw" target="_blank" rel="noopener noreferrer" class="btn btn-circle btn-xs btn-outline" aria-label="X">
+								<Icon name="lucide:twitter" class="h-3 w-3" />
+							</a>
+							<a href="https://ca.linkedin.com/pub/mark-warner/56/84/14a" target="_blank" rel="noopener noreferrer" class="btn btn-circle btn-xs btn-outline" aria-label="LinkedIn">
+								<Icon name="lucide:linkedin" class="h-3 w-3" />
+							</a>
+						</div>
+					</div>
 				</nav>
 			</div>
 		</div>
 	</body>
 </html>
+

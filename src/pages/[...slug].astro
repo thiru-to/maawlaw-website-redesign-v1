@@ -4,6 +4,7 @@ import Layout from '../layouts/Layout.astro';
 import TagBadge from '../components/TagBadge.astro';
 import AuthorBio from '../components/AuthorBio.astro';
 import { getCollection, render } from 'astro:content';
+import { Icon } from 'astro-icon/components';
 
 export const getStaticPaths = (async () => {
 	const articles = await getCollection('articles');
@@ -36,56 +37,100 @@ const articleJsonLd = {
 
 <Layout title={title} description={excerpt} type="article" publishedDate={date}>
 	<script type="application/ld+json" is:inline set:html={JSON.stringify(articleJsonLd)} />
-	<article class="site-shell py-16 md:py-20">
-		<div class="mx-auto w-full max-w-7xl">
-			<div class="mb-4 flex items-center gap-3 text-xs">
-				<TagBadge label={category} />
-				<time datetime={isoDate} class="text-base-content/60">{displayDate}</time>
+
+	<article class="site-shell py-12 sm:py-16 md:py-20">
+		<div class="max-w-7xl mx-auto">
+			<!-- Back Link -->
+
+			<div class="mb-8">
+				<a href="/news/" class="inline-flex items-center gap-1.5 text-xs font-bold text-primary uppercase tracking-wider hover:underline transition-all">
+					<Icon name="lucide:arrow-left" class="h-4 w-4" />
+					<span>Back to News</span>
+				</a>
 			</div>
 
-			<h1 class="font-serif mb-6 text-2xl leading-snug font-bold md:text-4xl">{title}</h1>
+			<!-- Header Meta -->
+			<div class="flex flex-wrap items-center gap-2.5 text-xs mb-5">
+				<TagBadge label={category} variant="primary" />
+				{sourceName && (
+					<span class="inline-flex items-center gap-1 text-[11px] font-semibold text-primary bg-primary/5 border border-primary/15 px-2.5 py-1 rounded-full leading-none">
+						<Icon name="lucide:newspaper" class="h-3 w-3" />
+						{sourceName}
+					</span>
+				)}
+				<time datetime={isoDate} class="text-[#888888] text-xs font-normal ml-1">{displayDate}</time>
+			</div>
 
-			<div class="prose prose-p:leading-relaxed prose-p:text-base-content/80 max-w-none">
+
+
+			<!-- Article Headline -->
+			<h1 class="font-sans text-2xl sm:text-3xl md:text-4xl font-bold leading-tight text-[#363636] mb-6">
+				{title}
+			</h1>
+
+			<!-- Video Embed Container (if video exists) -->
+			{
+				video && (
+					<div class="mb-10 overflow-hidden rounded-sm border border-base-300 bg-neutral shadow-sm">
+						<div class="aspect-video w-full">
+							<iframe
+								src={video.embedUrl}
+								title={title}
+								class="h-full w-full"
+								loading="lazy"
+								allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture"
+								allowfullscreen
+							/>
+						</div>
+						<div class="bg-neutral px-4 py-2 text-xs text-neutral-content/70 flex items-center justify-between">
+							<span class="flex items-center gap-1.5 text-white font-semibold">
+								<Icon name="lucide:play-circle" class="h-4 w-4 text-accent" /> Video Segment
+							</span>
+							<span>{sourceName || 'Media Player'}</span>
+						</div>
+					</div>
+				)
+			}
+
+			<!-- Article Body Prose -->
+			<div class="prose max-w-none prose-headings:font-sans prose-headings:font-bold prose-headings:text-[#363636] prose-p:leading-relaxed prose-p:text-[#555555] prose-a:text-primary prose-a:font-semibold prose-a:underline hover:prose-a:opacity-80 pt-2">
 				<Content />
 				{
 					sourceUrl && (
-						<p>
-							Read the full story at{' '}
-							<a href={sourceUrl} target="_blank" rel="noopener noreferrer">
-								{sourceName ?? sourceUrl}
+						<div class="mt-8 rounded-sm bg-base-200 border border-base-300 p-4 not-prose flex items-center justify-between text-sm">
+							<span class="text-[#555555] font-medium">Original broadcast / publication source:</span>
+							<a
+								href={sourceUrl}
+								target="_blank"
+								rel="noopener noreferrer"
+								class="btn btn-sm btn-primary rounded-sm text-xs font-bold uppercase tracking-wider flex items-center gap-1"
+							>
+								<span>Visit {sourceName ?? 'Source'}</span>
+								<Icon name="lucide:external-link" class="h-3.5 w-3.5" />
 							</a>
-							.
-						</p>
+						</div>
 					)
 				}
 			</div>
 
-			{
-				video && (
-					<div class="mt-8 aspect-video overflow-hidden rounded">
-						<iframe
-							src={video.embedUrl}
-							title={title}
-							class="h-full w-full"
-							loading="lazy"
-							allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture"
-							allowfullscreen
-						/>
-					</div>
-				)
-			}
 
+			<!-- Tags Cloud -->
 			{
 				tags.length > 0 && (
-					<div class="mt-8 flex flex-wrap gap-2">
-						{tags.map((tag) => (
-							<TagBadge label={tag} />
-						))}
+					<div class="mt-10 pt-6 border-t border-base-200">
+						<p class="text-xs font-bold text-base-content/60 uppercase tracking-wider mb-3">Topic Keywords:</p>
+						<div class="flex flex-wrap gap-2">
+							{tags.map((tag) => (
+								<TagBadge label={tag} variant="default" />
+							))}
+						</div>
 					</div>
 				)
 			}
 
+			<!-- Author Dossier Card -->
 			<AuthorBio />
 		</div>
 	</article>
 </Layout>
+

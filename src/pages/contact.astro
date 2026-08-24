@@ -3,71 +3,92 @@ import Layout from '../layouts/Layout.astro';
 import PageIntro from '../components/PageIntro.astro';
 import ContactForm from '../components/ContactForm.astro';
 import { Icon } from 'astro-icon/components';
-
-const directionsUrl =
-	'https://www.google.com/maps/search/?api=1&query=' +
-	encodeURIComponent('MAAW LAW, Toronto, Canada');
 ---
 
-<Layout title="Contact" description="Get in touch with MAAW LAW in Toronto, Canada and New York, NY.">
-	<PageIntro title="Contact" kicker="Toronto · New York" />
+<Layout
+	title="Contact | MAAW LAW"
+	description="Contact MAAW LAW in Toronto, Canada and New York, NY for international legal advisory."
+>
+	<PageIntro title="CONTACT" />
 
-	<section class="site-shell grid gap-12 py-16 md:grid-cols-[minmax(0,1fr)_minmax(0,1.4fr)] md:py-20">
-		<div>
-			<h2 class="font-serif mb-4 text-2xl font-bold">Contact information</h2>
-			<ul class="space-y-3 text-sm">
-				<li class="flex items-start gap-2">
-					<Icon name="lucide:map-pin" class="text-primary mt-0.5 h-4 w-4 shrink-0" />
-					<span>Toronto, Canada</span>
-				</li>
-				<li class="flex items-start gap-2">
-					<Icon name="lucide:phone" class="text-primary mt-0.5 h-4 w-4 shrink-0" />
-					<a href="tel:+14162745957" class="hover:text-primary">+1.416.274.5957</a>
-				</li>
-				<li class="flex items-start gap-2">
-					<Icon name="lucide:map-pin" class="text-primary mt-0.5 h-4 w-4 shrink-0" />
-					<span>New York, NY</span>
-				</li>
-				<li class="flex items-start gap-2">
-					<Icon name="lucide:phone" class="text-primary mt-0.5 h-4 w-4 shrink-0" />
-					<a href="tel:+19174455992" class="hover:text-primary">+1.917.445.5992</a>
-				</li>
-				<li>
-					<a href={directionsUrl} target="_blank" rel="noopener noreferrer" class="link link-primary inline-flex items-center gap-1 text-sm no-underline hover:underline">
-						<Icon name="lucide:navigation" class="h-4 w-4" /> Get Directions
-					</a>
-				</li>
-			</ul>
+	<section class="site-shell py-12 sm:py-16 md:py-20">
+		<div class="grid gap-12 lg:grid-cols-[1fr_1.3fr] lg:gap-14 max-w-7xl mx-auto items-start">
+			<!-- Contact Information -->
 
-			<hr class="border-base-300 my-6" />
+			<div class="space-y-8">
+				<div>
+					<h1 class="section-title">GET IN TOUCH</h1>
+					<div class="section-title-line mb-6"></div>
+					<p class="text-sm text-base-content/85 leading-relaxed">
+						MAAW is located in Toronto, Canada and New York, NY, providing international business and regulatory legal advisory.
+					</p>
+				</div>
 
-			<h2 class="font-serif mb-4 text-2xl font-bold">Email</h2>
-			<a href="mailto:info@maawlaw.com" class="hover:text-primary inline-flex min-h-11 items-center gap-2 text-sm">
-				<Icon name="lucide:mail" class="text-primary h-4 w-4" /> info@maawlaw.com
-			</a>
+				<div class="space-y-6 text-sm text-[#555555]">
+					<!-- Toronto -->
+					<div class="space-y-1">
+						<h2 class="font-sans text-xs font-bold uppercase tracking-wider text-[#363636] flex items-center gap-2">
+							<Icon name="lucide:map-pin" class="h-4 w-4 text-primary" />
+							<span>Toronto Office</span>
+						</h2>
+						<p class="pl-6 text-sm">
+							<a href="tel:+14162745957" class="text-[#555555] hover:text-primary transition-colors font-medium">+1.416.274.5957</a>
+						</p>
+					</div>
 
-			<hr class="border-base-300 my-6" />
+					<!-- New York -->
+					<div class="space-y-1">
+						<h2 class="font-sans text-xs font-bold uppercase tracking-wider text-[#363636] flex items-center gap-2">
+							<Icon name="lucide:map-pin" class="h-4 w-4 text-primary" />
+							<span>New York Office</span>
+						</h2>
+						<p class="pl-6 text-sm">
+							<a href="tel:+19174455992" class="text-[#555555] hover:text-primary transition-colors font-medium">+1.917.445.5992</a>
+						</p>
+					</div>
 
-			<h2 class="font-serif mb-4 text-2xl font-bold">Social</h2>
-			<ul class="space-y-3 text-sm">
-				<li class="flex items-center gap-2">
-					<Icon name="lucide:twitter" class="text-primary h-4 w-4" />
-					<a href="https://twitter.com/maawlaw" target="_blank" rel="noopener noreferrer" class="hover:text-primary">@maawlaw</a>
-				</li>
-				<li class="flex items-center gap-2">
-					<Icon name="lucide:linkedin" class="text-primary h-4 w-4" />
-					<a href="https://ca.linkedin.com/pub/mark-warner/56/84/14a" target="_blank" rel="noopener noreferrer" class="hover:text-primary">Mark Warner</a>
-				</li>
-				<li class="flex items-center gap-2">
-					<Icon name="lucide:rss" class="text-primary h-4 w-4" />
-					<a href="https://flip.it/0B14E" target="_blank" rel="noopener noreferrer" class="hover:text-primary">Mark Warner Flipboard</a>
-				</li>
-			</ul>
-		</div>
+					<!-- Email -->
+					<div class="space-y-1">
+						<h2 class="font-sans text-xs font-bold uppercase tracking-wider text-[#363636] flex items-center gap-2">
+							<Icon name="lucide:mail" class="h-4 w-4 text-primary" />
+							<span>Email</span>
+						</h2>
+						<p class="pl-6 text-sm">
+							<a href="mailto:info@maawlaw.com" class="text-[#555555] hover:text-primary transition-colors font-medium">info@maawlaw.com</a>
+						</p>
+					</div>
 
-		<div>
-			<h2 class="font-serif mb-4 text-2xl font-bold">Send a message</h2>
-			<ContactForm />
+					<!-- Social -->
+					<div class="pt-4 border-t border-base-300 space-y-3">
+						<h2 class="font-sans text-xs font-bold uppercase tracking-wider text-[#363636]">
+							Follow Us
+						</h2>
+						<div class="flex flex-wrap gap-4 text-xs font-medium">
+							<a href="https://twitter.com/maawlaw" target="_blank" rel="noopener noreferrer" class="text-[#555555] hover:text-primary flex items-center gap-1.5 transition-colors">
+								<Icon name="lucide:twitter" class="h-4 w-4 text-primary" /> Twitter (@maawlaw)
+							</a>
+							<a href="https://ca.linkedin.com/pub/mark-warner/56/84/14a" target="_blank" rel="noopener noreferrer" class="text-[#555555] hover:text-primary flex items-center gap-1.5 transition-colors">
+								<Icon name="lucide:linkedin" class="h-4 w-4 text-primary" /> LinkedIn
+							</a>
+							<a href="https://flip.it/0B14E" target="_blank" rel="noopener noreferrer" class="text-[#555555] hover:text-primary flex items-center gap-1.5 transition-colors">
+								<Icon name="lucide:rss" class="h-4 w-4 text-primary" /> Flipboard
+							</a>
+						</div>
+					</div>
+				</div>
+
+			</div>
+
+			<!-- Message Form -->
+			<div>
+				<div class="mb-4">
+					<h2 class="section-title text-base">SEND A MESSAGE</h2>
+					<div class="section-title-line"></div>
+				</div>
+				<ContactForm />
+			</div>
 		</div>
 	</section>
 </Layout>
+
+

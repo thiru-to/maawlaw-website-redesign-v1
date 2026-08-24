@@ -1,26 +1,71 @@
 ---
+import { Icon } from 'astro-icon/components';
 ---
 
-<form id="contact-form" method="post" action="/api/contact" class="flex flex-col gap-5">
+<form id="contact-form" method="post" action="/api/contact" class="flex flex-col gap-5 bg-base-100 p-6 sm:p-8 rounded-sm border border-base-300 shadow-xs">
+	<!-- Name & Email -->
 	<div class="grid gap-5 sm:grid-cols-2">
-		<fieldset class="fieldset p-0">
-			<legend class="fieldset-legend">Name</legend>
-			<input type="text" name="name" required class="input w-full min-h-11" autocomplete="name" />
-		</fieldset>
-		<fieldset class="fieldset p-0">
-			<legend class="fieldset-legend">Email</legend>
-			<input type="email" name="email" required class="input w-full min-h-11" autocomplete="email" />
-		</fieldset>
+		<div>
+			<label class="block text-xs font-bold uppercase tracking-wider text-[#363636] mb-1.5" for="form-name">
+				Name <span class="text-error">*</span>
+			</label>
+			<input
+				id="form-name"
+				type="text"
+				name="name"
+				required
+				class="input input-bordered w-full rounded-sm border-base-300 bg-base-100 text-sm text-[#363636] focus:border-primary"
+				placeholder="Your Name"
+				autocomplete="name"
+			/>
+		</div>
+		<div>
+			<label class="block text-xs font-bold uppercase tracking-wider text-[#363636] mb-1.5" for="form-email">
+				Email <span class="text-error">*</span>
+			</label>
+			<input
+				id="form-email"
+				type="email"
+				name="email"
+				required
+				class="input input-bordered w-full rounded-sm border-base-300 bg-base-100 text-sm text-[#363636] focus:border-primary"
+				placeholder="your.email@example.com"
+				autocomplete="email"
+			/>
+		</div>
 	</div>
-	<fieldset class="fieldset p-0">
-		<legend class="fieldset-legend">Subject</legend>
-		<input type="text" name="subject" class="input w-full min-h-11" />
-	</fieldset>
-	<fieldset class="fieldset p-0">
-		<legend class="fieldset-legend">Message</legend>
-		<textarea name="message" required rows="5" class="textarea min-h-32 w-full"></textarea>
-	</fieldset>
 
+	<!-- Subject -->
+	<div>
+		<label class="block text-xs font-bold uppercase tracking-wider text-[#363636] mb-1.5" for="form-subject">
+			Subject <span class="text-error">*</span>
+		</label>
+		<input
+			id="form-subject"
+			type="text"
+			name="subject"
+			required
+			class="input input-bordered w-full rounded-sm border-base-300 bg-base-100 text-sm text-[#363636] focus:border-primary"
+			placeholder="Subject"
+		/>
+	</div>
+
+	<!-- Message -->
+	<div>
+		<label class="block text-xs font-bold uppercase tracking-wider text-[#363636] mb-1.5" for="form-message">
+			Message <span class="text-error">*</span>
+		</label>
+		<textarea
+			id="form-message"
+			name="message"
+			required
+			rows="5"
+			class="textarea textarea-bordered min-h-32 w-full rounded-sm border-base-300 bg-base-100 text-sm text-[#363636] focus:border-primary"
+			placeholder="Your Message..."
+		></textarea>
+	</div>
+
+	<!-- Honeypot -->
 	<div class="hidden" aria-hidden="true">
 		<label>
 			Leave this field empty
@@ -28,12 +73,15 @@
 		</label>
 	</div>
 
-	<p class="text-base-content/60 text-xs leading-relaxed">
-		Sending this form does not create a lawyer-client relationship. Please do not include confidential
-		information. We use the details you provide only to respond to your enquiry.
+	<p class="text-[#777777] text-xs leading-relaxed">
+		Sending this form does not create a solicitor-client relationship. Please do not include confidential information.
 	</p>
 
-	<button type="submit" class="btn btn-primary min-h-11 self-start px-8">Send message</button>
+
+	<button type="submit" class="btn btn-primary min-h-10 self-start rounded-sm px-6 text-xs font-bold tracking-wider uppercase shadow-xs hover:bg-primary/90 flex items-center gap-2">
+		<span>Send Message</span>
+		<Icon name="lucide:send" class="h-3.5 w-3.5" />
+	</button>
 
 	<p id="contact-form-status" class="text-sm" role="status" aria-live="polite"></p>
 </form>
@@ -48,7 +96,7 @@
 
 		const submitButton = form.querySelector('button[type="submit"]') as HTMLButtonElement | null;
 		submitButton?.setAttribute('disabled', 'true');
-		status.className = 'alert alert-info alert-soft text-sm';
+		status.className = 'alert alert-info alert-soft text-sm mt-3';
 		status.textContent = 'Sending…';
 
 		try {
@@ -59,17 +107,19 @@
 			});
 
 			if (response.ok) {
-				status.className = 'alert alert-success alert-soft text-sm';
-				status.textContent = "Thank you — your message has been sent. We'll be in touch shortly.";
+				status.className = 'alert alert-success alert-soft text-sm mt-3';
+				status.textContent = "Thank you — your message has been sent.";
 				form.reset();
 			} else {
 				throw new Error('Request failed');
 			}
 		} catch {
-			status.className = 'alert alert-error alert-soft text-sm';
-			status.textContent = 'Something went wrong sending your message. Email info@maawlaw.com directly.';
+			status.className = 'alert alert-error alert-soft text-sm mt-3';
+			status.textContent = 'Something went wrong sending your message. Please email info@maawlaw.com directly.';
 		} finally {
 			submitButton?.removeAttribute('disabled');
 		}
 	});
 </script>
+
+

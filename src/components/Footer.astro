@@ -5,64 +5,137 @@ import Logo from './Logo.astro';
 
 const year = new Date().getFullYear();
 ---
-<footer class="border-accent/70 bg-neutral text-neutral-content border-t-2">
-	<div class="site-shell py-14 md:py-16">
-		<div class="grid gap-12 lg:grid-cols-[1.5fr_1fr_0.8fr_0.8fr] lg:gap-10">
-			<div class="max-w-sm">
-				<a href="/" class="text-neutral-content inline-flex" aria-label="MAAW LAW home">
-					<Logo class="h-12 w-auto" />
+
+<footer class="bg-neutral text-white border-t border-slate-700/80">
+	<div class="site-shell py-12 md:py-16">
+		<div class="grid gap-10 md:grid-cols-3 md:gap-12">
+		<div class="grid gap-10 md:grid-cols-4">
+			<!-- Brand Column -->
+			<div class="space-y-4">
+				<a href="/" class="text-white inline-flex transition-opacity hover:opacity-90" aria-label="MAAW LAW home">
+					<Logo class="h-8 w-auto text-white" />
 				</a>
-				<p class="text-neutral-content/70 mt-6 text-sm leading-relaxed">
-					Boutique international business and regulatory law advice for clients navigating complex
-					markets, transactions, and public policy.
+				<p class="text-xs text-slate-200 leading-relaxed max-w-sm">
+					International Business and Regulatory Law boutique in Toronto, Canada and New York, NY.
 				</p>
-				<a href="mailto:info@maawlaw.com" class="link link-hover mt-5 inline-flex min-h-11 items-center gap-2 text-sm">
-					<Icon name="lucide:mail" class="text-accent h-4 w-4" /> info@maawlaw.com
-				</a>
-			</div>
-
-			<div aria-labelledby="footer-offices">
-				<h2 id="footer-offices" class="text-accent mb-4 text-xs font-semibold tracking-[0.22em] uppercase">Offices</h2>
-				<div class="space-y-4 text-sm">
-					<div>
-						<a href="https://www.google.com/maps/search/?api=1&query=MAAW%20LAW%2C%20Toronto%2C%20Canada" target="_blank" rel="noopener noreferrer" class="link link-hover inline-flex min-h-8 items-center gap-2 font-medium">
-							<Icon name="lucide:map-pin" class="text-accent h-4 w-4 shrink-0" /> Toronto, Canada
-						</a>
-						<a href="tel:+14162745957" class="text-neutral-content/70 link link-hover ml-6 block min-h-8">+1.416.274.5957</a>
-					</div>
-					<div>
-						<a href="https://www.google.com/maps/search/?api=1&query=MAAW%20LAW%2C%20New%20York%2C%20NY" target="_blank" rel="noopener noreferrer" class="link link-hover inline-flex min-h-8 items-center gap-2 font-medium">
-							<Icon name="lucide:map-pin" class="text-accent h-4 w-4 shrink-0" /> New York, NY
-						</a>
-						<a href="tel:+19174455992" class="text-neutral-content/70 link link-hover ml-6 block min-h-8">+1.917.445.5992</a>
-					</div>
-				</div>
-			</div>
-
-			<nav aria-labelledby="footer-explore">
-				<h2 id="footer-explore" class="text-accent mb-4 text-xs font-semibold tracking-[0.22em] uppercase">Explore</h2>
-				<div class="flex flex-col items-start text-sm">
-					{navItems.map((item) => <a href={item.href} class="link link-hover inline-flex min-h-9 items-center">{item.label}</a>)}
-				</div>
-			</nav>
-
-			<div>
-				<h2 class="text-accent mb-4 text-xs font-semibold tracking-[0.22em] uppercase">Connect</h2>
-				<p class="text-neutral-content/70 mb-4 text-sm leading-relaxed">Follow MAAW LAW and Mark Warner.</p>
-				<div class="flex gap-2">
-					<a href="https://twitter.com/maawlaw" target="_blank" rel="noopener noreferrer" class="btn btn-circle btn-sm border-none bg-neutral-content/10 hover:bg-primary" aria-label="MAAW LAW on X">
-						<Icon name="lucide:twitter" class="h-4 w-4" />
+				<div class="flex gap-3 pt-1">
+					<a
+						href="https://twitter.com/maawlaw"
+						target="_blank"
+						rel="noopener noreferrer"
+						class="flex h-8 w-8 items-center justify-center rounded-sm bg-white/15 text-white hover:bg-primary transition-colors"
+						aria-label="Twitter / X @maawlaw"
+					>
+						<Icon name="lucide:twitter" class="h-4 w-4 text-white" />
 					</a>
-					<a href="https://ca.linkedin.com/pub/mark-warner/56/84/14a" target="_blank" rel="noopener noreferrer" class="btn btn-circle btn-sm border-none bg-neutral-content/10 hover:bg-primary" aria-label="Mark Warner on LinkedIn">
-						<Icon name="lucide:linkedin" class="h-4 w-4" />
+					<a
+						href="https://ca.linkedin.com/pub/mark-warner/56/84/14a"
+						target="_blank"
+						rel="noopener noreferrer"
+						class="flex h-8 w-8 items-center justify-center rounded-sm bg-white/15 text-white hover:bg-primary transition-colors"
+						aria-label="Mark Warner on LinkedIn"
+					>
+						<Icon name="lucide:linkedin" class="h-4 w-4 text-white" />
+					</a>
+					<a
+						href="https://flip.it/0B14E"
+						target="_blank"
+						rel="noopener noreferrer"
+						class="flex h-8 w-8 items-center justify-center rounded-sm bg-white/15 text-white hover:bg-primary transition-colors"
+						aria-label="Mark Warner on Flipboard"
+					>
+						<Icon name="lucide:rss" class="h-4 w-4 text-white" />
+					</a>
+				</div>
+			</div>
+
+			<!-- Contact Column -->
+			<div class="space-y-3">
+				<h2 class="text-white text-xs font-bold tracking-widest uppercase">Contact</h2>
+				<div class="space-y-2 text-xs">
+					<p class="flex items-center gap-2">
+						<Icon name="lucide:map-pin" class="h-3.5 w-3.5 text-slate-300 shrink-0" />
+						<span class="text-slate-200">Toronto, Canada</span>
+					</p>
+					<p class="flex items-center gap-2 pl-5">
+						<a href="tel:+14162745957" class="text-slate-200 hover:text-white hover:underline transition-colors">+1.416.274.5957</a>
+					</p>
+					<p class="flex items-center gap-2 pt-1">
+						<Icon name="lucide:map-pin" class="h-3.5 w-3.5 text-slate-300 shrink-0" />
+						<span class="text-slate-200">New York, NY</span>
+					</p>
+					<p class="flex items-center gap-2 pl-5">
+						<a href="tel:+19174455992" class="text-slate-200 hover:text-white hover:underline transition-colors">+1.917.445.5992</a>
+					</p>
+					<p class="flex items-center gap-2 pt-1">
+						<Icon name="lucide:mail" class="h-3.5 w-3.5 text-slate-300 shrink-0" />
+						<a href="mailto:info@maawlaw.com" class="text-slate-200 hover:text-white hover:underline transition-colors">info@maawlaw.com</a>
+					</p>
+				</div>
+			</div>
+
+			<!-- Menu Column -->
+			<div class="space-y-3">
+				<h2 class="text-white text-xs font-bold tracking-widest uppercase">Menu</h2>
+				<nav aria-label="Footer">
+					<ul class="space-y-1.5 text-xs">
+						{navItems.map((item) => (
+							<li>
+								<a href={item.href} class="text-slate-200 hover:text-white hover:underline transition-colors">
+									{item.label}
+								</a>
+							</li>
+						))}
+					</ul>
+				</nav>
+			</div>
+
+			<!-- Social Column -->
+			<div class="space-y-3 md:justify-self-end">
+				<h2 class="text-white text-xs font-bold tracking-widest uppercase md:text-right">Follow Us</h2>
+				<div class="flex gap-3 md:justify-end">
+					<a
+						href="https://twitter.com/maawlaw"
+						target="_blank"
+						rel="noopener noreferrer"
+						class="flex h-8 w-8 items-center justify-center rounded-sm bg-white/15 text-white hover:bg-primary transition-colors"
+						aria-label="Twitter / X @maawlaw"
+					>
+						<Icon name="lucide:twitter" class="h-4 w-4 text-white" />
+					</a>
+					<a
+						href="https://ca.linkedin.com/pub/mark-warner/56/84/14a"
+						target="_blank"
+						rel="noopener noreferrer"
+						class="flex h-8 w-8 items-center justify-center rounded-sm bg-white/15 text-white hover:bg-primary transition-colors"
+						aria-label="Mark Warner on LinkedIn"
+					>
+						<Icon name="lucide:linkedin" class="h-4 w-4 text-white" />
+					</a>
+					<a
+						href="https://flip.it/0B14E"
+						target="_blank"
+						rel="noopener noreferrer"
+						class="flex h-8 w-8 items-center justify-center rounded-sm bg-white/15 text-white hover:bg-primary transition-colors"
+						aria-label="Mark Warner on Flipboard"
+					>
+						<Icon name="lucide:rss" class="h-4 w-4 text-white" />
 					</a>
 				</div>
 			</div>
 		</div>
 
-		<div class="border-neutral-content/15 text-neutral-content/55 mt-12 flex flex-col gap-3 border-t pt-6 text-xs md:flex-row md:items-center md:justify-between">
-			<p>Copyright {year} MAAW LAW. All Rights Reserved.</p>
-			<p class="max-w-2xl leading-relaxed md:text-right">This website is for general information only and is not legal advice. Contacting us does not create a lawyer-client relationship.</p>
+		<!-- Bottom Bar -->
+		<div class="mt-10 border-t border-slate-700/80 pt-6 text-[11px] text-slate-400 flex flex-col sm:flex-row items-center justify-between gap-3">
+			<p>&copy; {year} MAAWLAW. All Rights Reserved.</p>
+			<p>
+				Website optimized by <a href="https://yyz.digital" target="_blank" rel="noopener noreferrer" class="text-slate-300 hover:text-white transition-colors underline decoration-slate-600 underline-offset-2">YYZ Digital</a>
+			</p>
 		</div>
 	</div>
 </footer>
+
+
+
+
+

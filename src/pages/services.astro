@@ -4,8 +4,6 @@ import PageIntro from '../components/PageIntro.astro';
 import Accordion from '../components/Accordion.astro';
 import { getCollection } from 'astro:content';
 
-// The file() loader doesn't preserve JSON array order, so sort explicitly
-// to match the source order (Trade → Government Finance → Compliance → CSR → Governance → IP).
 const serviceOrder = [
 	'trade-competition-investment',
 	'government-finance-and-procurement',
@@ -21,14 +19,19 @@ const sections = services
 ---
 
 <Layout
-	title="Services"
-	description="MAAW LAW's practice areas: trade, competition and investment law, government finance and procurement, compliance, corporate social responsibility, corporate governance, and intellectual property."
+	title="Services | MAAW LAW"
+	description="MAAW LAW practice areas: Trade, Competition, Investment, Government Finance and Procurement, Compliance, Corporate Social Responsibility, Corporate Governance, and Intellectual Property."
 >
-	<PageIntro title="Services" kicker="Practice" />
+	<PageIntro title="SERVICES" />
 
-	<section class="site-shell py-16 md:py-20">
-		<div class="mx-auto w-full max-w-7xl">
-			<Accordion sections={sections} />
+	<section class="site-shell py-12 sm:py-16 md:py-20">
+		<div class="max-w-7xl mx-auto">
+			<div class="space-y-4">
+				<Accordion sections={sections} />
+			</div>
 		</div>
 	</section>
 </Layout>
+
+
+

@@ -1,18 +1,25 @@
 ---
 import { Image } from 'astro:assets';
-import photo from '../assets/images/people/mark-warner-color.webp';
+import photo from '../assets/images/people/mark-warner-profile.webp';
 ---
 
-<div class="border-base-300 bg-base-200 mt-10 flex flex-col gap-4 rounded-sm border p-5 sm:flex-row sm:items-start">
-	<Image src={photo} alt="Mark Warner" widths={[80, 160]} sizes="80px" class="h-20 w-20 shrink-0 rounded-full object-cover shadow-sm" />
-	<div class="text-sm leading-relaxed">
-		<p class="mb-1 font-semibold">Mark Warner</p>
-		<p class="text-base-content/70">
-			Mark is a business-oriented, results-driven, senior international business and regulatory expert
-			with private practice, government and academic experience in Canada, the United States, Europe and
-			major emerging markets. He advises on international competition, trade, investment and regulatory
-			matters, and on corporate compliance and corporate social responsibility.
-			<a href="/people/" class="link link-primary">Read Mark's full bio &rarr;</a>
+<div class="mt-12 rounded-sm border border-base-300 bg-base-100 p-6 shadow-2xs flex flex-col sm:flex-row items-center sm:items-start gap-5">
+	<Image src={photo} alt="Mark Warner" widths={[80, 160]} sizes="80px" class="h-20 w-20 rounded-full object-cover border border-base-300 shadow-xs shrink-0" />
+	<div class="text-center sm:text-left text-sm leading-relaxed space-y-1.5">
+		<div>
+			<p class="font-sans text-base font-bold text-[#363636]">Mark Warner</p>
+			<p class="text-xs text-[#888888] font-semibold tracking-wider uppercase">Principal &middot; MAAW LAW</p>
+		</div>
+		<p class="text-xs sm:text-sm text-[#555555] max-w-xl">
+			Mark Warner is a business-oriented, results-driven, senior international business and regulatory expert with private practice, government, and academic experience in Canada, the United States, Europe and major emerging markets.
 		</p>
+		<div class="pt-1">
+			<a href="/people/" class="text-xs font-bold text-primary hover:underline uppercase tracking-wider transition-colors">
+				Read Mark Warner Biography &rarr;
+			</a>
+		</div>
 	</div>
 </div>
+
+
+

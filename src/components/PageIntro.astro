@@ -1,18 +1,27 @@
 ---
 interface Props {
 	title: string;
-	kicker?: string;
+	subtitle?: string;
 	titleAs?: 'h1' | 'p';
 }
 
-const { title, kicker, titleAs = 'h1' } = Astro.props;
+const { title, subtitle, titleAs = 'h1' } = Astro.props;
 const TitleTag = titleAs;
 ---
 
-<section class="border-base-300 bg-base-100 border-b">
-	<div class="site-shell py-10 text-center sm:py-12 md:py-14">
-		{kicker && <p class="text-accent mb-3 text-xs font-semibold tracking-[0.3em] uppercase">{kicker}</p>}
-		<TitleTag class="font-serif text-primary text-3xl font-bold tracking-[0.14em] uppercase md:text-4xl">{title}</TitleTag>
-		<div class="bg-accent mx-auto mt-5 h-0.5 w-12" aria-hidden="true"></div>
+<section class="relative isolate overflow-hidden bg-primary text-white py-12 sm:py-16 text-center">
+	<div class="site-shell relative z-10 max-w-7xl mx-auto">
+		<TitleTag class="font-sans text-2xl sm:text-3xl md:text-4xl font-bold tracking-wider uppercase text-white">
+			{title}
+		</TitleTag>
+		{subtitle && (
+			<p class="mt-2 text-xs sm:text-sm text-white/80 max-w-xl mx-auto leading-relaxed">
+				{subtitle}
+			</p>
+		)}
+		<div class="mx-auto mt-4 h-0.5 w-12 bg-accent" aria-hidden="true"></div>
 	</div>
 </section>
+
+
+

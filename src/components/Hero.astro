@@ -7,14 +7,25 @@ interface Props {
 	variant: 'cycle' | 'static';
 	title?: string;
 	kicker?: string;
-	/** Use `p` when the page already has a content H1 (e.g. a biography). */
+	subtitle?: string;
 	titleAs?: 'h1' | 'p';
 	images: ImageMetadata[];
 	alts?: string[];
 	objectPositions?: string[];
 }
 
-const { variant, title, kicker, titleAs = 'h1', images, alts = [], objectPositions = [] } = Astro.props;
+const { 
+	variant, 
+	title, 
+	kicker, 
+	subtitle, 
+	titleAs = 'h1', 
+	images, 
+	alts = [], 
+	objectPositions = [] 
+} = Astro.props;
+
+
 const autoplayMs = 6000;
 const TitleTag = titleAs;
 ---
@@ -22,13 +33,14 @@ const TitleTag = titleAs;
 {
 	variant === 'cycle' ? (
 		<section
-			class="hero-cycle relative isolate h-[clamp(18rem,56.25vw,46rem)] w-full overflow-hidden bg-neutral"
+			class="hero-cycle relative isolate h-[22rem] sm:h-[28rem] md:h-[34rem] lg:h-[38rem] w-full overflow-hidden bg-neutral text-neutral-content"
 			aria-roledescription="carousel"
-			aria-label="Cityscapes from markets where MAAW LAW advises clients"
+			aria-label="MAAW LAW international locations and regulatory hubs"
 			tabindex="0"
 			data-autoplay={autoplayMs}
 		>
-			<div class="absolute inset-0">
+			<!-- Slides Background -->
+			<div class="absolute inset-0 z-0">
 				{images.map((image, i) => (
 					<figure
 						class:list={['hero-cycle__slide absolute inset-0 m-0', i === 0 ? 'is-active' : '']}
@@ -42,34 +54,40 @@ const TitleTag = titleAs;
 							loading={i === 0 ? 'eager' : 'lazy'}
 							fetchpriority={i === 0 ? 'high' : 'auto'}
 							style={`object-position: ${objectPositions[i] ?? 'center'};`}
-							class="h-full w-full object-cover object-center"
+							class="h-full w-full object-cover"
 						/>
+						<!-- Subtle vignette overlay -->
+						<div class="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-black/20 z-10" />
 					</figure>
 				))}
 			</div>
 
-			<button type="button" class="btn btn-circle btn-sm hero-cycle__btn left-3 md:left-6" data-dir="-1" aria-label="Previous image">
+			<!-- Navigation Arrow Controls -->
+			<button type="button" class="btn btn-circle btn-sm hero-cycle__btn left-3 sm:left-6" data-dir="-1" aria-label="Previous slide">
 				<Icon name="lucide:chevron-left" class="h-5 w-5" />
 			</button>
-			<button type="button" class="btn btn-circle btn-sm hero-cycle__btn right-3 md:right-6" data-dir="1" aria-label="Next image">
+			<button type="button" class="btn btn-circle btn-sm hero-cycle__btn right-3 sm:right-6" data-dir="1" aria-label="Next slide">
 				<Icon name="lucide:chevron-right" class="h-5 w-5" />
 			</button>
 
-			<div class="absolute inset-x-0 bottom-4 z-10 flex justify-center gap-2" role="tablist" aria-label="Hero images">
+			<!-- Slide Indicator Tabs -->
+			<div class="absolute inset-x-0 bottom-4 z-20 flex justify-center items-center gap-2 px-4" role="tablist" aria-label="Hero slide indicators">
 				{images.map((_, i) => (
 					<button
 						type="button"
-						class:list={['hero-cycle__dot', i === 0 && 'is-active']}
+						class:list={[
+							'hero-cycle__dot h-2.5 rounded-full transition-all duration-300',
+							i === 0 ? 'is-active w-8 bg-white' : 'w-2.5 bg-white/50 hover:bg-white/80'
+						]}
 						data-index={i}
-						aria-label={alts[i] || `Show image ${i + 1}`}
+						aria-label={alts[i] || `Show slide ${i + 1}`}
 						aria-current={i === 0 ? 'true' : undefined}
 					/>
 				))}
 			</div>
-			<div class="bg-accent absolute inset-x-0 bottom-0 z-10 h-0.5" aria-hidden="true"></div>
 		</section>
 	) : (
-		<section class="hero relative isolate h-56 w-full overflow-hidden text-primary-content sm:h-64 md:h-80 xl:h-96">
+		<section class="hero relative isolate h-44 sm:h-52 md:h-64 w-full overflow-hidden text-white">
 			<Image
 				src={images[0]}
 				alt={alts[0] ?? ''}
@@ -79,18 +97,22 @@ const TitleTag = titleAs;
 				fetchpriority="high"
 				class="absolute inset-0 z-0 h-full w-full object-cover object-center"
 			/>
-			<div class="absolute inset-0 z-[1] bg-gradient-to-t from-neutral/80 via-neutral/50 to-neutral/25"></div>
-			<div class="hero-content relative z-10 max-w-3xl flex-col items-center px-4 text-center">
+			<div class="absolute inset-0 z-[1] bg-primary/80"></div>
+			<div class="hero-content relative z-10 max-w-7xl w-full flex-col items-center px-4 text-center">
 				{kicker && (
-					<p class="mb-3 text-xs font-semibold tracking-[0.32em] text-accent uppercase">{kicker}</p>
+					<p class="mb-2 text-xs font-bold tracking-[0.25em] text-accent uppercase">{kicker}</p>
 				)}
 				{title && (
-					<TitleTag class="font-serif text-3xl font-bold tracking-[0.18em] text-primary-content uppercase drop-shadow md:text-5xl">
+					<TitleTag class="font-sans text-2xl sm:text-3xl md:text-4xl font-bold tracking-wider text-white uppercase">
 						{title}
 					</TitleTag>
 				)}
+				{subtitle && (
+					<p class="mt-2 text-xs sm:text-sm text-white/85 max-w-xl">
+						{subtitle}
+					</p>
+				)}
 			</div>
-			<div class="bg-accent absolute inset-x-0 bottom-0 z-10 h-0.5" aria-hidden="true"></div>
 		</section>
 	)
 }
@@ -98,7 +120,7 @@ const TitleTag = titleAs;
 <style>
 	.hero-cycle__slide {
 		opacity: 0;
-		transition: opacity 500ms ease;
+		transition: opacity 700ms ease-in-out;
 		pointer-events: none;
 	}
 
@@ -111,41 +133,21 @@ const TitleTag = titleAs;
 	.hero-cycle__btn {
 		position: absolute;
 		top: 50%;
-		z-index: 10;
+		z-index: 25;
 		transform: translateY(-50%);
-		border: none;
-		background: oklch(100% 0 0 / 0.85);
-		color: var(--color-neutral);
+		border: 1px solid rgba(255, 255, 255, 0.4);
+		background: rgba(43, 49, 65, 0.6);
+		color: #ffffff;
+		backdrop-filter: blur(4px);
+		transition: all 0.2s ease;
 	}
 
 	.hero-cycle__btn:hover {
-		background: oklch(100% 0 0);
+		background: rgba(27, 54, 93, 0.9);
+		color: #ffffff;
+		border-color: #1b365d;
 	}
 
-	.hero-cycle__dot {
-		height: 44px;
-		width: 44px;
-		border: none;
-		border-radius: 999px;
-		background: transparent;
-		padding: 0;
-		display: grid;
-		place-items: center;
-		cursor: pointer;
-	}
-
-	.hero-cycle__dot::after {
-		content: '';
-		height: 0.55rem;
-		width: 0.55rem;
-		border-radius: 999px;
-		background: oklch(100% 0 0 / 0.45);
-	}
-
-	.hero-cycle__dot.is-active::after {
-		background: var(--color-accent);
-		width: 1.15rem;
-	}
 
 	@media (prefers-reduced-motion: reduce) {
 		.hero-cycle__slide {
@@ -171,8 +173,15 @@ const TitleTag = titleAs;
 					slides.forEach((slide, i) => slide.classList.toggle('is-active', i === index));
 					dots.forEach((dot, i) => {
 						dot.classList.toggle('is-active', i === index);
-						if (i === index) dot.setAttribute('aria-current', 'true');
-						else dot.removeAttribute('aria-current');
+						if (i === index) {
+							dot.classList.add('w-8', 'bg-white');
+							dot.classList.remove('w-2.5', 'bg-white/50');
+							dot.setAttribute('aria-current', 'true');
+						} else {
+							dot.classList.remove('w-8', 'bg-white');
+							dot.classList.add('w-2.5', 'bg-white/50');
+							dot.removeAttribute('aria-current');
+						}
 					});
 				};
 
@@ -219,3 +228,5 @@ const TitleTag = titleAs;
 		</script>
 	)
 }
+
+

@@ -6,6 +6,7 @@ interface Props {
 const { class: className = 'h-10 w-auto md:h-11' } = Astro.props;
 ---
 
+
 <svg
 	xmlns="http://www.w3.org/2000/svg"
 	viewBox="0 0 420 88"
@@ -16,22 +17,29 @@ const { class: className = 'h-10 w-auto md:h-11' } = Astro.props;
 >
 	<text
 		x="210"
-		y="50"
+		y="48"
 		text-anchor="middle"
 		font-family="Libre Baskerville, Georgia, 'Times New Roman', serif"
-		font-size="42"
+		font-size="40"
 		font-weight="700"
-		letter-spacing="1.5">MAAW LAW</text
-	>
+		letter-spacing="2.5"
+		fill="currentColor"
+	>MAAW LAW</text>
+	<!-- Subtle silver divider line -->
+	<line x1="80" y1="58" x2="340" y2="58" stroke="#94a3b8" stroke-width="1.2" stroke-opacity="0.85" />
+
 	<text
 		x="210"
-		y="76"
+		y="75"
 		text-anchor="middle"
 		font-family="Montserrat Variable, Montserrat, sans-serif"
-		font-size="9.4"
+		font-size="8.8"
 		font-weight="600"
-		letter-spacing="1.35"
-		textLength="392"
-		lengthAdjust="spacing">INTERNATIONAL BUSINESS &amp; REGULATORY LAW</text
-	>
+		letter-spacing="2"
+		textLength="380"
+		lengthAdjust="spacing"
+		fill="currentColor"
+		fill-opacity="0.85"
+	>INTERNATIONAL BUSINESS &amp; REGULATORY LAW</text>
 </svg>
+

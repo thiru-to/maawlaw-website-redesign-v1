@@ -14,27 +14,97 @@ export const getStaticPaths = (async ({ paginate }) => {
 }) satisfies GetStaticPaths;
 
 const { page } = Astro.props;
+
+const categories = [
+	'All',
+	'Media Interviews',
+	'Commentaries',
+	'Speeches and Conference Panels',
+	'Conference Video Clips',
+	'Publications',
+];
 ---
 
-<Layout title="News" description="Media interviews, commentary, and press mentions from MAAW LAW.">
-	<PageIntro title="News" kicker="Commentary" />
+<Layout
+	title="News | MAAW LAW"
+	description="Media interviews, television broadcasts, articles, and policy commentary from Mark Warner and MAAW LAW."
+>
+	<PageIntro title="NEWS" />
 
-	<section class="site-shell py-16 md:py-20">
-		<div class="mx-auto w-full max-w-7xl">
-			{
-				page.data.map((article) => (
-					<ArticleCard
-						title={article.data.title}
-						date={article.data.date}
-						category={article.data.category}
-						excerpt={article.data.excerpt}
-						href={`/${article.id}/`}
-						heading="h2"
-					/>
-				))
-			}
+	<section class="site-shell py-12 sm:py-16 md:py-20">
+		<div class="max-w-7xl mx-auto">
+			<!-- Category filter buttons -->
 
-			<Pagination currentPage={page.currentPage} lastPage={page.lastPage} basePath="/news/" />
+			<div class="mb-10 flex flex-wrap items-center justify-center gap-2.5">
+				{categories.map((cat, idx) => (
+					<button
+						type="button"
+						class:list={[
+							'news-filter-btn px-4 py-2 rounded-full text-xs font-semibold tracking-wider uppercase transition-all cursor-pointer border',
+							idx === 0
+								? 'is-active bg-primary text-white border-primary shadow-xs'
+								: 'bg-base-100 text-[#555555] border-base-300 hover:bg-base-200 hover:text-primary hover:border-primary/40'
+						]}
+						data-category={cat === 'All' ? 'all' : cat}
+					>
+						{cat}
+					</button>
+				))}
+			</div>
+
+
+			<!-- Articles Grid -->
+			<div id="articles-grid" class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+				{
+					page.data.map((article) => (
+						<div class="article-item" data-category={article.data.category}>
+							<ArticleCard
+								title={article.data.title}
+								category={article.data.category}
+								excerpt={article.data.excerpt}
+								href={`/${article.id}/`}
+								sourceName={article.data.sourceName}
+								isVideo={Boolean(article.data.video)}
+								heading="h2"
+							/>
+						</div>
+					))
+				}
+
+			</div>
+
+			<!-- Pagination -->
+			<div class="mt-12">
+				<Pagination currentPage={page.currentPage} lastPage={page.lastPage} basePath="/news/" />
+			</div>
 		</div>
 	</section>
 </Layout>
+
+<script>
+	const buttons = document.querySelectorAll('.news-filter-btn');
+	const items = document.querySelectorAll('.article-item') as NodeListOf<HTMLElement>;
+
+	buttons.forEach((btn) => {
+		btn.addEventListener('click', () => {
+			const target = btn.getAttribute('data-category');
+			buttons.forEach((b) => {
+				b.classList.remove('is-active', 'bg-primary', 'text-white');
+				b.classList.add('bg-base-200', 'text-base-content/75');
+			});
+			btn.classList.add('is-active', 'bg-primary', 'text-white');
+			btn.classList.remove('bg-base-200', 'text-base-content/75');
+
+			items.forEach((item) => {
+				const cat = item.getAttribute('data-category');
+				if (target === 'all' || cat === target) {
+					item.style.display = 'block';
+				} else {
+					item.style.display = 'none';
+				}
+			});
+		});
+	});
+</script>
+
+

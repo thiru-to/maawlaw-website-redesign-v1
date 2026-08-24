@@ -4,8 +4,9 @@ import Hero from '../components/Hero.astro';
 import ArticleCard from '../components/ArticleCard.astro';
 import { Image } from 'astro:assets';
 import { getCollection } from 'astro:content';
+import { Icon } from 'astro-icon/components';
 
-import toronto from '../assets/images/hero/toronto-panorama.jpg';
+import toronto from '../assets/images/hero/toronto.webp';
 import nyc from '../assets/images/hero/nyc.webp';
 import paris from '../assets/images/hero/paris.webp';
 import capetown from '../assets/images/hero/capetown.webp';
@@ -15,12 +16,12 @@ import markWarnerPhoto from '../assets/images/people/mark-warner-profile.webp';
 
 const heroImages = [toronto, nyc, paris, capetown, rio, bangkok];
 const heroAlts = [
-	'Toronto skyline with the CN Tower',
-	'New York City skyline at sunset',
-	'Eiffel Tower along the Seine in Paris',
-	'Cape Town and Table Mountain from the air',
-	'Rio de Janeiro harbour and Sugarloaf Mountain',
-	'Bangkok skyline along the Chao Phraya River',
+	'Toronto, Canada',
+	'New York, NY',
+	'Paris, France',
+	'Cape Town, South Africa',
+	'Rio de Janeiro, Brazil',
+	'Bangkok, Thailand',
 ];
 
 const articles = (await getCollection('articles')).sort(
@@ -30,58 +31,116 @@ const latestArticles = articles.slice(0, 3);
 ---
 
 <Layout
-	title="MAAW LAW"
-	description="MAAW LAW is a boutique international business and regulatory law firm in Toronto, Canada and New York, NY advising on international competition, foreign investment, and international trade."
+	title="MAAW LAW | International Business and Regulatory Law"
+	description="MAAW LAW is a boutique international business and regulatory law firm in Toronto and New York advising on the magic circle of international competition, foreign investment, and international trade."
 >
-	<Hero variant="cycle" images={heroImages} alts={heroAlts} objectPositions={['center 30%', 'center', 'center', 'center', 'center', 'center']} />
+	<!-- 1. Hero Slideshow -->
+	<Hero
+		variant="cycle"
+		images={heroImages}
+		alts={heroAlts}
+	/>
 
-	<section class="site-shell py-14 sm:py-16 md:py-20">
-		<div class="grid gap-10 md:grid-cols-[220px_1fr] md:items-start">
-			<Image
-				src={markWarnerPhoto}
-				alt="Mark Warner, Principal of MAAW LAW"
-				widths={[192, 220, 384, 440]}
-				sizes="(min-width: 768px) 220px, 192px"
-				class="border-base-300 mx-auto aspect-[11/14] w-48 rounded-sm border object-cover shadow-sm md:mx-0 md:w-full"
-			/>
-			<div>
-				<p class="text-accent mb-3 text-xs font-semibold tracking-[0.28em] uppercase">The firm</p>
-				<h1 class="font-serif mb-5 text-3xl font-bold tracking-wide md:text-4xl">About us</h1>
-				<p class="text-base-content/80 text-base leading-relaxed md:text-lg">
-					<strong class="text-base-content">MAAW</strong> is a boutique firm with focused expertise in
-					the magic circle of international competition, foreign investment, and international
-					trade. <strong class="text-base-content">Mark Warner</strong>, Principal of MAAW, is a
-					business-oriented, results-driven senior international business and regulatory expert with
-					private practice, government, and academic experience in Canada, the United States, Europe
-					and major emerging markets.
-				</p>
-				<a href="/about/" class="btn btn-outline btn-primary mt-6 min-h-11">
-					Read more about MAAW
-				</a>
+	<!-- 2. About Us Section -->
+	<section class="py-14 sm:py-16 md:py-20 bg-base-100 border-b border-base-200">
+		<div class="site-shell">
+			<div class="grid gap-10 md:grid-cols-[240px_1fr] lg:grid-cols-[280px_1fr] items-start">
+				<div class="mx-auto md:mx-0 w-full max-w-[260px]">
+					<Image
+						src={markWarnerPhoto}
+						alt="Mark Warner, Principal of MAAW LAW"
+						widths={[260, 520]}
+						sizes="260px"
+						class="aspect-[11/14] w-full object-cover rounded-sm border border-base-300 shadow-sm"
+					/>
+				</div>
+
+				<div class="space-y-4">
+					<div>
+						<h1 class="section-title">ABOUT US</h1>
+						<div class="section-title-line"></div>
+					</div>
+
+					<p class="text-base text-[#555555] leading-relaxed pt-2">
+						<strong class="text-[#363636]">MAAW</strong> is a boutique firm with focused expertise in the &ldquo;magic circle&rdquo; of international competition, foreign investment, and international trade. <strong class="text-[#363636]">Mark Warner</strong>, Principal of MAAW is a business-oriented, results-driven, senior international business and regulatory expert with private practice, government, and academic experience in Canada, the United States, Europe and major emerging markets.
+					</p>
+
+					<div class="pt-3 flex flex-wrap gap-4 text-xs font-bold uppercase tracking-wider">
+						<a href="/about/" class="text-primary hover:underline flex items-center gap-1 transition-colors">
+							<span>Read More About the Firm</span>
+							<Icon name="lucide:arrow-right" class="h-3.5 w-3.5" />
+						</a>
+						<span class="text-base-300">&bull;</span>
+						<a href="/people/" class="text-primary hover:underline flex items-center gap-1 transition-colors">
+							<span>Mark Warner Biography</span>
+							<Icon name="lucide:arrow-right" class="h-3.5 w-3.5" />
+						</a>
+					</div>
+				</div>
 			</div>
 		</div>
 	</section>
 
-	<section class="bg-base-200 border-base-300 border-y">
-		<div class="site-shell py-14 sm:py-16 md:py-20">
-			<p class="text-accent mb-3 text-center text-xs font-semibold tracking-[0.28em] uppercase">Commentary</p>
-			<h2 class="font-serif mb-10 text-center text-3xl font-bold tracking-wide md:text-4xl">News</h2>
-			<div class="mx-auto w-full max-w-7xl">
+
+	<!-- 3. Latest Tweets / Social Callout -->
+	<section class="bg-neutral text-white py-12 border-b border-base-300">
+		<div class="site-shell text-center max-w-2xl mx-auto">
+			<div class="flex items-center justify-center gap-2 mb-2 text-accent">
+				<Icon name="lucide:twitter" class="h-6 w-6" />
+				<h2 class="font-sans text-base font-bold tracking-widest uppercase text-white">LATEST TWEETS</h2>
+			</div>
+			<div class="w-10 h-0.5 bg-accent mx-auto mb-5"></div>
+
+			<p class="text-sm font-medium">
+				<a
+					href="https://twitter.com/maawlaw"
+					target="_blank"
+					rel="noopener noreferrer"
+					class="text-white hover:text-accent transition-colors underline decoration-accent/60 underline-offset-4"
+				>
+					<em>Follow us @ maawlaw</em>
+				</a>
+			</p>
+
+			<p class="mt-3 text-xs text-slate-300 italic">
+				Tweets should not be construed as legal advice
+			</p>
+
+		</div>
+	</section>
+
+	<!-- 4. News Section -->
+	<section class="py-14 sm:py-16 md:py-20 bg-base-200/50">
+		<div class="site-shell">
+			<div class="text-center mb-10">
+				<h2 class="section-title">NEWS</h2>
+				<div class="section-title-line mx-auto"></div>
+			</div>
+
+			<div class="grid gap-6 md:grid-cols-3">
 				{
 					latestArticles.map((article) => (
 						<ArticleCard
 							title={article.data.title}
-							date={article.data.date}
 							category={article.data.category}
 							excerpt={article.data.excerpt}
 							href={`/${article.id}/`}
+							sourceName={article.data.sourceName}
+							isVideo={Boolean(article.data.video)}
 						/>
 					))
 				}
+
+
 			</div>
-			<div class="mt-10 text-center">
-				<a href="/news/" class="btn btn-outline btn-primary min-h-11">View all news</a>
+
+			<div class="mt-12 text-center">
+				<a href="/news/" class="btn btn-outline btn-primary rounded-sm px-6 text-xs font-bold tracking-wider uppercase">
+					View All News &rarr;
+				</a>
 			</div>
 		</div>
 	</section>
 </Layout>
+
+
