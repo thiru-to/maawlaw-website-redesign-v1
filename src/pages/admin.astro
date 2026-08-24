@@ -1,0 +1,607 @@
+---
+import Layout from '../layouts/Layout.astro';
+import PageIntro from '../components/PageIntro.astro';
+import { Icon } from 'astro-icon/components';
+
+const categories = [
+	'Media Interviews',
+	'Commentaries',
+	'Conference Video Clips',
+	'Media Recognition',
+	'Publications',
+	'Speeches and Conference Panels',
+];
+---
+
+<Layout
+	title="Admin Article Creator | MAAW LAW"
+	description="Internal admin tool for publishing news articles and commentaries."
+>
+	<PageIntro title="ARTICLE PUBLISHER" />
+
+	<section class="site-shell py-12 sm:py-16">
+		<div class="max-w-4xl mx-auto">
+			<!-- LOGIN VIEW -->
+			<div id="login-section" class="max-w-md mx-auto rounded-sm border border-base-300 bg-base-100 p-8 shadow-sm">
+				<div class="text-center mb-6">
+					<div class="inline-flex h-12 w-12 items-center justify-center rounded-full bg-primary/10 text-primary mb-3">
+						<Icon name="lucide:lock" class="h-6 w-6" />
+					</div>
+					<h2 class="font-sans text-xl font-bold text-[#363636]">Admin Access</h2>
+					<p class="text-xs text-[#555555] mt-1">Enter the password or PIN to create and publish articles.</p>
+				</div>
+
+				<form id="login-form" class="space-y-4">
+					<div>
+						<label for="admin-password" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">
+							Password / PIN
+						</label>
+						<input
+							type="password"
+							id="admin-password"
+							required
+							autocomplete="current-password"
+							placeholder="Enter password..."
+							class="input input-bordered w-full rounded-sm text-sm focus:border-primary"
+						/>
+					</div>
+
+					<div id="login-error" class="hidden rounded-sm bg-error/10 border border-error/20 p-3 text-xs text-error font-medium"></div>
+
+					<button
+						type="submit"
+						id="login-btn"
+						class="btn btn-primary w-full rounded-sm text-xs font-bold tracking-wider uppercase min-h-11 cursor-pointer"
+					>
+						<span>Unlock Editor</span>
+						<Icon name="lucide:arrow-right" class="h-4 w-4" />
+					</button>
+				</form>
+			</div>
+
+			<!-- ARTICLE EDITOR VIEW (Initially Hidden) -->
+			<div id="editor-section" class="hidden space-y-8">
+				<!-- Top Bar with User State -->
+				<div class="flex flex-wrap items-center justify-between gap-4 rounded-sm border border-base-300 bg-base-200 p-4">
+					<div class="flex items-center gap-2">
+						<span class="inline-block h-2.5 w-2.5 rounded-full bg-success"></span>
+						<span class="text-xs font-bold text-slate-700 uppercase tracking-wider">Editor Authenticated</span>
+					</div>
+					<button
+						type="button"
+						id="logout-btn"
+						class="btn btn-xs btn-outline rounded-sm text-xs font-semibold uppercase tracking-wider hover:bg-base-300"
+					>
+						<Icon name="lucide:log-out" class="h-3.5 w-3.5" />
+						<span>Lock & Logout</span>
+					</button>
+				</div>
+
+				<!-- Notification Alert -->
+				<div id="alert-box" class="hidden rounded-sm p-4 text-xs font-medium border transition-all"></div>
+
+				<!-- Article Form -->
+				<form id="article-form" class="rounded-sm border border-base-300 bg-base-100 p-6 sm:p-8 shadow-sm space-y-6">
+					<!-- Headline -->
+					<div>
+						<label for="form-title" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">
+							Article Headline / Title <span class="text-error">*</span>
+						</label>
+						<input
+							type="text"
+							id="form-title"
+							name="title"
+							required
+							placeholder="e.g. Mark Warner Discusses USMCA Renewal on CBC News"
+							class="input input-bordered w-full rounded-sm text-sm focus:border-primary font-semibold text-[#363636]"
+						/>
+						<p class="text-[11px] text-[#777777] mt-1">
+							Slug preview: <span id="slug-preview" class="font-mono text-primary font-medium">/your-title/</span>
+						</p>
+					</div>
+
+					<!-- Category & Date Row -->
+					<div class="grid gap-4 sm:grid-cols-2">
+						<div>
+							<label for="form-category" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">
+								Category <span class="text-error">*</span>
+							</label>
+							<select
+								id="form-category"
+								name="category"
+								required
+								class="select select-bordered w-full rounded-sm text-sm focus:border-primary"
+							>
+								{categories.map((cat) => (
+									<option value={cat}>{cat}</option>
+								))}
+							</select>
+						</div>
+
+						<div>
+							<label for="form-date" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">
+								Publication Date <span class="text-error">*</span>
+							</label>
+							<input
+								type="date"
+								id="form-date"
+								name="date"
+								required
+								class="input input-bordered w-full rounded-sm text-sm focus:border-primary"
+							/>
+						</div>
+					</div>
+
+					<!-- Tags -->
+					<div>
+						<label for="form-tags" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">
+							Topic Tags (Comma-separated)
+						</label>
+						<input
+							type="text"
+							id="form-tags"
+							name="tags"
+							placeholder="e.g. USMCA, Tariffs, Trade Disputes, Donald Trump"
+							class="input input-bordered w-full rounded-sm text-sm focus:border-primary"
+						/>
+						<p class="text-[11px] text-[#777777] mt-1">Separate keywords with commas.</p>
+					</div>
+
+					<!-- Excerpt -->
+					<div>
+						<label for="form-excerpt" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">
+							Article Excerpt / Summary <span class="text-error">*</span>
+						</label>
+						<textarea
+							id="form-excerpt"
+							name="excerpt"
+							rows="3"
+							required
+							placeholder="Short 2-3 sentence overview used in news cards and social previews..."
+							class="textarea textarea-bordered w-full rounded-sm text-sm focus:border-primary leading-relaxed"
+						></textarea>
+					</div>
+
+					<!-- Source Publication Details -->
+					<div class="rounded-sm bg-base-200 border border-base-300 p-4 space-y-4">
+						<h3 class="font-sans text-xs font-bold uppercase tracking-wider text-[#363636] flex items-center gap-1.5">
+							<Icon name="lucide:newspaper" class="h-4 w-4 text-primary" />
+							<span>Original Source & Media Link (Optional)</span>
+						</h3>
+						<div class="grid gap-4 sm:grid-cols-2">
+							<div>
+								<label for="form-source-name" class="block text-[11px] font-bold uppercase tracking-wider text-slate-700 mb-1">
+									Source / Broadcaster Name
+								</label>
+								<input
+									type="text"
+									id="form-source-name"
+									name="sourceName"
+									placeholder="e.g. CBC News The National, BNN Bloomberg"
+									class="input input-bordered input-sm w-full rounded-sm text-xs focus:border-primary"
+								/>
+							</div>
+
+							<div>
+								<label for="form-source-url" class="block text-[11px] font-bold uppercase tracking-wider text-slate-700 mb-1">
+									Source URL
+								</label>
+								<input
+									type="url"
+									id="form-source-url"
+									name="sourceUrl"
+									placeholder="https://www.cbc.ca/player/..."
+									class="input input-bordered input-sm w-full rounded-sm text-xs focus:border-primary"
+								/>
+							</div>
+						</div>
+					</div>
+
+					<!-- Video Embed (Optional) -->
+					<div class="rounded-sm bg-base-200 border border-base-300 p-4 space-y-4">
+						<h3 class="font-sans text-xs font-bold uppercase tracking-wider text-[#363636] flex items-center gap-1.5">
+							<Icon name="lucide:video" class="h-4 w-4 text-primary" />
+							<span>Video Embed (Optional)</span>
+						</h3>
+						<div class="grid gap-4 sm:grid-cols-[1fr_2fr]">
+							<div>
+								<label for="form-video-provider" class="block text-[11px] font-bold uppercase tracking-wider text-slate-700 mb-1">
+									Provider
+								</label>
+								<select
+									id="form-video-provider"
+									name="videoProvider"
+									class="select select-bordered select-sm w-full rounded-sm text-xs focus:border-primary"
+								>
+									<option value="other">Other / Embed</option>
+									<option value="bnn-bloomberg">BNN Bloomberg</option>
+									<option value="brightcove">Brightcove</option>
+								</select>
+							</div>
+
+							<div>
+								<label for="form-video-embed" class="block text-[11px] font-bold uppercase tracking-wider text-slate-700 mb-1">
+									Video Embed / Iframe URL
+								</label>
+								<input
+									type="url"
+									id="form-video-embed"
+									name="videoEmbedUrl"
+									placeholder="https://www.cbc.ca/i/phoenix/player/syndicate/?sourceId=..."
+									class="input input-bordered input-sm w-full rounded-sm text-xs focus:border-primary"
+								/>
+							</div>
+						</div>
+					</div>
+
+					<!-- Body Content (Markdown) -->
+					<div class="space-y-2">
+						<div class="flex flex-wrap items-center justify-between gap-2">
+							<label for="form-content" class="block text-xs font-bold uppercase tracking-wider text-slate-700">
+								Article Content Body <span class="text-error">*</span>
+							</label>
+							<!-- Tab toggle -->
+							<div class="join">
+								<button type="button" id="tab-write" class="join-item btn btn-xs btn-active bg-primary text-white border-primary">Write</button>
+								<button type="button" id="tab-preview" class="join-item btn btn-xs btn-outline">Preview</button>
+							</div>
+						</div>
+
+						<!-- Formatting Toolbar -->
+						<div id="editor-toolbar" class="flex flex-wrap items-center gap-1 border border-base-300 rounded-t-sm bg-base-200 p-1.5">
+							<button type="button" data-format="bold" class="btn btn-ghost btn-xs text-xs font-bold px-2" title="Bold">B</button>
+							<button type="button" data-format="italic" class="btn btn-ghost btn-xs italic px-2" title="Italic">I</button>
+							<button type="button" data-format="h2" class="btn btn-ghost btn-xs font-bold px-2" title="Heading 2">H2</button>
+							<button type="button" data-format="link" class="btn btn-ghost btn-xs px-2" title="Insert Link">
+								<Icon name="lucide:link" class="h-3.5 w-3.5" />
+							</button>
+							<button type="button" data-format="quote" class="btn btn-ghost btn-xs px-2" title="Quote">
+								<Icon name="lucide:quote" class="h-3.5 w-3.5" />
+							</button>
+							<button type="button" data-format="list" class="btn btn-ghost btn-xs px-2" title="Bullet List">
+								<Icon name="lucide:list" class="h-3.5 w-3.5" />
+							</button>
+						</div>
+
+						<!-- Editor Textarea -->
+						<textarea
+							id="form-content"
+							name="content"
+							rows="10"
+							required
+							placeholder="Write your article in Markdown here...&#10;&#10;Mark Warner was featured on CBC News discussing the USMCA renewal..."
+							class="textarea textarea-bordered w-full rounded-b-sm rounded-t-none text-sm focus:border-primary leading-relaxed font-mono"
+						></textarea>
+
+						<!-- Preview Container (Hidden by default) -->
+						<div
+							id="content-preview"
+							class="hidden rounded-sm border border-base-300 bg-base-100 p-6 min-h-[240px] prose max-w-none text-sm"
+						></div>
+					</div>
+
+					<!-- Form Actions -->
+					<div class="pt-4 border-t border-base-200 flex flex-wrap items-center justify-between gap-4">
+						<div class="flex items-center gap-2">
+							<button
+								type="submit"
+								id="publish-btn"
+								class="btn btn-primary rounded-sm text-xs font-bold tracking-wider uppercase min-h-11 px-6 cursor-pointer"
+							>
+								<span class="btn-text flex items-center gap-1.5">
+									<Icon name="lucide:send" class="h-4 w-4" />
+									<span>Publish Article</span>
+								</span>
+								<span class="btn-spinner hidden loading loading-spinner loading-xs"></span>
+							</button>
+						</div>
+
+						<div class="flex items-center gap-2">
+							<button
+								type="button"
+								id="download-btn"
+								class="btn btn-sm btn-outline rounded-sm text-xs font-semibold tracking-wider uppercase"
+								title="Download Markdown file directly"
+							>
+								<Icon name="lucide:download" class="h-3.5 w-3.5" />
+								<span>Download .md</span>
+							</button>
+							<button
+								type="button"
+								id="copy-md-btn"
+								class="btn btn-sm btn-outline rounded-sm text-xs font-semibold tracking-wider uppercase"
+								title="Copy formatted markdown to clipboard"
+							>
+								<Icon name="lucide:copy" class="h-3.5 w-3.5" />
+								<span>Copy Markdown</span>
+							</button>
+						</div>
+					</div>
+				</form>
+			</div>
+		</div>
+	</section>
+</Layout>
+
+<script>
+	const loginSection = document.getElementById('login-section');
+	const editorSection = document.getElementById('editor-section');
+	const loginForm = document.getElementById('login-form');
+	const passwordInput = document.getElementById('admin-password') as HTMLInputElement;
+	const loginError = document.getElementById('login-error');
+	const logoutBtn = document.getElementById('logout-btn');
+
+	const articleForm = document.getElementById('article-form') as HTMLFormElement;
+	const titleInput = document.getElementById('form-title') as HTMLInputElement;
+	const dateInput = document.getElementById('form-date') as HTMLInputElement;
+	const slugPreview = document.getElementById('slug-preview');
+	const contentArea = document.getElementById('form-content') as HTMLTextAreaElement;
+	const contentPreview = document.getElementById('content-preview');
+	const tabWrite = document.getElementById('tab-write');
+	const tabPreview = document.getElementById('tab-preview');
+	const editorToolbar = document.getElementById('editor-toolbar');
+	const alertBox = document.getElementById('alert-box');
+	const publishBtn = document.getElementById('publish-btn');
+	const downloadBtn = document.getElementById('download-btn');
+	const copyMdBtn = document.getElementById('copy-md-btn');
+
+	// Set default date to today
+	if (dateInput && !dateInput.value) {
+		dateInput.value = new Date().toISOString().split('T')[0];
+	}
+
+	function slugify(text: string): string {
+		return text
+			.toLowerCase()
+			.trim()
+			.normalize('NFD')
+			.replace(/[\u0300-\u036f]/g, '')
+			.replace(/[^a-z0-9\s-]/g, '')
+			.replace(/[\s_-]+/g, '-')
+			.replace(/^-+|-+$/g, '');
+	}
+
+	// Update slug preview in real time
+	titleInput?.addEventListener('input', () => {
+		const slug = slugify(titleInput.value) || 'your-title';
+		if (slugPreview) slugPreview.textContent = `/${slug}/`;
+	});
+
+	// Check existing session
+	const savedPass = sessionStorage.getItem('maawlaw_admin_pass');
+	if (savedPass) {
+		unlockEditor();
+	}
+
+	// Login submit
+	loginForm?.addEventListener('submit', async (e) => {
+		e.preventDefault();
+		const pass = passwordInput?.value.trim();
+		if (!pass) return;
+
+		loginError?.classList.add('hidden');
+		try {
+			const res = await fetch('/api/admin/verify', {
+				method: 'POST',
+				headers: { 'Content-Type': 'application/json' },
+				body: JSON.stringify({ password: pass }),
+			});
+			const data = (await res.json()) as any;
+			if (res.ok && data?.ok) {
+				sessionStorage.setItem('maawlaw_admin_pass', pass);
+				unlockEditor();
+			} else {
+				showLoginError(data?.error || 'Incorrect password.');
+			}
+		} catch (err: any) {
+			showLoginError('Network or server error during verification.');
+		}
+	});
+
+	function unlockEditor() {
+		loginSection?.classList.add('hidden');
+		editorSection?.classList.remove('hidden');
+	}
+
+	function showLoginError(msg: string) {
+		if (loginError) {
+			loginError.textContent = msg;
+			loginError.classList.remove('hidden');
+		}
+	}
+
+	logoutBtn?.addEventListener('click', () => {
+		sessionStorage.removeItem('maawlaw_admin_pass');
+		editorSection?.classList.add('hidden');
+		loginSection?.classList.remove('hidden');
+		if (passwordInput) passwordInput.value = '';
+	});
+
+	// Markdown Formatting Helpers
+	editorToolbar?.querySelectorAll('button[data-format]').forEach((btn) => {
+		btn.addEventListener('click', () => {
+			const format = btn.getAttribute('data-format');
+			if (!contentArea) return;
+			const start = contentArea.selectionStart;
+			const end = contentArea.selectionEnd;
+			const selected = contentArea.value.substring(start, end);
+
+			let replacement = '';
+			switch (format) {
+				case 'bold':
+					replacement = `**${selected || 'bold text'}**`;
+					break;
+				case 'italic':
+					replacement = `*${selected || 'italic text'}*`;
+					break;
+				case 'h2':
+					replacement = `\n## ${selected || 'Heading'}\n`;
+					break;
+				case 'link':
+					replacement = `[${selected || 'link text'}](https://example.com)`;
+					break;
+				case 'quote':
+					replacement = `\n> ${selected || 'Quote text'}\n`;
+					break;
+				case 'list':
+					replacement = `\n- ${selected || 'Item 1'}\n- Item 2\n`;
+					break;
+			}
+
+			contentArea.setRangeText(replacement, start, end, 'end');
+			contentArea.focus();
+		});
+	});
+
+	// Tabs: Write vs Preview
+	tabWrite?.addEventListener('click', () => {
+		tabWrite.classList.add('btn-active', 'bg-primary', 'text-white', 'border-primary');
+		tabWrite.classList.remove('btn-outline');
+		tabPreview?.classList.remove('btn-active', 'bg-primary', 'text-white', 'border-primary');
+		tabPreview?.classList.add('btn-outline');
+		contentArea?.classList.remove('hidden');
+		editorToolbar?.classList.remove('hidden');
+		contentPreview?.classList.add('hidden');
+	});
+
+	tabPreview?.addEventListener('click', () => {
+		tabPreview.classList.add('btn-active', 'bg-primary', 'text-white', 'border-primary');
+		tabPreview.classList.remove('btn-outline');
+		tabWrite?.classList.remove('btn-active', 'bg-primary', 'text-white', 'border-primary');
+		tabWrite?.classList.add('btn-outline');
+		contentArea?.classList.add('hidden');
+		editorToolbar?.classList.add('hidden');
+		if (contentPreview) {
+			contentPreview.classList.remove('hidden');
+			// Basic client markdown preview
+			const raw = contentArea?.value || '*No content written yet.*';
+			contentPreview.innerHTML = raw
+				.replace(/^## (.*$)/gim, '<h2 class="text-xl font-bold mt-4 mb-2 text-[#363636]">$1</h2>')
+				.replace(/^> (.*$)/gim, '<blockquote class="border-l-4 border-primary pl-4 italic my-2">$1</blockquote>')
+				.replace(/\*\*(.*?)\*\*/gim, '<strong>$1</strong>')
+				.replace(/\*(.*?)\*/gim, '<em>$1</em>')
+				.replace(/\[(.*?)\]\((.*?)\)/gim, '<a href="$2" class="text-primary underline font-medium" target="_blank">$1</a>')
+				.replace(/\n\n/gim, '<br/><br/>');
+		}
+	});
+
+	function getFormData() {
+		const pass = sessionStorage.getItem('maawlaw_admin_pass') || '';
+		const formData = new FormData(articleForm);
+		return {
+			password: pass,
+			title: formData.get('title') as string,
+			category: formData.get('category') as string,
+			date: formData.get('date') as string,
+			tags: formData.get('tags') as string,
+			excerpt: formData.get('excerpt') as string,
+			sourceName: formData.get('sourceName') as string,
+			sourceUrl: formData.get('sourceUrl') as string,
+			videoProvider: formData.get('videoProvider') as string,
+			videoEmbedUrl: formData.get('videoEmbedUrl') as string,
+			content: formData.get('content') as string,
+		};
+	}
+
+	function generateMarkdownString(data: any) {
+		const tagsList = (data.tags || '')
+			.split(',')
+			.map((t: string) => t.trim())
+			.filter(Boolean)
+			.map((t: string) => `"${t.replace(/"/g, '\\"')}"`)
+			.join(', ');
+
+		let md = `---\ntitle: "${(data.title || '').replace(/"/g, '\\"')}"\ndate: ${data.date}\ncategory: "${data.category}"\ntags: [${tagsList}]\nexcerpt: "${(data.excerpt || '').replace(/"/g, '\\"')}"\n`;
+		if (data.sourceName) md += `sourceName: "${data.sourceName.replace(/"/g, '\\"')}"\n`;
+		if (data.sourceUrl) md += `sourceUrl: "${data.sourceUrl}"\n`;
+		if (data.videoEmbedUrl) {
+			md += `video:\n  provider: ${data.videoProvider || 'other'}\n  embedUrl: "${data.videoEmbedUrl}"\n`;
+		}
+		md += `---\n\n${data.content}\n`;
+		return md;
+	}
+
+	// Copy Markdown
+	copyMdBtn?.addEventListener('click', async () => {
+		const data = getFormData();
+		if (!data.title) {
+			alert('Please enter at least a title to generate Markdown.');
+			return;
+		}
+		const md = generateMarkdownString(data);
+		await navigator.clipboard.writeText(md);
+		showAlert('success', 'Markdown copied to clipboard!');
+	});
+
+	// Download Markdown file
+	downloadBtn?.addEventListener('click', () => {
+		const data = getFormData();
+		if (!data.title) {
+			alert('Please enter at least a title to download.');
+			return;
+		}
+		const slug = slugify(data.title) || 'article';
+		const md = generateMarkdownString(data);
+		const blob = new Blob([md], { type: 'text/markdown;charset=utf-8' });
+		const url = URL.createObjectURL(blob);
+		const a = document.createElement('a');
+		a.href = url;
+		a.download = `${slug}.md`;
+		a.click();
+		URL.revokeObjectURL(url);
+		showAlert('success', `Downloaded ${slug}.md`);
+	});
+
+	// Form Submit (Publish)
+	articleForm?.addEventListener('submit', async (e) => {
+		e.preventDefault();
+		const data = getFormData();
+
+		const btnText = publishBtn?.querySelector('.btn-text');
+		const btnSpinner = publishBtn?.querySelector('.btn-spinner');
+		btnText?.classList.add('hidden');
+		btnSpinner?.classList.remove('hidden');
+		publishBtn?.setAttribute('disabled', 'true');
+
+		try {
+			const res = await fetch('/api/admin/publish', {
+				method: 'POST',
+				headers: { 'Content-Type': 'application/json' },
+				body: JSON.stringify(data),
+			});
+			const resData = (await res.json()) as any;
+
+			if (res.ok && resData?.ok) {
+				const linkHtml = `<div class="mt-2 space-y-1">
+					<div><a href="${resData?.url}" target="_blank" class="font-bold underline text-primary">View article (${resData?.url}) →</a></div>
+					<div class="text-[11px] opacity-80">Note: In production on Cloudflare, the build and deployment takes ~45–60 seconds to go live. In local development, run <code>git pull</code> or use <em>Download .md</em>.</div>
+				</div>`;
+				showAlert(
+					'success',
+					`<strong>Success!</strong> ${resData?.message || 'Article successfully created.'} ${linkHtml}`
+				);
+			} else {
+				showAlert('error', resData?.error || 'Failed to publish article. Please check your credentials.');
+			}
+		} catch (err: any) {
+			showAlert('error', `Network or server error: ${err.message}`);
+		} finally {
+			btnText?.classList.remove('hidden');
+			btnSpinner?.classList.add('hidden');
+			publishBtn?.removeAttribute('disabled');
+		}
+	});
+
+	function showAlert(type: 'success' | 'error', html: string) {
+		if (!alertBox) return;
+		alertBox.className = 'rounded-sm p-4 text-xs font-medium border transition-all';
+		if (type === 'success') {
+			alertBox.classList.add('bg-success/10', 'border-success/30', 'text-success-content');
+		} else {
+			alertBox.classList.add('bg-error/10', 'border-error/30', 'text-error');
+		}
+		alertBox.innerHTML = html;
+		alertBox.classList.remove('hidden');
+		alertBox.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+	}
+</script>

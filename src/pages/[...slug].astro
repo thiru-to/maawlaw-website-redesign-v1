@@ -1,21 +1,23 @@
 ---
-import type { GetStaticPaths } from 'astro';
 import Layout from '../layouts/Layout.astro';
 import TagBadge from '../components/TagBadge.astro';
 import AuthorBio from '../components/AuthorBio.astro';
 import SocialShare from '../components/SocialShare.astro';
-import { getCollection, render } from 'astro:content';
+import { getEntry, render } from 'astro:content';
 import { Icon } from 'astro-icon/components';
 
-export const getStaticPaths = (async () => {
-	const articles = await getCollection('articles');
-	return articles.map((article) => ({
-		params: { slug: article.id },
-		props: { article },
-	}));
-}) satisfies GetStaticPaths;
+export const prerender = false;
 
-const { article } = Astro.props;
+const { slug } = Astro.params;
+if (!slug) {
+	return Astro.redirect('/news/');
+}
+
+const article = await getEntry('articles', slug);
+if (!article) {
+	return Astro.rewrite('/404');
+}
+
 const { title, date, category, tags, excerpt, sourceUrl, sourceName, video } = article.data;
 const { Content } = await render(article);
 
