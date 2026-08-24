@@ -1,71 +1,68 @@
 ---
 import { Icon } from 'astro-icon/components';
 import { navItems } from '../data/navigation';
+import Logo from './Logo.astro';
 
 const year = new Date().getFullYear();
 ---
-
-
-<footer class="bg-neutral text-neutral-content">
-	<div class="footer site-shell py-10 sm:footer-horizontal lg:py-12">
-	<nav aria-label="Contact">
-		<h2 class="footer-title">Contact</h2>
-		<a class="link link-hover inline-flex min-h-11 items-center gap-2" href="https://www.google.com/maps/search/?api=1&query=MAAW%20LAW%2C%20Toronto%2C%20Canada" target="_blank" rel="noopener noreferrer">
-			<Icon name="lucide:map-pin" class="h-4 w-4 shrink-0" /> Toronto, Canada
-		</a>
-		<a class="link link-hover inline-flex min-h-11 items-center gap-2" href="tel:+14162745957">
-			<Icon name="lucide:phone" class="h-4 w-4 shrink-0" /> +1.416.274.5957
-		</a>
-		<a class="link link-hover inline-flex min-h-11 items-center gap-2" href="https://www.google.com/maps/search/?api=1&query=MAAW%20LAW%2C%20New%20York%2C%20NY" target="_blank" rel="noopener noreferrer">
-			<Icon name="lucide:map-pin" class="h-4 w-4 shrink-0" /> New York, NY
-		</a>
-		<a class="link link-hover inline-flex min-h-11 items-center gap-2" href="tel:+19174455992">
-			<Icon name="lucide:phone" class="h-4 w-4 shrink-0" /> +1.917.445.5992
-		</a>
-		<a class="link link-hover inline-flex min-h-11 items-center gap-2" href="mailto:info@maawlaw.com">
-			<Icon name="lucide:mail" class="h-4 w-4 shrink-0" /> info@maawlaw.com
-		</a>
-	</nav>
-
-	<nav aria-label="Footer">
-		<h2 class="footer-title">Menu</h2>
-		{
-			navItems.map((item) => (
-				<a href={item.href} class="link link-hover inline-flex min-h-11 items-center">
-					{item.label}
+<footer class="border-accent/70 bg-neutral text-neutral-content border-t-2">
+	<div class="site-shell py-14 md:py-16">
+		<div class="grid gap-12 lg:grid-cols-[1.5fr_1fr_0.8fr_0.8fr] lg:gap-10">
+			<div class="max-w-sm">
+				<a href="/" class="text-neutral-content inline-flex" aria-label="MAAW LAW home">
+					<Logo class="h-12 w-auto" />
 				</a>
-			))
-		}
-	</nav>
+				<p class="text-neutral-content/70 mt-6 text-sm leading-relaxed">
+					Boutique international business and regulatory law advice for clients navigating complex
+					markets, transactions, and public policy.
+				</p>
+				<a href="mailto:info@maawlaw.com" class="link link-hover mt-5 inline-flex min-h-11 items-center gap-2 text-sm">
+					<Icon name="lucide:mail" class="text-accent h-4 w-4" /> info@maawlaw.com
+				</a>
+			</div>
 
-	<nav aria-label="Social">
-		<h2 class="footer-title">Follow</h2>
-		<div class="flex gap-2">
-			<a
-				href="https://twitter.com/maawlaw"
-				target="_blank"
-				rel="noopener noreferrer"
-				class="btn btn-circle btn-sm border-none bg-neutral-content/10 hover:bg-primary"
-				aria-label="MAAW LAW on X"
-			>
-				<Icon name="lucide:twitter" class="h-4 w-4" />
-			</a>
-			<a
-				href="https://ca.linkedin.com/pub/mark-warner/56/84/14a"
-				target="_blank"
-				rel="noopener noreferrer"
-				class="btn btn-circle btn-sm border-none bg-neutral-content/10 hover:bg-primary"
-				aria-label="Mark Warner on LinkedIn"
-			>
-				<Icon name="lucide:linkedin" class="h-4 w-4" />
-			</a>
+			<div aria-labelledby="footer-offices">
+				<h2 id="footer-offices" class="text-accent mb-4 text-xs font-semibold tracking-[0.22em] uppercase">Offices</h2>
+				<div class="space-y-4 text-sm">
+					<div>
+						<a href="https://www.google.com/maps/search/?api=1&query=MAAW%20LAW%2C%20Toronto%2C%20Canada" target="_blank" rel="noopener noreferrer" class="link link-hover inline-flex min-h-8 items-center gap-2 font-medium">
+							<Icon name="lucide:map-pin" class="text-accent h-4 w-4 shrink-0" /> Toronto, Canada
+						</a>
+						<a href="tel:+14162745957" class="text-neutral-content/70 link link-hover ml-6 block min-h-8">+1.416.274.5957</a>
+					</div>
+					<div>
+						<a href="https://www.google.com/maps/search/?api=1&query=MAAW%20LAW%2C%20New%20York%2C%20NY" target="_blank" rel="noopener noreferrer" class="link link-hover inline-flex min-h-8 items-center gap-2 font-medium">
+							<Icon name="lucide:map-pin" class="text-accent h-4 w-4 shrink-0" /> New York, NY
+						</a>
+						<a href="tel:+19174455992" class="text-neutral-content/70 link link-hover ml-6 block min-h-8">+1.917.445.5992</a>
+					</div>
+				</div>
+			</div>
+
+			<nav aria-labelledby="footer-explore">
+				<h2 id="footer-explore" class="text-accent mb-4 text-xs font-semibold tracking-[0.22em] uppercase">Explore</h2>
+				<div class="flex flex-col items-start text-sm">
+					{navItems.map((item) => <a href={item.href} class="link link-hover inline-flex min-h-9 items-center">{item.label}</a>)}
+				</div>
+			</nav>
+
+			<div>
+				<h2 class="text-accent mb-4 text-xs font-semibold tracking-[0.22em] uppercase">Connect</h2>
+				<p class="text-neutral-content/70 mb-4 text-sm leading-relaxed">Follow MAAW LAW and Mark Warner.</p>
+				<div class="flex gap-2">
+					<a href="https://twitter.com/maawlaw" target="_blank" rel="noopener noreferrer" class="btn btn-circle btn-sm border-none bg-neutral-content/10 hover:bg-primary" aria-label="MAAW LAW on X">
+						<Icon name="lucide:twitter" class="h-4 w-4" />
+					</a>
+					<a href="https://ca.linkedin.com/pub/mark-warner/56/84/14a" target="_blank" rel="noopener noreferrer" class="btn btn-circle btn-sm border-none bg-neutral-content/10 hover:bg-primary" aria-label="Mark Warner on LinkedIn">
+						<Icon name="lucide:linkedin" class="h-4 w-4" />
+					</a>
+				</div>
+			</div>
 		</div>
-	</nav>
+
+		<div class="border-neutral-content/15 text-neutral-content/55 mt-12 flex flex-col gap-3 border-t pt-6 text-xs md:flex-row md:items-center md:justify-between">
+			<p>Copyright {year} MAAW LAW. All Rights Reserved.</p>
+			<p class="max-w-2xl leading-relaxed md:text-right">This website is for general information only and is not legal advice. Contacting us does not create a lawyer-client relationship.</p>
+		</div>
 	</div>
 </footer>
-<div class="bg-neutral text-neutral-content/60 border-t border-neutral-content/10">
-	<div class="site-shell flex flex-col items-center justify-between gap-2 py-5 text-xs md:flex-row">
-		<p>Copyright {year} MAAW LAW. All Rights Reserved.</p>
-		<p class="max-w-xl text-center md:text-right">This website is for general information only and is not legal advice. Contacting us does not create a lawyer-client relationship.</p>
-	</div>
-</div>
