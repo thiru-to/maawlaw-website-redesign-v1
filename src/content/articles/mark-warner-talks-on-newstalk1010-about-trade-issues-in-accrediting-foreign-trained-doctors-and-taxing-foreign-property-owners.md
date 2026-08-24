@@ -1,0 +1,14 @@
+---
+title: "Mark Warner Talks on Newstalk1010 About Trade Issues in Accrediting Foreign-Trained Doctors and Taxing Foreign Property Owners"
+date: 2023-02-16
+category: "Media Interviews"
+tags: ["American Trade Lawyer", "Canadian Trade Lawyer", "CaRMS", "CETA", "CUSMA", "Doctor Shortage", "Foreign Property Tax", "Professional Accreditation", "Professional Licensing", "Rep. Brian Higgins"]
+excerpt: "Mark Warner was interviewed on Newstalk1010 about trade and regulatory implications to accrediting foreign-trained doctors to deal with a shortage of doctors in Ontario and trade retaliation risks from a new Canadian tax on the value of a “vacant or underused” property belonging to…"
+sourceUrl: "https://omny.fm/shows/newstalk1010/party-for-two-mark-warner-11"
+sourceName: "Newstalk1010"
+video:
+  provider: other
+  embedUrl: "https://omny.fm/shows/newstalk1010/party-for-two-mark-warner-11/embed"
+---
+
+Mark Warner was interviewed on [Newstalk1010](https://omny.fm/shows/newstalk1010/party-for-two-mark-warner-11) about trade and regulatory implications to accrediting foreign-trained doctors to deal with a [shortage of doctors](https://www.cbc.ca/news/politics/canadian-doctors-trained-abroad-practice-1.6749553) in Ontario and trade retaliation risks from a new [Canadian tax](https://www.msn.com/en-ca/news/canada/congressman-says-u-s-should-consider-tit-for-tat-tax-on-canadian-owned-properties-in-the-states/ar-AA17wON0?cvid=45cf1789de2e4b199a342ac562c803c8) on the value of a “vacant or underused” property belonging to “non-resident, non-Canadian owners”. (February 16, 2023) Mr. Warner is a Canadian and U.S. lawyer who has practiced in Toronto, Washington, D.C., New York and Brussels and has advised governments on trade policy and trade negotiations and previously worked on trade and competition issues as counsel in the [OECD Trade Directorate](http://www.oecd.org/tad/). Mr. Warner was Legal Director of the Ontario [Ministry of Economic Development & Trade](http://www.ontario.ca/government/about-ministry-economic-development-employment-and-infrastructure) and advised Ontario in the Canada-EU Trade Agreement (CETA) negotiations advised on matters including: Cross Border Trade in Services; Temporary Entry and Stay of Natural Persons for Business Purposes; Mutual Recognition of Professional Qualifications; and Regulatory Cooperation. Mr. Warner also advised on procurement issues in the Canada-U.S. Agreement on Government Procurement, on several NAFTA Chapter 11 Investor-State arbitrations and led the Province’s legal team for the insolvency / restructuring of [General Motors](http://www.canadianlawyermag.com/1008/Back-in-business.html) and [Chrysler](http://www.canadianlawyermag.com/644/Assembly-line.html). He is co-author of a leading Canadian trade law treatise, has also published numerous articles and has been invited to speak at conferences around the world.

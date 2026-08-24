@@ -1,0 +1,11 @@
+---
+title: "Mark Warner Talks to the Financial Post About the NAFTA Renegotiation and the U.S.-Mexico Deadline"
+date: 2018-09-26
+category: "Media Recognition"
+tags: ["Aluminium Trade", "American Lawyer", "AMLO", "Autos", "Canadian Lawyer", "Chapter 19", "Dairy", "International Business Lawyer", "Mexico", "National Security"]
+excerpt: "Mark Warner was quoted in the Financial Post about Canada’s the status of the North American Free Trade Agreement (NAFTA) and the prospects for closing the deal in the wake of the U.S. -Mexico modernization agreement. (September 26, 2018) Mr. Warner is a Canadian and U.S. lawyer who has…"
+sourceUrl: "https://business.financialpost.com/news/economy/i-rejected-a-nafta-meeting-with-trudeau-because-canada-wants-too-much-says-trump"
+sourceName: "Financial Post"
+---
+
+Mark Warner was quoted in the [Financial Post](https://business.financialpost.com/news/economy/i-rejected-a-nafta-meeting-with-trudeau-because-canada-wants-too-much-says-trump)about Canada’s the status of the North American Free Trade Agreement (NAFTA) and the prospects for closing the deal in the wake of the U.S. -Mexico [modernization agreement](https://ustr.gov/about-us/policy-offices/press-office/fact-sheets/2018/august/united-states%E2%80%93mexico-trade-fact-sheet-1). (September 26, 2018) Mr. Warner is a Canadian and U.S. lawyer who has practiced in Toronto, Washington, DC and New York and has advised governments on trade policy and trade negotiations and previously worked on trade and competition issues as counsel in the [OECD Trade Directorate](http://www.oecd.org/tad/). Mr. Warner was Legal Director of the Ontario [Ministry of Economic Development & Trade](http://www.ontario.ca/government/about-ministry-economic-development-employment-and-infrastructure) led Ontario’s legal team in the CETA negotiations, provided advice on the design of the Green Energy Act and related WTO [dispute settlement proceedings](https://www.wto.org/english/tratop_e/dispu_e/cases_e/ds412_e.htm), advised on various NAFTA Chapter 11 investor-state arbitration, and on procurement issues in the Canada-U.S. Agreement on Government Procurement. He is co-author of a leading Canadian trade law treatise, has also published numerous articles and has been invited to speak at conferences around the world.

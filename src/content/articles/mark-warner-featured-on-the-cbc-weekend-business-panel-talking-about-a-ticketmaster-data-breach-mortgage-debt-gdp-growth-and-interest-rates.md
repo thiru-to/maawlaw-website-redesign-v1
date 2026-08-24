@@ -1,0 +1,18 @@
+---
+title: "Mark Warner Featured on the CBC Weekend Business Panel Talking About a Ticketmaster Data Breach, Mortgage Debt, GDP Growth and Interest Rates"
+date: 2024-06-01
+category: "Media Interviews"
+tags: ["American Antitrust Lawyer", "Canadian Competition Lawyer", "Canadian GDP", "Compliance", "Consumer Protection", "Cybersecurity", "Data Breach", "DOJ", "FTC", "Interest Rates"]
+excerpt: "Mark Warner was featured on the CBC News Weekend Business Panel talking about Live Nation confirming a data breach within a third-party cloud storage and analytics company affecting customer data of its ticketing subsidiary, Ticketmaster; slow growing mortgage debt; slow GDP growth and potential…"
+sourceUrl: "https://www.cbc.ca/player/play/video/9.5923407"
+sourceName: "CBC News Weekend Business Panel"
+video:
+  provider: other
+  embedUrl: "https://www.cbc.ca/i/phoenix/player/syndicate/?mediaId=9.5923407"
+---
+
+Mark Warner was featured on the [CBC News Weekend Business Panel](https://www.cbc.ca/player/play/video/9.5923407) talking about Live Nation confirming a [data breach](https://www.cbc.ca/news/world/live-nation-tickemaster-data-breach-1.7221903) within a third-party cloud storage and analytics company affecting customer data of its ticketing subsidiary, [Ticketmaster](https://www.nytimes.com/2024/05/31/business/ticketmaster-hack-data-breach.html); slow growing [mortgage debt](https://www.cp24.com/news/residential-mortgage-debt-hits-2-16-trillion-amid-slowest-growth-in-23-years-cmhc-1.6905480); slow [GDP growth](https://www.ctvnews.ca/canada/canadian-economy-misses-q1-growth-forecast-april-gdp-likely-up-0-3-1.6908045) and potential interest rate cuts in Canada. (June 1, 2024) Mark is a Canadian and U.S. lawyer who has practiced in Toronto, Washington, D.C, New York and Brussels and has advised governments on competition law and policy. 
+
+Mark is a former Acting Legal Director of the Ontario [Ministry of Consumer Services](http://www.sse.gov.on.ca/mcs/en/Pages/default.aspx), and was responsible for prosecutions under the provincial consumer protection laws and regulations. MCS is responsible for administering the Ticket Sales Act (Ontario) which establishes requirements for ticket businesses and other persons and outlines protections for purchasers of tickets to Ontario events. In private practice, he has also worked on data breach cases in the financial, retail, education and healthcare sectors. Mark’s experience with online technologies and e-commerce includes: participating in [OECD](http://www.oecd.org/)-wide policy work on laws and regulations affecting e-commerce, acting as Chair, [ICC](http://www.iccwbo.org/about-icc/policy-commissions/competition/) Competition Commission Working Party on E-Commerce and Competition Policy, serving as an original ICANN domain name dispute resolution arbitrator for eResolution and [WIPO](http://www.wipo.int/amc/en/domains/panel/panelists.html) and as Rapporteur of the Hague Conference on Private International Law Commission on Jurisdiction for Torts in Electronic Commerce. 
+
+As counsel at the [OECD Trade Directorate](http://www.oecd.org/tad/) in Paris, Mark advised on other trade and competition issues and represented the OECD at meetings of the WTO Working Group on Trade and Competition and Working Group on Trade and Investment. Mark is a past Chair of the International and Economics Committees of the American Bar Association Section of Antitrust Law as well as a member of the Section’s Task Forces on Competition Policy and NAFTA and Antitrust in the Global Economy. He has been listed in the Euromoney / International Financial Law Review Guide to the World’s Leading Competition lawyers. In 2015, Mark was elected a Fellow of the American Bar Foundation.

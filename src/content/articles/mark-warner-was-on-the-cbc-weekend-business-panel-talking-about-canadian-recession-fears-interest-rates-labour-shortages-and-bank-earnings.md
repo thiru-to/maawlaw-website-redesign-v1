@@ -1,0 +1,17 @@
+---
+title: "Mark Warner Was on the CBC Weekend Business Panel Talking About Canadian Recession Fears, Interest Rates, Labour Shortages and Bank Earnings"
+date: 2023-12-02
+category: "Media Interviews"
+tags: ["American Antitrust Lawyer", "American Trade Lawyer", "Automotive Exports", "BMO", "Canadian Banks", "Canadian Competition Lawyer", "Canadian Trade Lawyer", "CFIB", "CIBC", "Compliance"]
+excerpt: "Mark Warner was featured on the CBC Weekend Business Panel talking about Canada avoiding slipping into a technical recession, interest rates, labour shortages, bank earnings and bank job cuts. (December 2, 2023) Mr. Warner is a Canadian and U.S. lawyer who has practiced in Toronto, Washington,…"
+sourceUrl: "https://cbchls.akamaized.net/delivery/news/2023/12/02/1202_PANEL-16-26-22/1202_PANEL_5000kbps.mp4"
+sourceName: "CBC Weekend Business Panel"
+---
+
+Mark Warner was featured on the [CBC Weekend Business Panel](https://cbchls.akamaized.net/delivery/news/2023/12/02/1202_PANEL-16-26-22/1202_PANEL_5000kbps.mp4) talking about Canada avoiding slipping into a [technical recession](https://ca.finance.yahoo.com/canadas-economy-shrinks-1-1-133326696.html), [interest rates](https://financialpost.com/news/bank-of-canada-may-cut-interest-rates-more-than-expected), [labour shortages](https://www.cfib-fcei.ca/en/research-economic-analysis/financial-impact-labour-shortages-in-canada), [bank earnings](https://www.cbc.ca/news/business/bank-earnings-1.7044654) and bank [job cuts](https://financialpost.com/fp-finance/banking/canada-big-banks-playing-safe-trouble-ahead?utm_medium=Social&utm_source=Twitter#Echobox=1701455968). (December 2, 2023) Mr. Warner is a Canadian and U.S. lawyer who has practiced in Toronto, Washington, D.C., New York and Brussels and has advised governments on trade policy and trade negotiations and previously worked on trade and competition issues as counsel in the [OECD Trade Directorate](http://www.oecd.org/tad/) in Paris. Mark is a former Legal Director of the [Ontario Ministry of Economic Development & Trade](https://www.ontario.ca/ministry-economic-development-employment-and-infrastructure) and led the Ontario’s legal team for the insolvency / restructuring of General Motors and Chrysler.
+
+As a former Legal Director of the Ontario Ministry of Research & Innovation, Mark was responsible for establishing the Ontario Capital Growth Corporation (OCGC) and providing corporate governance legal advice and secretarial support to its Board of Directors, as well as to the Board of Directors of the Ontario Immigrant Investor Corporation (OIIC), and other agencies administered by the Ministries. Mark also led Ontario’s legal team in creating the $250 million Ontario Emerging Technologies Fund, the $205 million Ontario Venture Capital Fund and establishing the Ontario Capital Growth Corporation. As a former Acting Legal Director for the Ontario [Ministry of Consumer Services](http://www.sse.gov.on.ca/mcs/en/Pages/default.aspx), Mark was responsible for prosecutions under the provincial consumer protection laws and regulations.
+
+Mark is a past Chair of the International and Economics Committees of the American Bar Association Section of Antitrust Law as well as a member of the Section’s Task Forces on Competition Policy and NAFTA and Antitrust in the Global Economy. In addition to being a lawyer, Mr. Warner has a Masters Degree in Economics from the University of Toronto.
+
+![](https://www.maawlaw.com/wp-content/uploads/2023/12/Screenshot-2023-12-03-095947-1024x566.png)

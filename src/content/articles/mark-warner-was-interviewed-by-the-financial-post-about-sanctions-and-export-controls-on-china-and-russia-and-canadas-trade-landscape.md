@@ -1,0 +1,16 @@
+---
+title: "Mark Warner Was Interviewed by the Financial Post About Sanctions and Export Controls on China and Russia and Canada’s Trade Landscape"
+date: 2023-04-24
+category: "Media Interviews"
+tags: ["American Trade Lawyer", "Auto Parts", "Autos", "Canadian Trade Lawyer", "China", "Compliance", "CPTPP", "Critical Minerals", "ESG", "Export Controls"]
+excerpt: "Mark Warner was interviewed by the Financial Post about sanctions, export controls on China and Russia, “friendshoring” and other developments in the trade landscape that affect Canada. (April 24, 2023) Mr. Warner is a Canadian and U.S. lawyer who has practiced in Toronto, Washington, D.C., New…"
+sourceUrl: "https://financialpost.com/news/economy/us-russia-china-sanctions-dirty-secret"
+sourceName: "Financial Post"
+video:
+  provider: other
+  embedUrl: "https://www.youtube.com/embed/A97BjYLzkfg"
+---
+
+Mark Warner was interviewed by the [Financial Post](https://financialpost.com/news/economy/us-russia-china-sanctions-dirty-secret) about sanctions, export controls on China and Russia, “friendshoring” and other developments in the trade landscape that affect Canada. (April 24, 2023) Mr. Warner is a Canadian and U.S. lawyer who has practiced in Toronto, Washington, D.C., New York and Brussels and has advised governments on trade policy and trade negotiations. Mark is a former Legal Director of the [Ontario Ministry of Economic Development & Trade](https://www.ontario.ca/ministry-economic-development-employment-and-infrastructure) and has worked on trade and competition issues as counsel in the [OECD Trade Directorate](http://www.oecd.org/tad/) in Paris, including advising Eastern European countries on competition policy accession requirements in the context of the [EC PHARE Program](http://www.europarl.europa.eu/enlargement/briefings/33a1_en.htm) and other countries on [European Partnership Agreements](http://ec.europa.eu/trade/policy/countries-and-regions/development/economic-partnerships/), and participated in the negotiations of the [Multilateral Agreement on Investment](http://www.oecd.org/investment/internationalinvestmentagreements/multilateralagreementoninvestment.htm) and represented the OECD at meetings of the WTO [Working Group on Trade and Competition Policy](https://www.wto.org/english/tratop_e/comp_e/comp_e.htm) and the [Working Group on Trade and Investment](https://www.wto.org/english/tratop_e/invest_e/invest_e.htm).    
+
+Mark advises on foreign corrupt practices, foreign asset controls, anti-money laundering and export controls issues, including assisting various multinational firms in developing compliance programs in these areas. Mark has also participated in an international arbitration relating to the expropriation of the assets of a U.S.-based oil company in Libya and related issues under applicable sanctions and foreign asset control rules. Mark  provides international trade and investment law advice to natural resources clients on trade agreements, trade remedies, sanctions, export and import controls, anti-corruption, corporate social responsibility and compliance issues as a colleague at [Pilot Law](https://pilotlaw.ca/) which provides comprehensive legal services for developing resource businesses in the mining, energy and renewables sectors.

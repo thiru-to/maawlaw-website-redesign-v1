@@ -1,0 +1,14 @@
+---
+title: "Mark Warner Discusses Continuing Canada-U.S. COVID-19-Related Border Restrictions and Prospects for Change in 2021"
+date: 2020-12-30
+category: "Media Interviews"
+tags: ["American Antitrust Lawyer", "American Trade Lawyer", "Auto Parts", "Automotive Trade", "Biden", "Canadian Competition Lawyer", "Canadian Trade Lawyer", "COVID-19", "Digital Platforms", "Digital Tax"]
+excerpt: "Mark Warner was interviewed on CTV Your Morning about the impact of the continuing closure of the Canada-U.S. border to non-essential travel impacts trade in goods and services in response to the COVID-19 pandemic and the prospect for change under a Biden Presidency. (December 30, 2020) Mr.…"
+sourceUrl: "https://www.ctvnews.ca/video?clipId=2109258&amp;jwsource=cl"
+sourceName: "CTV Your Morning"
+video:
+  provider: other
+  embedUrl: "https://webapps.9c9media.com/vidi-player/1.9.16/share/iframe.html?currentId=2109258&#038;config=ctvnews/share.json&#038;kruxId=&#038;rsid=bellmedianewsprod,bellmediaglobalprod&#038;siteName=CTVNews&#038;cid=%5B%7B%22contentId%22%3A2109258%2C%22ad%22%3A%7B%22adsite%22%3A%22ctv.ctvnews%22%2C%22adzone%22%3A%22embed%22%7D%7D%5D"
+---
+
+Mark Warner was interviewed on [CTV Your Morning](https://www.ctvnews.ca/video?clipId=2109258&jwsource=cl) about the impact of the continuing closure of the Canada-U.S. border to non-essential travel impacts trade in goods and services in response to the COVID-19 pandemic and the prospect for change under a Biden Presidency. (December 30, 2020) Mr. Warner is a Canadian and U.S. lawyer who has practiced in Toronto, Washington, DC and New York and has advised governments on trade policy and trade negotiations and previously worked on trade and competition issues as counsel in the [OECD Trade Directorate](http://www.oecd.org/tad/). Mr. Warner was Legal Director of the Ontario [Ministry of Economic Development & Trade](http://www.ontario.ca/government/about-ministry-economic-development-employment-and-infrastructure) and advised Ontario in the Canada-EU Trade Agreement (CETA) negotiations advised on matters including: Cross Border Trade in Services; Temporary Entry and Stay of Natural Persons for Business Purposes; Mutual Recognition of Professional Qualifications; and Regulatory Cooperation. Mr. Warner also advised on procurement issues in the Canada-U.S. Agreement on Government Procurement, on several NAFTA Chapter 11 Investor-State arbitrations and led the Province’s legal team for the insolvency / restructuring of [General Motors](http://www.canadianlawyermag.com/1008/Back-in-business.html) and [Chrysler](http://www.canadianlawyermag.com/644/Assembly-line.html). He is co-author of a leading Canadian trade law treatise, has also published numerous articles and has been invited to speak at conferences around the world.

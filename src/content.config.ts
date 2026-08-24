@@ -15,6 +15,7 @@ const articles = defineCollection({
 			'Media Recognition',
 			'Publications',
 			'Speeches and Conference Panels',
+			'News',
 		]),
 		tags: z.array(z.string()).default([]),
 		excerpt: z.string(),

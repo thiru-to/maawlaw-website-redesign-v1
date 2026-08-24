@@ -1,0 +1,11 @@
+---
+title: "Mark Warner Interviewed about Legalizing Marijuana and Canada’s International Legal Commitments"
+date: 2016-01-22
+category: "Media Recognition"
+tags: ["Canadian Lawyer", "International Business Lawyer", "Marijuana", "Pot", "Trade Lawyer"]
+excerpt: "Mark Warner is quoted in this Canadian Bar Association National Magazine article on Legalizing Marijuana and Canada’s International Legal Commitments. (January 22, 2016) Mark is a former Acting Legal Director of the Ontario Ministry of Consumer Services which provided oversight to the Alcohol…"
+sourceUrl: "https://www.nationalmagazine.ca/en-ca?Page=1"
+sourceName: "National Magazine"
+---
+
+Mark Warner is quoted in this Canadian Bar Association [National Magazine](https://www.nationalmagazine.ca/en-ca?Page=1)  [article](https://www.nationalmagazine.ca/en-ca/articles/law/hot-topics-in-law/2019/legalizing-marijuana-what-about-canada-s-internati) on Legalizing Marijuana and Canada’s International Legal Commitments. (January 22, 2016) Mark is a former Acting Legal Director of the Ontario Ministry of Consumer Services which provided oversight to the [Alcohol and Gaming Commission of Ontario (AGCO)](http://www.agco.on.ca/en/about/index.aspx) and the [Vintners Quality Alliance Ontario (VQA)](https://www.sse.gov.on.ca/mcs/en/Pages/Authorities_Vintners_Quality.aspx) and as Legal Director of the [Ontario Ministry of Economic Development & Trade](https://www.ontario.ca/ministry-economic-development-employment-and-infrastructure) participated in the [Canada-European Union Trade Agreement (CETA)](http://www.international.gc.ca/trade-agreements-accords-commerciaux/agr-acc/ceta-aecg/text-texte/toc-tdm.aspx?lang=eng) negotiations, including with respect to trade in alcoholic beverages and Monopolies and State Enterprises. Earlier in his career, Mark worked on trade and competition issues as counsel in the [OECD Trade Directorate](http://www.oecd.org/tad/). He also worked with the legendary American public international lawyer, [Keith Highet](http://www.nytimes.com/2000/07/15/us/keith-highet-67-specialist-in-international-legal-cases.html) on the Spain v. Canada (Fisheries Jurisdiction) World Court case and served as Rapporteur of the Hague Conference on Private International Law Commission on Jurisdiction for Torts in Electronic Commerce.

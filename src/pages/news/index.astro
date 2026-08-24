@@ -11,6 +11,8 @@ const articles = (await getCollection('articles')).sort(
 	(a, b) => b.data.date.valueOf() - a.data.date.valueOf(),
 );
 
+
+
 // Predefined categories in clear visual hierarchy
 const definedCategories = [
 	'All',
@@ -20,6 +22,7 @@ const definedCategories = [
 	'Speeches and Conference Panels',
 	'Conference Video Clips',
 	'Publications',
+	'News',
 ];
 
 // Calculate category counts

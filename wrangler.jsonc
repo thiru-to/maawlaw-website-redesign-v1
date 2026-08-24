@@ -13,7 +13,13 @@
 	"send_email": [
 		{
 			"name": "EMAIL",
-			"destination_address": "info@maawlaw.com"
+			"destination_address": "info@maawlaw.yyzdigital.com"
+		},
+	],
+	"observability": {
+		"logs": {
+			"enabled": false,
+			"invocation_logs": true
 		}
-	]
+	}
 }

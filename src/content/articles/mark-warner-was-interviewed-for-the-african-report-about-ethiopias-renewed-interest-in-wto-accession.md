@@ -1,0 +1,15 @@
+---
+title: "Mark Warner Was Interviewed For The African Report About Ethiopia’s Renewed Interest in WTO Accession"
+date: 2024-04-16
+category: "Media Recognition"
+tags: ["American Antitrust Lawyer", "American Trade Lawyer", "Canadian Competition Lawyer", "Canadian Trade Lawyer", "China", "Trade Disputes"]
+excerpt: "Mark Warner was interviewed by The Africa Report about the Ethiopian government preparing to participate in the fifth round of the World Trade Organization accession negotiations, and said it is: “a signal that Ethiopia is getting back on track with market reforms and a more stable and open…"
+sourceUrl: "https://www.theafricareport.com/344406/ethiopia-presses-ahead-with-wto-accession-and-economic-reforms/"
+sourceName: "The Africa Report"
+---
+
+Mark Warner was interviewed by [The Africa Report](https://www.theafricareport.com/344406/ethiopia-presses-ahead-with-wto-accession-and-economic-reforms/) about the Ethiopian government preparing to participate in the fifth round of the World Trade Organization accession negotiations, and said it is: “a signal that Ethiopia is getting back on track with market reforms and a more stable and open environment for foreign investment as Chinese investment begins to slow across the continent”. (April 16, 2024) Mr. Warner is a Canadian and U.S. lawyer who has practiced in Toronto, Washington, D.C., New York and Brussels and has advised governments on trade policy and trade negotiations. Mark has provided technical assistance / legislative drafting advice to African governments including Ethiopia and South Africa and the Common Market for Eastern and Southern Africa (COMESA) on drafting / implementing competition laws and regulatory reform. He has also taught trade law at the University of the Western Cape, the International Law Institute African Centre for Legal Excellence in Kampala, Uganda and the Addis Ababa University Faculty of Business and Economics.
+
+Mr. Warner also previously worked on trade and competition issues as counsel in the [OECD Trade Directorate](http://www.oecd.org/tad/) where he participated in the negotiations of the [Multilateral Agreement on Investment](http://www.oecd.org/investment/internationalinvestmentagreements/multilateralagreementoninvestment.htm) and represented the OECD at meetings of the WTO [Working Group on Trade and Competition Policy](https://www.wto.org/english/tratop_e/comp_e/comp_e.htm) and the [Working Group on Trade and Investment](https://www.wto.org/english/tratop_e/invest_e/invest_e.htm).
+
+Mark was Legal Director of the Ontario [Ministry of Economic Development & Trade](http://www.ontario.ca/government/about-ministry-economic-development-employment-and-infrastructure) advising on trade negotiations and dispute settlement and on economic development, research and innovation grants and loans to corporations. As Legal Director for the Ontario Ministry of Research & Innovation, Mr. Warner led Ontario’s legal team in creating the $250 million Ontario Emerging Technologies Fund, the $205 million Ontario Venture Capital Fund and establishing the Ontario Capital Growth Corporation.

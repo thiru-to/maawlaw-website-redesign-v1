@@ -1,0 +1,16 @@
+---
+title: "Mark Warner Featured on the CBC Weekend Business Panel Talking About COP26, the Rivian IPO and the GE Split Up"
+date: 2021-11-13
+category: "Media Interviews"
+tags: ["American Antitrust Lawyer", "American Trade Lawyer", "Better Place", "Canadian Competition Lawyer", "Canadian Trade Lawyer", "Compliance", "Conglomerates", "COP26", "Corporate Governance", "Corporate Social Responsibility"]
+excerpt: "Mark Warner was featured on the CBC Weekend Business Panel talking about the 2021 United Nations Climate Change Conference (COP26), the Rivian electric truck initial public offering and the General Electric conglomerate split up. (November 13, 2021) Mr. Warner is a Canadian and U.S. lawyer who…"
+sourceUrl: "https://www.cbc.ca/player/play/1974024259523/"
+sourceName: "CBC Weekend Business Panel"
+video:
+  provider: other
+  embedUrl: "https://www.cbc.ca/i/caffeine/syndicate/?mediaId=1974024259523"
+---
+
+Mark Warner was featured on the [CBC Weekend Business Panel](https://www.cbc.ca/player/play/1974024259523/) talking about the 2021 United Nations Climate Change Conference ([COP26](https://www.nytimes.com/2021/11/13/climate/cop26-glasgow-climate-agreement.html?smid=tw-nytimes&smtyp=cur)), the [Rivian](https://www.theverge.com/2021/11/10/22774403/rivian-ipo-debut-evs-12-billion-amazon-tesla-valuation) electric truck initial public offering and the [General Electric](https://www.ge.com/news/press-releases/ge-plans-to-form-three-public-companies-focused-on-growth-sectors-of-aviation) conglomerate split up. (November 13, 2021) Mr. Warner is a Canadian and U.S. lawyer who has practiced in Toronto, Washington, D.C., New York and Brussels has advised governments on trade policy and trade negotiations. As counsel at the [OECD Trade Directorate](http://www.oecd.org/tad/), he advised ontrade and competition issues. As Legal Director for the Ontario Ministry of Research & Innovation, Mr. Warner was responsible for establishing the Ontario Capital Growth Corporation (OCGC) and providing corporate governance legal advice and secretarial support to its Board of Directors, as well as to the Board of Directors of the Ontario Immigrant Investor Corporation (OIIC), and other agencies administered by the Ministries.
+
+As Legal Director of the Ontario [Ministry of Economic Development & Trade](http://www.ontario.ca/government/about-ministry-economic-development-employment-and-infrastructure), Mr. Warner provided strategic legal advice with respect to the Ontario’s economic development, research and innovation grants and loans to corporations, including to electric car battery manufacturer, [Electrovaya](https://www.cbc.ca/news/canada/toronto/electric-car-battery-firm-gets-16-7m-from-ont-1.815457) and and a [Better Place](https://news.ontario.ca/en/release/17154/ontarios-electric-vehicles-plan-revs-up) demonstration centre and electric vehicle charging station network. Mr. Warner also led the Province’s legal team for the insolvency / restructuring of [General Motors](http://www.canadianlawyermag.com/1008/Back-in-business.html) and [Chrysler](http://www.canadianlawyermag.com/644/Assembly-line.html) and legal team in the CETA negotiations, provided advice on the design of the Green Energy Act and related WTO [dispute settlement proceedings](https://www.wto.org/english/tratop_e/dispu_e/cases_e/ds412_e.htm).

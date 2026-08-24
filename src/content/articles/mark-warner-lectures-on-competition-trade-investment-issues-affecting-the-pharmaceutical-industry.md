@@ -1,0 +1,11 @@
+---
+title: "Mark Warner Lectures on Competition, Trade & Investment Issues Affecting the Pharmaceutical Industry"
+date: 2015-04-09
+category: "Speeches and Conference Panels"
+tags: ["Antitrust Lawyer", "Canadian Lawyer", "CETA", "Competition Lawyer", "International Business Lawyer", "Investment Lawyer", "ISDS", "NAFTA", "Pharmaceuticals", "TPP"]
+excerpt: "Mark Warner lectured on Competition, Trade & Investment Issues Affecting the Pharmaceutical Industry at the Rutgers Institute for Information Policy and Law. (April 9, 2015) Mr. Warner discussed: the Canadian Competition Bureau approach to patent litigation “pay for delay” settlement agreements;…"
+sourceUrl: "https://camlaw.rutgers.edu/content/riipl-lecture"
+sourceName: "lectured"
+---
+
+Mark Warner [lectured](https://camlaw.rutgers.edu/content/riipl-lecture) on Competition, Trade & Investment Issues Affecting the Pharmaceutical Industry at the Rutgers Institute for Information Policy and Law. (April 9, 2015) Mr. Warner discussed: the [Canadian Competition Bureau](http://www.competitionbureau.gc.ca/eic/site/cb-bc.nsf/eng/03816.html) approach to patent litigation “pay for delay” settlement agreements; Eli Lilly’s $500 million North American Trade Agreement (NAFTA) Chapter 11  investor-state [arbitration](http://www.international.gc.ca/trade-agreements-accords-commerciaux/topics-domaines/disp-diff/eli.aspx?lang=eng) claiming that Canadian patent laws unfairly discriminate against pharmaceutical companies; and pharmaceutical issues in the Canada-European Union Trade Agreement ([CETA](http://www.international.gc.ca/trade-agreements-accords-commerciaux/agr-acc/ceta-aecg/index.aspx?lang=eng)) and Trans-Pacific Partnership Agreement (TPP) negotiations. Mr. Warner was Legal Director of the Ontario [Ministry of Economic Development & Trade](http://www.ontario.ca/government/about-ministry-economic-development-employment-and-infrastructure) and advised Ontario in the CETA negotiations and on several NAFTA Chapter 11 Investor-State Arbitrations. Mr. Warner, a Canadian and U.S. lawyer, has advised governments on trade policy and trade negotiations and previously worked on trade and competition issues as counsel in the [OECD Trade Directorate](http://www.oecd.org/tad/).

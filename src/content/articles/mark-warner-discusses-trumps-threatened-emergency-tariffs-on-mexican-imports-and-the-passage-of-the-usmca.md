@@ -1,0 +1,11 @@
+---
+title: "Mark Warner Discusses Trump’s Threatened “Emergency” Tariffs on Mexican Imports and the Passage of the USMCA"
+date: 2019-05-31
+category: "Media Recognition"
+tags: ["American Trade Lawyer", "Canadian Trade Lawyer", "IAEAA", "Immigration", "Mexico", "NAFTA", "National Security", "Trade Agreements", "Trade Disputes", "USMCA"]
+excerpt: "Mark Warner was quoted in the Financial Post about President Trump’s threatened tariffs on Mexican imports to address the migration “emergency at the Southern Border” and the prospects for the United States Mexico Canada Agreement (USMCA) in Congress. (May 31, 2019) Mr. Warner is a Canadian and…"
+sourceUrl: "https://business.financialpost.com/transportation/autos/why-trumps-tariffs-on-mexico-would-materially-hurt-north-americas-entire-auto-sector?utm_medium=Social&amp;utm_source=Twitter#Echobox=1559331552"
+sourceName: "Financial Post"
+---
+
+Mark Warner was quoted in the [Financial Post](https://business.financialpost.com/transportation/autos/why-trumps-tariffs-on-mexico-would-materially-hurt-north-americas-entire-auto-sector?utm_medium=Social&utm_source=Twitter#Echobox=1559331552) about President Trump’s threatened tariffs on Mexican imports to address the migration “emergency at the Southern Border” and the prospects for the United States Mexico Canada Agreement (USMCA) in Congress. (May 31, 2019) Mr. Warner is a Canadian and U.S. lawyer who has practiced in Toronto, Washington, DC and New York and has advised governments on trade policy and trade negotiations and previously worked on trade and competition issues as counsel in the [OECD Trade Directorate](http://www.oecd.org/tad/). Mr. Warner was Legal Director of the Ontario [Ministry of Economic Development & Trade](http://www.ontario.ca/government/about-ministry-economic-development-employment-and-infrastructure)  led Ontario’s legal team for trade negotiations (including the Canada-EU Trade Agreement and the Canada-U.S. Agreement on Government Procurement), advised on trade disputes (including the Green Energy Act and softwood lumber) and various NAFTA Chapter 11 investor-state, advised on various NAFTA Chapter 11 investor-state arbitration. He is co-author of a leading Canadian trade law treatise, has also published numerous articles and has been invited to speak at conferences around the world.

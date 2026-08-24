@@ -1,0 +1,14 @@
+---
+title: "Mark Warner Interviewed About the 220% U.S. Preliminary Countervailing Duties on Bombardier C-Series Exports"
+date: 2017-09-28
+category: "Media Interviews"
+tags: ["Boeing", "Bombardier", "Canadian Lawyer", "Embraer", "International Business Lawyer", "NAFTA", "Trade Lawyer", "Trade Remedies", "Trump", "WTO"]
+excerpt: "Mark Warner was interviewed on BNN, Sirius XM Canada Talks and in Global News and the Financial Post about the U.S. Department of Commerce 219.63% affirmative preliminary determination in the countervailing duty (CVD) investigation on export of the Bombardier C-Series planes from Canada.…"
+sourceUrl: "http://www.bnn.ca/video/~1218420"
+sourceName: "BNN"
+video:
+  provider: bnn-bloomberg
+  embedUrl: "https://bmplayer-a.akamaihd.net/shareable/embedssl.html?dc=bnn_web&#038;cid=1218420&#038;col=766&#038;w=480&#038;h=270&#038;pl=0&#038;plh=0&#038;adSite=ctv.bnn&#038;adZone=&#038;omniAcct=ctvgmtvebnndesktop,ctvgmtvebnnglobalsuite&#038;section=video&#038;site=video&#038;shareUrl=http://www.bnn.ca/video/~1218420&#038;v7=~1218420&#038;v8=&#038;v9=&#038;v10="
+---
+
+Mark Warner was interviewed on [BNN](http://www.bnn.ca/video/~1218420), [Sirius XM Canada Talks](https://soundcloud.com/canadatalks/arlene-bynon-w-mark-warner-2) and in [Global News](https://globalnews.ca/news/3771352/bombardier-boeing-duty-tariff/?utm_source=%40globalnews&utm_medium=Twitter) and the [Financial Post](http://business.financialpost.com/transportation/not-a-time-to-panic-bombardier-eyes-next-move-as-boeing-dispute-stalls-turnaround-plan) about the U.S. Department of Commerce 219.63% affirmative [preliminary determination](https://www.commerce.gov/news/press-releases/2017/09/us-department-commerce-issues-affirmative-preliminary-countervailing-1) in the countervailing duty (CVD) investigation on export of the Bombardier C-Series planes from Canada. (September 27-28, 2017)  Mr. Warner was Legal Director of the Ontario [Ministry of Economic Development & Trade](http://www.ontario.ca/government/about-ministry-economic-development-employment-and-infrastructure) providing strategic legal advice with respect to the Ontario’s economic development, research and innovation grants and loans to corporations including Bombardier. In addition, Mr. Warner provided advice to the Government of Ontario on the design of the Green Energy Act and related WTO [dispute settlement proceedings](https://www.wto.org/english/tratop_e/dispu_e/cases_e/ds412_e.htm). Mr. Warner, a Canadian and U.S. lawyer, advises governments, companies and industry associations on trade policy and trade negotiations and previously worked on trade and competition issues as counsel in the [OECD Trade Directorate](http://www.oecd.org/tad/), including trade law advice on the OECD [Export Credits Arrangement](http://www.oecd.org/tad/xcred/arrangement.htm).

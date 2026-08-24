@@ -1,0 +1,16 @@
+---
+title: "Mark Warner Discusses Trump’s Nomination of Robert Lighthizer to be United States Trade Representative"
+date: 2017-01-03
+category: "Media Interviews"
+tags: ["Canadian Lawyer", "International Business Lawyer", "NAFTA", "Robert Lighthizer", "Softwood Lumber", "Steel Industry", "TPP", "Trade Lawyer", "Trade Negotiations", "Trump"]
+excerpt: "Mark Warner was interviewed by BNN, CBC and Bloomberg TV Canada about President Elect Donald Trump’s nomination of Robert Lighthizer to be the next United States Trade Representative (“USTR“) and what it means for Canada. (January 3 & 4, 2017) While Trump’s choice of USTR and Chair of the…"
+sourceUrl: "http://www.bnn.ca/video/trump-picks-new-u-s-trade-representative~1027426"
+sourceName: "BNN"
+video:
+  provider: bnn-bloomberg
+  embedUrl: "https://bmplayer-a.akamaihd.net/shareable/embedssl.html?dc=bnn_web&amp;cid=1027426&amp;col=766&amp;w=480&amp;h=270&amp;pl=0&amp;plh=0&amp;adSite=ctv.bnn&amp;adZone=&amp;omniAcct=ctvgmtvebnndesktop,ctvgmtvebnnglobalsuite&amp;section=video&amp;site=video&amp;shareUrl=http://www.bnn.ca/video/trump-picks-new-u-s-trade-representative~1027426&amp;v7=trump-picks-new-u-s-trade-representative~1027426&amp;v8=&amp;v9=&amp;v10="
+---
+
+Mark Warner was interviewed by [BNN](http://www.bnn.ca/video/trump-picks-new-u-s-trade-representative~1027426), [CBC](http://www.cbc.ca/news/politics/trump-trade-canada-lighthizer-1.3919811) and [Bloomberg TV Canada](http://bloombergtv.ca/2017-01-04/shows/the-daily-brief/the-daily-brief-clips/warner-canada-needs-to-up-its-game-on-u-s-trade/) about President Elect Donald Trump’s nomination of [Robert Lighthizer](http://www.wsj.com/articles/trumps-pick-for-trade-representative-signals-focus-on-curbing-imports-1483466041) to be the next United States Trade Representative (“[USTR](https://ustr.gov/)“) and what it means for Canada. (January 3 & 4, 2017) While Trump’s choice of USTR and Chair of the National Trade Council are protectionists by reputation, he has also put pro-trade choices to lead the Treasury Department, State Department, Office of Management and Budget, Council of Economic Advisers and Vice-President, and his Commerce Secretary, although like Lighthizer with a background in the steel industry, has been supportive of trade in the past.  “Trumpian” trade policy may be more complex than simple pro or con. What is taking shape looks a lot like 1980s Reagan era free trade policy: tough enforcement; focus on market access; and trade and monetary policy integration.
+
+Mr. Warner is a Canadian and U.S. lawyer who has practiced in Toronto, Washington, DC and New York and has advised governments on trade policy and trade negotiations and previously worked on trade and competition issues as counsel in the [OECD Trade Directorate](http://www.oecd.org/tad/). Mr. Warner was Legal Director of the Ontario [Ministry of Economic Development & Trade](http://www.ontario.ca/government/about-ministry-economic-development-employment-and-infrastructure) and advised Ontario in the Canada-EU Trade Agreement (CETA) negotiations, on procurement issues in the Canada-U.S. Agreement on Government Procurement and on several NAFTA Chapter 11 Investor-State Arbitrations. He is co-author of a leading Canadian trade law treatise, has also published numerous articles and has been invited to speak at conferences around the world.

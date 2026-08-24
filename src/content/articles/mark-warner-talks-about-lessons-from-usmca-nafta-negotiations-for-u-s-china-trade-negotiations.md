@@ -1,0 +1,11 @@
+---
+title: "Mark Warner Talks About Lessons from USMCA / NAFTA negotiations for U.S.-China Trade Negotiations"
+date: 2019-05-14
+category: "Media Recognition"
+tags: ["American Trade Lawyer", "Canadian Trade Lawyer", "China", "NAFTA", "Trade Agreements", "Trade Disputes", "Trade Negotiations", "Trump", "USMCA"]
+excerpt: "Mark Warner was quoted in the Toronto Star about lessons from President Trump’s negotiation of the United States Mexico Agreement (USMCA) / NAFTA 2.0 for the current U.S.-China trade negotiations. (May 14, 2019) Mark was Legal Director of the Ontario Ministry of Economic Development & Trade…"
+sourceUrl: "https://www.thestar.com/politics/political-opinion/2019/05/14/canada-was-donald-trumps-warm-up-for-china-trade-talks.html"
+sourceName: "Toronto Star"
+---
+
+Mark Warner was quoted in the [Toronto Star](https://www.thestar.com/politics/political-opinion/2019/05/14/canada-was-donald-trumps-warm-up-for-china-trade-talks.html) about lessons from President Trump’s negotiation of the United States Mexico Agreement (USMCA) / NAFTA 2.0 for the current U.S.-China trade negotiations. (May 14, 2019) Mark was Legal Director of the Ontario [Ministry of Economic Development & Trade](http://www.ontario.ca/government/about-ministry-economic-development-employment-and-infrastructure) advising on trade negotiations and dispute settlement and on economic development, research and innovation grants and loans to corporations, including Huawei. Mr. Warner, a Canadian and American lawyer,  previously worked on trade and competition issues as counsel in the [OECD Trade Directorate](http://www.oecd.org/tad/). Mark has been an adviser to the Governments of Cambodia, Indonesia, Thailand and Vietnam on competition and trade policy and at the invitation of the U.S. Department of State lectured in five cities in Japan on international antitrust law and policy. As Assistant Director of the University of Baltimore’s Centre for International and Comparative Law, Mark hired a Chinese scholar to begin a research program on reforming anti-monopoly law in China, one of the first such efforts at the time. He is frequently interviewed in print, radio and television on the [Trans-Pacific Partnership Trade Agreement](http://www.international.gc.ca/trade-agreements-accords-commerciaux/agr-acc/tpp-ptp/index.aspx?lang=eng).

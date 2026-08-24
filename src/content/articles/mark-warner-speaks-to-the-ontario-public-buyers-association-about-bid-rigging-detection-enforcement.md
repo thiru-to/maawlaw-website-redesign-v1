@@ -1,0 +1,11 @@
+---
+title: "Mark Warner Speaks to the Ontario Public Buyers Association About Bid-rigging Detection & Enforcement"
+date: 2017-09-29
+category: "Speeches and Conference Panels"
+tags: ["Antitrust Lawyer", "Bid-rigging", "Canadian Lawyer", "Cartel", "Competition Bureau", "Competition Lawyer", "ICN", "OPBA", "Procurement"]
+excerpt: "Mark wrote was invited to speak to the Ontario Public Buyers Association (OPBA) Annual Conference about the Canadian Competition Bureau‘s bid-rigging detection and enforcement efforts. (September 29, 2017) Competition and public procurement is the theme of the 2017 International Competition…"
+sourceUrl: "https://www.opba.ca/"
+sourceName: "OPBA"
+---
+
+Mark wrote was invited to speak to the Ontario Public Buyers Association ([OPBA](https://www.opba.ca/)) [Annual Conference](https://s3.amazonaws.com/images.chaptermanager.com/chapters/cd2f8590-ff70-8eca-4c04-88afc4766544/files/niagara-brochure-may-18-2017-final-golive-1495123411467.pdf) about the Canadian [Competition Bureau](http://www.competitionbureau.gc.ca/eic/site/cb-bc.nsf/eng/02646.html)‘s bid-rigging detection and enforcement efforts. (September 29, 2017) Competition and public procurement is the theme of the 2017 International Competition Network ([ICN](http://icncartelworkshop2017.ca/)) Cartel Workshop that the Bureau is hosting October 4 – 6. Mark Warner is a Canadian and American competition / antitrust lawyer and is a former Legal Director of the Ontario [Ministry of Consumer Services](http://www.sse.gov.on.ca/mcs/en/pages/default.aspx) and in that role was responsible for prosecutions under the Consumer Protection Act (Ontario).  As Legal Director of the Ontario [Ministry of Economic Development & Trade](http://www.ontario.ca/government/about-ministry-economic-development-employment-and-infrastructure), he advised Ontario on procurement issues in the Canada-EU Trade Agreement (CETA) negotiations and the Canada-U.S. Agreement on Government Procurement. In addition, Mr. Warner  previously worked on trade and competition issues as counsel in the [OECD Trade Directorate](http://www.oecd.org/tad/) and has held several leadership positions in the American Bar Association Section of Antitrust Law.

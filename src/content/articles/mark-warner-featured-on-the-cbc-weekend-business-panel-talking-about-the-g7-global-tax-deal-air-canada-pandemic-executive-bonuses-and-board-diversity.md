@@ -1,0 +1,18 @@
+---
+title: "Mark Warner Featured on the CBC Weekend Business Panel Talking About the G7 Global Tax Deal, Air Canada Pandemic Executive Bonuses and Board Diversity"
+date: 2021-06-05
+category: "Media Interviews"
+tags: ["Air Canada", "American Antitrust Lawyer", "American Trade Lawyer", "Canadian Competition Lawyer", "Canadian Trade Lawyer", "Corporate Governance", "Corporate Social Responsibility", "COVID-19", "Covid19", "Digital Economy"]
+excerpt: "Mark Warner was featured on the CBC Weekend Business Panel talking about the G7 global corporate tax deal, Air Canada pandemic executive bonuses, diversity on Canadian corporate boards and GDP growth rates. (June 5, 2021) Mr. Warner is a Canadian and U.S. lawyer who has practiced in Toronto,…"
+sourceUrl: "https://www.cbc.ca/player/play/1905457731513/"
+sourceName: "CBC Weekend Business Panel"
+video:
+  provider: other
+  embedUrl: "https://www.cbc.ca/i/caffeine/syndicate/?mediaId=1905457731513"
+---
+
+Mark Warner was featured on the [CBC Weekend Business Panel](https://www.cbc.ca/player/play/1905457731513/) talking about the [G7](https://www.gov.uk/government/news/g7-finance-ministers-agree-historic-global-tax-agreement) global corporate tax deal, Air Canada pandemic [executive bonuses](https://www.theglobeandmail.com/canada/article-air-canadas-senior-executives-to-return-2020-bonuses-over-public/?cmpid=rss&utm_source=dlvr.it&utm_medium=twitter), diversity on Canadian [corporate boards](https://www.cbc.ca/news/business/tsx-companies-black-board-members-1.6049073) and GDP [growth rates](https://www.bloomberg.com/opinion/articles/2021-06-01/the-post-pandemic-economic-boom-will-have-a-2022-sequel). (June 5, 2021) Mr. Warner is a Canadian and U.S. lawyer who has practiced in Toronto, Washington, D.C., New York and Brussels has advised governments on trade policy and trade negotiations. As counsel at the [OECD Trade Directorate](http://www.oecd.org/tad/), he advised on [harmful tax competition](http://www.oecd.org/tax/aggressive/) issues and worked on other trade and competition issues. As Legal Director for the Ontario Ministry of Research & Innovation, Mr. Warner was responsible for establishing the Ontario Capital Growth Corporation (OCGC) and providing corporate governance legal advice and secretarial support to its Board of Directors, as well as to the Board of Directors of the Ontario Immigrant Investor Corporation (OIIC), and other agencies administered by the Ministries.
+
+As Legal Director of the Ontario [Ministry of Economic Development & Trade](http://www.ontario.ca/government/about-ministry-economic-development-employment-and-infrastructure), Mr. Warner provided strategic legal advice with respect to the Ontario’s economic development, research and innovation grants and loans to corporations and and led the Province’s legal team for the insolvency / restructuring of [General Motors](http://www.canadianlawyermag.com/1008/Back-in-business.html) and [Chrysler](http://www.canadianlawyermag.com/644/Assembly-line.html). He is co-author of a leading Canadian trade law treatise, has also published numerous articles and has been invited to speak at conferences around the world. 
+
+Mr. Warner’s work with the airline industry includes: successfully coordinating multijurisdictional merger filings in the airport services industry in Canada, the United States, United Kingdom and Germany; coordinating the merger notification and review of the acquisition of a regional chartered air carrier and a national scheduled air carrier in the United States; and representing a client in connection with an EU competition complaint against a dominant air carrier regarding restrictions on both passengers and travel agents that require the sequential use of airline tickets.

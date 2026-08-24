@@ -1,0 +1,14 @@
+---
+title: "Mark Warner Discusses Iran Sanctions, Boeing Compliance Issues and Carbon Emissions in the Fossil Fuel Industry on CBC"
+date: 2020-01-11
+category: "Media Interviews"
+tags: ["American Trade Lawyer", "Boeing", "Canadian Trade Lawyer", "Carbon Emissions", "Carbon Offsetting", "Compliance", "Corporate Governance", "International Law", "Iran Sanctions"]
+excerpt: "Mark Warner discussed Iran Sanctions in the wake of the bombing of Flight 752, Boeing compliance and governance lessons in light of recent email disclosures, and carbon emissions and Canadian fossil fuel industry responses on the CBC Weekend Business Panel. (January 11, 2020) Mr. Warner is a…"
+sourceUrl: "https://www.cnn.com/2020/01/10/politics/us-sanctions-iran-mnuchin/index.html"
+sourceName: "Iran Sanctions"
+video:
+  provider: other
+  embedUrl: "https://www.cbc.ca/i/caffeine/syndicate/?mediaId=1669770307744"
+---
+
+Mark Warner discussed [Iran Sanctions](https://www.cnn.com/2020/01/10/politics/us-sanctions-iran-mnuchin/index.html) in the wake of the bombing of Flight 752, [Boeing](https://www.cbc.ca/news/world/boeing-employees-ridicule-737-max-in-internal-messages-1.5421816) compliance and governance lessons in light of recent email disclosures, and [carbon emissions](https://www.worldoil.com/news/2020/1/9/canada-s-cenovus-joins-oil-sands-producers-targeting-net-zero-emissions) and Canadian fossil fuel industry responses on the [CBC Weekend Business Panel](http://www.cbc.ca/player/play/1669770307744/). (January 11, 2020)  Mr. Warner is a Canadian and U.S. lawyer who has practiced in Toronto, Washington, DC and New York and has advised governments on trade policy and trade negotiations. Mark is a Canadian and U.S. lawyer who has practiced in Toronto, Washington, DC and New York and has advised governments on trade policy and trade negotiations and previously worked on trade and competition issues as counsel in the [OECD Trade Directorate](http://www.oecd.org/tad/).  As Legal Director for the [Ontario Ministry of Economic Development and Trade](https://www.ontario.ca/page/ministry-economic-development-job-creation-trade), Mark provided advice to the Government of Ontario on the design of the Green Energy Act and related WTO [dispute settlement proceedings](https://www.wto.org/english/tratop_e/dispu_e/cases_e/ds412_e.htm). He also worked with the legendary American public international lawyer, [Keith Highet](http://www.nytimes.com/2000/07/15/us/keith-highet-67-specialist-in-international-legal-cases.html) on the Spain v. Canada (Fisheries Jurisdiction) World Court case, participated in an international arbitration relating to the expropriation of the assets of a U.S.-based oil company in Libya and related issues under applicable sanctions and foreign asset control rules and served as Rapporteur of the Hague Conference on Private International Law Commission on Jurisdiction for Torts in Electronic Commerce.

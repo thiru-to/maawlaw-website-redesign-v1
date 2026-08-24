@@ -1,0 +1,11 @@
+---
+title: "Mark Warner Quoted by Yahoo Finance About the Prospects for the Canadian Auto Industry Under a Biden Presidency"
+date: 2020-11-11
+category: "Media Recognition"
+tags: ["American Trade Lawyer", "Auto Parts", "Auto Restructuring", "Autos", "Biden", "Canadian Trade Lawyer", "CETA", "Chrysler", "CPTPP", "CUSMA"]
+excerpt: "Mark Warner was quoted by Yahoo Finance about the trade challenges and opportunities for the Canadian auto industry under a Biden Presidency. (November 11, 2020) Mark is a Canadian and U.S. lawyer who has practiced in Toronto, Washington, DC, New York and Brussels and has advised governments on…"
+sourceUrl: "https://ca.sports.yahoo.com/amphtml/news/biden-brings-stability-challenges-for-canadian-auto-industry-194424443.html"
+sourceName: "Yahoo Finance"
+---
+
+Mark Warner was quoted by [Yahoo Finance](https://ca.sports.yahoo.com/amphtml/news/biden-brings-stability-challenges-for-canadian-auto-industry-194424443.html) about the trade challenges and opportunities for the Canadian auto industry under a Biden Presidency. (November 11, 2020) Mark is a Canadian and U.S. lawyer who has practiced in Toronto, Washington, DC, New York and Brussels and has advised governments on trade policy and trade negotiations and previously worked on trade and competition issues as counsel in the [OECD Trade Directorate](http://www.oecd.org/tad/). As Legal Director of the Ontario [Ministry of Economic Development & Trade](http://www.ontario.ca/government/about-ministry-economic-development-employment-and-infrastructure) Mark advised on economic development, research and innovation grants and loans to corporations, including to automobile manufacturers and automotive parts manufacturers and led the Province’s legal team for the insolvency / restructuring of [General Motors](http://www.canadianlawyermag.com/1008/Back-in-business.html) and [Chrysler](http://www.canadianlawyermag.com/644/Assembly-line.html) in the difficult context of the 2008-2009 Recession. As MEDT Legal Director, led Ontario’s legal team for trade negotiations (including the Canada-EU Trade Agreement and the Canada-U.S. Agreement on Government Procurement), advised on trade disputes (including the Green Energy Act and softwood lumber) and various NAFTA Chapter 11 investor-state arbitration matters.

@@ -1,0 +1,11 @@
+---
+title: "Mark Warner Interviewed About the G20 Summit in Japan, U.S.-China Trade Talks and Implications for Canada"
+date: 2019-06-25
+category: "Media Recognition"
+tags: ["American Trade Lawyer", "Canadian Trade Lawyer", "China", "G20", "Huawei", "Meng Wanzhou", "NAFTA", "USMCA"]
+excerpt: "Mark Warner was interviewed by the Financial Post about the upcoming G20 summit in Japan, the current U.S.-China trade negotiations and the status of efforts in Congress to pass of the United States Mexico Agreement (USMCA) / NAFTA 2.0. (June 25, 2019) Mark was Legal Director of the Ontario…"
+sourceUrl: "https://business.financialpost.com/news/economy/what-to-expect-from-the-trump-xi-meeting-at-the-g20-this-week"
+sourceName: "Financial Post"
+---
+
+Mark Warner was interviewed by the [Financial Post](https://business.financialpost.com/news/economy/what-to-expect-from-the-trump-xi-meeting-at-the-g20-this-week) about  the upcoming G20 summit in Japan, the current U.S.-China trade negotiations and the status of efforts in Congress to pass of the United States Mexico Agreement (USMCA) / NAFTA 2.0. (June 25, 2019) Mark was Legal Director of the Ontario [Ministry of Economic Development & Trade](http://www.ontario.ca/government/about-ministry-economic-development-employment-and-infrastructure) advising on trade negotiations and dispute settlement and on economic development, research and innovation grants and loans to corporations, including Huawei. Mr. Warner, a Canadian and American lawyer,  previously worked on trade and competition issues as counsel in the [OECD Trade Directorate](http://www.oecd.org/tad/). Mark has been an adviser to the Governments of Cambodia, Indonesia, Thailand and Vietnam on competition and trade policy and at the invitation of the U.S. Department of State lectured in five cities in Japan on international antitrust law and policy. As Assistant Director of the University of Baltimore’s Centre for International and Comparative Law, Mark hired a Chinese scholar to begin a research program on reforming anti-monopoly law in China, one of the first such efforts at the time. He is frequently interviewed in print, radio and television on the [Trans-Pacific Partnership Trade Agreement](http://www.international.gc.ca/trade-agreements-accords-commerciaux/agr-acc/tpp-ptp/index.aspx?lang=eng).

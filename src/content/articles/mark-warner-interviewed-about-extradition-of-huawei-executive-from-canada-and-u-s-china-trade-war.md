@@ -1,0 +1,11 @@
+---
+title: "Mark Warner Interviewed About Extradition of Huawei Executive From Canada and U.S.-China Trade War"
+date: 2018-12-13
+category: "Media Interviews"
+tags: ["American Trade Lawyer", "Canadian Trade Lawyer", "China", "Extradition", "Huawei", "Meng Wanzhou", "Trump"]
+excerpt: "Mark Warner was interviewed on CKLA AM800 in Windsor about the request by the United States for Canada to extradite the Chief Financial Officer of the Chinese telecoms company, Huawei. (December 13, 2018) Mark was Legal Director of the Ontario Ministry of Economic Development & Trade advising on…"
+sourceUrl: "http://www.iheartradio.ca/am800/what-s-going-on-with-huawei-1.8613755?mode=Article&amp;autoplay=1.8613755"
+sourceName: "AM800"
+---
+
+Mark Warner was interviewed on CKLA [AM800](http://www.iheartradio.ca/am800/what-s-going-on-with-huawei-1.8613755?mode=Article&autoplay=1.8613755) in Windsor about the request by the United States for Canada to extradite the Chief Financial Officer of the Chinese telecoms company, Huawei. (December 13, 2018) Mark was Legal Director of the Ontario [Ministry of Economic Development & Trade](http://www.ontario.ca/government/about-ministry-economic-development-employment-and-infrastructure) advising on trade negotiations and dispute settlement and on economic development, research and innovation grants and loans to corporations, including Huawei. Mr. Warner, a Canadian and American lawyer,  previously worked on trade and competition issues as counsel in the [OECD Trade Directorate](http://www.oecd.org/tad/). Mark has been an adviser to the Governments of Cambodia, Indonesia, Thailand and Vietnam on competition and trade policy and at the invitation of the U.S. Department of State lectured in five cities in Japan on international antitrust law and policy. As Assistant Director of the University of Baltimore’s Centre for International and Comparative Law, Mark hired a Chinese scholar to begin a research program on reforming anti-monopoly law in China, one of the first such efforts at the time. He is frequently interviewed in print, radio and television on the [Trans-Pacific Partnership Trade Agreement](http://www.international.gc.ca/trade-agreements-accords-commerciaux/agr-acc/tpp-ptp/index.aspx?lang=eng).

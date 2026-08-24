@@ -1,0 +1,14 @@
+---
+title: "Mark Warner Discusses Rising Unemployment in Canada, the rise of Cryptocurrency and Elon Musk on the CBC"
+date: 2021-01-09
+category: "Media Interviews"
+tags: ["American Antitrust Lawyer", "American Trade Lawyer", "Bitcoin", "Canadian Competition Lawyer", "Canadian Trade Lawyer", "Compliance", "Covid19", "Cryptocurrency", "Elon Musk", "Tesla"]
+excerpt: "Mark Warner was interviewed on the CBC Weekend Business Panel about rising unemployment in Canada as COVID19 cases rise, the cryptocurrency market breaking new records and Tesla’s Elon Musk becoming the world’s richest person. (January 9, 2021) Mr. Warner is a Canadian and U.S. lawyer who has…"
+sourceUrl: "https://www.cbc.ca/player/play/1842331715682/"
+sourceName: "CBC Weekend Business Panel"
+video:
+  provider: other
+  embedUrl: "https://www.cbc.ca/i/caffeine/syndicate/?mediaId=1842331715682"
+---
+
+Mark Warner was interviewed on the [CBC Weekend Business Panel](https://www.cbc.ca/player/play/1842331715682/) about rising [unemployment](https://ca.finance.yahoo.com/news/canada-lost-63000-jobs-in-december-as-covid-19-cases-rise-133956373.html) in Canada as COVID19 cases rise, the [cryptocurrency](https://www.marketwatch.com/story/cryptocurrency-market-cap-tops-1-trillion-with-bitcoin-above-37000-2021-01-07?mod=newsviewer_click) market breaking new records and Tesla’s [Elon Musk](https://ca.finance.yahoo.com/news/tesla-market-value-crosses-800-143436863.html) becoming the world’s richest person. (January 9, 2021) Mr. Warner is a Canadian and U.S. lawyer who has practiced in Toronto, Washington, D.C., New York and Brussels and has advised governments on trade policy and trade negotiations and previously worked on trade and competition issues as counsel in the [OECD Trade Directorate](http://www.oecd.org/tad/). At the OECD, Mr. Warner advised on [harmful tax competition](http://www.oecd.org/tax/aggressive/) issues and previously worked on other trade and competition issues. Mr. Warner was Legal Director of the Ontario [Ministry of Economic Development & Trade](http://www.ontario.ca/government/about-ministry-economic-development-employment-and-infrastructure) participated in the Canada-European Union Trade Agreement (CETA) negotiations including the chapters on investment and trade in services. As MEDT Legal Director Mr. Warner led the Province’s legal team for the insolvency / restructuring of [General Motors](http://www.canadianlawyermag.com/1008/Back-in-business.html) and [Chrysler](http://www.canadianlawyermag.com/644/Assembly-line.html) in the difficult context of the 2008-2009 Recession. As a former Acting Legal Director for the Ontario Ministry of Consumer Services, Mark was responsible for prosecutions under the provincial consumer protection laws and regulations (including for door to door water cooler salespeople and the introduction of the Province’s pay day lending laws).

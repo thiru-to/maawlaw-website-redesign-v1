@@ -1,0 +1,13 @@
+---
+title: "Mark Warner Interviewed on 630 CHED in Edmonton About the Implications for Canadian Trade In the U.S. Election"
+date: 2020-11-03
+category: "Media Interviews"
+tags: ["Aluminium Trade", "American Trade Lawyer", "Canada-China FIPA", "Canadian Trade Lawyer", "Carbon Border Adjustments", "CUSMA", "Huawei", "Keystone XL", "Meng Wanzhou", "NAFTA"]
+excerpt: "Mark Warner was interviewed on 630 CHED in Edmonton about the implications for Canada of U.S. trade policy under a second-term Trump or new Biden Presidency. (November 3, 2020) Mark is a Canadian and U.S. lawyer who has practiced in Toronto, Washington, DC and New York and has advised…"
+sourceUrl: "https://globalnews.ca/radio/630ched/?gref=630ched"
+sourceName: "630 CHED"
+---
+
+Mark Warner was interviewed on [630 CHED](https://globalnews.ca/radio/630ched/?gref=630ched) in Edmonton about the implications for Canada of U.S. trade policy under a second-term Trump or new Biden Presidency. (November 3, 2020) Mark is a Canadian and U.S. lawyer who has practiced in Toronto, Washington, DC and New York and has advised governments on trade policy and trade negotiations and previously worked on trade and competition issues as counsel in the [OECD Trade Directorate](http://www.oecd.org/tad/). Mark was Legal Director of the Ontario [Ministry of Economic Development & Trade](http://www.ontario.ca/government/about-ministry-economic-development-employment-and-infrastructure) and led Ontario’s legal team for trade negotiations (including the Canada-EU Trade Agreement and the Canada-U.S. Agreement on Government Procurement), advised on trade disputes (including the Green Energy Act and softwood lumber) and various NAFTA Chapter 11 investor-state arbitration matters. As MEDT Legal Director, Mark advised on economic development, research and innovation grants and loans to corporations, including Huawei. Mark has been an adviser to the Governments of Cambodia, Indonesia, Thailand and Vietnam on competition and trade policy and at the invitation of the U.S. Department of State lectured in five cities in Japan on international antitrust law and policy. As Assistant Director of the University of Baltimore’s Centre for International and Comparative Law, Mark hired a Chinese scholar to begin a research program on reforming anti-monopoly law in China, one of the first such efforts at the time. He is frequently interviewed in print, radio and television on the [Trans-Pacific Partnership Trade Agreement](http://www.international.gc.ca/trade-agreements-accords-commerciaux/agr-acc/tpp-ptp/index.aspx?lang=eng). 
+
+**Mark Warner Interviewed on the 630 CHED Edmonton Mornings**

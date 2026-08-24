@@ -1,0 +1,15 @@
+---
+title: "Mark Warner Featured in the Hill Times About Canadian Responses to the Proposed U.S. Tax Incentive for U.S. and Union-Made Electric Vehicles"
+date: 2021-11-24
+category: "Media Recognition"
+tags: ["American Trade Lawyer", "Autos", "Buy American", "Canadian Trade Lawyer", "CUSMA", "EVs", "International Business Lawyer", "Labour", "NAFTA", "TMEC"]
+excerpt: "Mark Warner was featured in a Hill Times article about supply chains, trade remedies and possible Canadian retaliation if the proposed U.S. tax credit for the purchase of electric vehicles and batteries goes ahead. (November 24, 2021) Mr. Warner is a Canadian and U.S. lawyer who has practiced in…"
+sourceUrl: "https://www.hilltimes.com/2021/11/24/following-three-amigos-summit-canada-looking-for-friends-in-u-s-senate-to-curtail-ev-tax-credit/330213"
+sourceName: "Hill Times"
+---
+
+Mark Warner was featured in a [Hill Times](https://www.hilltimes.com/2021/11/24/following-three-amigos-summit-canada-looking-for-friends-in-u-s-senate-to-curtail-ev-tax-credit/330213) article about supply chains, trade remedies and possible Canadian retaliation if the proposed U.S. tax credit for the purchase of electric vehicles and batteries goes ahead. (November 24, 2021) Mr. Warner is a Canadian and U.S. lawyer who has practiced in Toronto, Washington, DC and New York and has advised governments on trade policy and trade negotiations and previously worked on trade and competition issues as counsel in the [OECD Trade Directorate](http://www.oecd.org/tad/). Mr. Warner was Legal Director of the Ontario [Ministry of Economic Development & Trade](http://www.ontario.ca/government/about-ministry-economic-development-employment-and-infrastructure) led Ontario’s legal team in the CETA negotiations, provided advice on the design of the Green Energy Act and related WTO [dispute settlement proceedings](https://www.wto.org/english/tratop_e/dispu_e/cases_e/ds412_e.htm), advised on various NAFTA Chapter 11 investor-state arbitration and on procurement issues in the Canada-U.S. Agreement on Government Procurement. Mr. Warner led the Ontario’s legal team for the insolvency / restructuring of General Motors and Chrysler, and various grant and loan agreements to leading automotive and automotive parts companies, including to electric car battery manufacturer, [Electrovaya](https://www.cbc.ca/news/canada/toronto/electric-car-battery-firm-gets-16-7m-from-ont-1.815457) and and a [Better Place](https://news.ontario.ca/en/release/17154/ontarios-electric-vehicles-plan-revs-up) demonstration centre and electric vehicle charging station network. Mr. Warner also advised the Auto Parts Manufacturing Association on NAFTA renegotiation issues. He is co-author of a leading Canadian trade law treatise, has also published numerous articles and has been invited to speak at conferences around the world.
+
+![](http://www.maawlaw.com/wp-content/uploads/2021/11/HT-Three-Amigos-001-min-2-791x1024.jpg)
+
+![](http://www.maawlaw.com/wp-content/uploads/2021/11/HT-Three-Amigos-001-min-791x1024.jpg)

@@ -1,0 +1,14 @@
+---
+title: "Mark Warner Talks on Newstalk1010 About a New Legislative Proposal Setting the Standard for Canadian Border Officers to Search Personal Devices"
+date: 2022-05-25
+category: "Media Interviews"
+tags: ["ABCA", "Aigbekaen v. U.S.", "American Trade Lawyer", "Canadian Trade Lawyer", "CBSA", "Customs", "Merchant v. Mayorkas", "Privacy", "R. v. Canfield", "R. v. Simmons"]
+excerpt: "Mark Warner was interviewed on Newstalk1010 about Bill S-7, proposed Canadian government legislation, which would amend both the Customs Act and the Preclearance Act to set a new standard of a “reasonable general concern” to allow border services officers to search cellphones, laptops, tablets,…"
+sourceUrl: "https://omny.fm/shows/newstalk1010/mark-warner-with-john-moore-3"
+sourceName: "Newstalk1010"
+video:
+  provider: other
+  embedUrl: "https://omny.fm/shows/newstalk1010/mark-warner-with-john-moore-3/embed?style=cover"
+---
+
+Mark Warner was interviewed on [Newstalk1010](https://omny.fm/shows/newstalk1010/mark-warner-with-john-moore-3) about [Bill S-7](https://www.theglobeandmail.com/opinion/editorials/article-ottawa-wants-to-search-your-phone-at-the-border-but-its-proposed-rules/?utm_source=dlvr.it&utm_medium=twitter), proposed Canadian government legislation, which would amend both the Customs Act and the Preclearance Act to set a new standard of a “reasonable general concern” to allow border services officers to search cellphones, laptops, tablets, Apple Watches and other personal computers. (May 25, 2021) Mr. Warner is a Canadian and U.S. lawyer who has practiced in Toronto, Washington, D.C., New York and Brussels and has advised governments on trade policy and trade negotiations and previously worked on trade and competition issues as counsel in the [OECD Trade Directorate](http://www.oecd.org/tad/). Mr. Warner was Legal Director of the Ontario [Ministry of Economic Development & Trade](http://www.ontario.ca/government/about-ministry-economic-development-employment-and-infrastructure) and advised Ontario in the Canada-EU Trade Agreement (CETA) negotiations advised on matters including: Cross Border Trade in Services; Temporary Entry and Stay of Natural Persons for Business Purposes; Mutual Recognition of Professional Qualifications; and Regulatory Cooperation. Mr. Warner also advised on procurement issues in the Canada-U.S. Agreement on Government Procurement, on several NAFTA Chapter 11 Investor-State arbitrations and led the Province’s legal team for the insolvency / restructuring of [General Motors](http://www.canadianlawyermag.com/1008/Back-in-business.html) and [Chrysler](http://www.canadianlawyermag.com/644/Assembly-line.html). He is co-author of a leading Canadian trade law treatise, has also published numerous articles and has been invited to speak at conferences around the world.

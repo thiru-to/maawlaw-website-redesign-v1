@@ -1,0 +1,11 @@
+---
+title: "Mark Warner Comments on Donald Trump’s “Protectionist” Trade Policy Speech"
+date: 2016-06-28
+category: "Media Recognition"
+tags: ["Canadian Lawyer", "Infrastructure", "International Business Lawyer", "NAFTA", "Steel Industry", "TPP", "Trade Disputes", "Trade Lawyer", "Trade Negotiations"]
+excerpt: "Mark Warner was asked to comment in the National Post (June 28, 2016) and CBC News (June 30, 2016) about Republican Presidential candidate Donald Trump’s protectionist trade policy speech threatening to renegotiate or withdraw from the North American Free Trade Agreement (NAFTA) and to withdraw…"
+sourceUrl: "http://news.nationalpost.com/news/world/the-worst-trade-deal-donald-trump-levels-warning-shot-as-nafta-leaders-gather-in-canada"
+sourceName: "National Post"
+---
+
+Mark Warner was asked to comment in the [National Post](http://news.nationalpost.com/news/world/the-worst-trade-deal-donald-trump-levels-warning-shot-as-nafta-leaders-gather-in-canada) (June 28, 2016) and [CBC News](http://www.cbc.ca/news/world/donald-trump-nafta-trade-1.3657673) (June 30, 2016) about Republican Presidential candidate Donald Trump’s protectionist trade policy [speech](http://www.politico.com/story/2016/06/full-transcript-trump-job-plan-speech-224891) threatening to renegotiate or withdraw from the North American Free Trade Agreement (NAFTA) and to withdraw from the** **Trans-Pacific Partnership Agreement (TPP). Mr. Trump also promised to ramp up the use of trade remedy laws and “Buy American” preferences for steel used in U.S. infrastructure  projects. Mr. Warner, a Canadian and U.S. lawyer, has advised governments on trade policy and trade negotiations and previously worked on trade and competition issues as counsel in the [OECD Trade Directorate](http://www.oecd.org/tad/). Mr. Warner was Legal Director of the Ontario [Ministry of Economic Development & Trade](http://www.ontario.ca/government/about-ministry-economic-development-employment-and-infrastructure) and advised Ontario in the Canada-EU Trade Agreement (CETA) negotiations and on several NAFTA Chapter 11 Investor-State Arbitrations. He is co-author of a leading Canadian trade law treatise, has also published numerous articles and has been invited to speak at conferences around the world.

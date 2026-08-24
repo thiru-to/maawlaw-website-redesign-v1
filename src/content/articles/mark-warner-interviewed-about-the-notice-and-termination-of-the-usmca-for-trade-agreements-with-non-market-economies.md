@@ -1,0 +1,11 @@
+---
+title: "Mark Warner Interviewed About the Notice and Termination of the USMCA (NAFTA) for Trade Agreements With Non-Market Economies"
+date: 2018-10-02
+category: "Media Recognition"
+tags: ["American Lawyer", "Canadian Lawyer", "China", "International Business Lawyer", "NAFTA", "Non-market Economies", "State=owned Enterprises", "Trade Agreements", "Trade Lawyer", "Trade Negotiations"]
+excerpt: "Mark Warner was interviewed on 580 CFRA in Ottawa about the notice and termination clause in the new United States Mexico Canada Agreement (USMCA) update of the North American Free Trade Agreement (NAFTA) that Canada agreed to for future trade agreements with non-market economies. (October 2,…"
+sourceUrl: "http://fw.to/EaoPLFH"
+sourceName: "580 CFRA"
+---
+
+Mark Warner was interviewed on [580 CFRA](http://fw.to/EaoPLFH) in Ottawa about the notice and termination [clause](https://ustr.gov/sites/default/files/files/agreements/FTA/USMCA/32%20Exceptions%20and%20General%20Provisions.pdf) in the new United States Mexico Canada Agreement (USMCA) update of the North American Free Trade Agreement (NAFTA) that Canada agreed to for future trade agreements with non-market economies. (October 2, 2018) Mr. Warner is a Canadian and U.S. lawyer who has practiced in Toronto, Washington, DC and New York and has advised governments on trade policy and trade negotiations and previously worked on trade and competition issues as counsel in the [OECD Trade Directorate](http://www.oecd.org/tad/). Mr. Warner was Legal Director of the Ontario [Ministry of Economic Development & Trade](http://www.ontario.ca/government/about-ministry-economic-development-employment-and-infrastructure) led Ontario’s legal team in the CETA negotiations, provided advice on the design of the Green Energy Act and related WTO [dispute settlement proceedings](https://www.wto.org/english/tratop_e/dispu_e/cases_e/ds412_e.htm), advised on various NAFTA Chapter 11 investor-state arbitration, and on procurement issues in the Canada-U.S. Agreement on Government Procurement. He is co-author of a leading Canadian trade law treatise, has also published numerous articles and has been invited to speak at conferences around the world.

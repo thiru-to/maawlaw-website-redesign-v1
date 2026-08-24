@@ -1,0 +1,14 @@
+---
+title: "Mark Warner Interviewed About Prospects for a WTO Challenge to the Proposed U.S. Border Adjustment Tax"
+date: 2017-03-15
+category: "Media Interviews"
+tags: ["Border Adjustment Tax", "Canadian Lawyer", "DBCFT", "International Business Lawyer", "NAFTA", "Trade Lawyer", "Trade Negotiations", "Trump", "WTO"]
+excerpt: "Mr. Warner was interviewed on NPR‘s Marketplace about prospects for a World Trade Organization (WTO) challenge to the proposals to replace the U.S. Federal corporate income tax with a “destination-based cash-flow tax” (DBCFT) – sometimes referred to as a “border adjustment tax” (BAT). (March 15,…"
+sourceUrl: "http://news.wbfo.org/programs/marketplace"
+sourceName: "NPR"
+video:
+  provider: other
+  embedUrl: "https://www.marketplace.org/2017/03/15/economy/border-adjustment-tax-illegal/popout"
+---
+
+Mr. Warner was interviewed on [NPR](http://news.wbfo.org/programs/marketplace)‘s [Marketplace](https://www.marketplace.org/2017/03/15/economy/border-adjustment-tax-illegal) about prospects for  a World Trade Organization (WTO) challenge to the proposals to replace the U.S. Federal corporate income tax with a “destination-based cash-flow tax” (DBCFT) – sometimes referred to as a “border adjustment tax” ([BAT](https://piie.com/system/files/documents/pb17-3.pdf)). (March 15, 2017) This is the latest round of [longstanding](https://piie.com/publications/pb/pb02-10.pdf) attempts to address the perceived trade disadvantage to U.S. exports from the permitted deduction of indirect taxes like Value Added Taxes (VAT) as opposed to direct taxes like corporate income taxes. As Legal Director of the Ontario [Ministry of Economic Development & Trade](http://www.ontario.ca/government/about-ministry-economic-development-employment-and-infrastructure), Mr. Warner provided advice to the Government of Ontario on the design of the Green Energy Act and related WTO [dispute settlement proceedings](https://www.wto.org/english/tratop_e/dispu_e/cases_e/ds412_e.htm), participated in the Canada-European Union Trade Agreement (CETA) negotiations, and advised on various NAFTA Chapter 11 investor-state arbitration matters involving Ontario. He also previously worked on trade and competition issues as counsel in the [OECD Trade Directorate](http://www.oecd.org/tad/) where he [harmful tax competition](http://www.oecd.org/tax/aggressive/) issues, participated in the negotiations of the [Multilateral Agreement on Investment](http://www.oecd.org/investment/internationalinvestmentagreements/multilateralagreementoninvestment.htm) and represented the OECD at meetings of the WTO [Working Group on Trade and Competition Policy](https://www.wto.org/english/tratop_e/comp_e/comp_e.htm) and the [Working Group on Trade and Investment](https://www.wto.org/english/tratop_e/invest_e/invest_e.htm). Mr. Warner advises businesses, governments and trade associations on trade negotiations and trade disputes.

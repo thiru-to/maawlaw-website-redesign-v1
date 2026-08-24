@@ -2,8 +2,8 @@
 title: "Mark Warner Was Interviewed by Bloomberg About Canadian Provincial Bans on the Sale of U.S. Alcohol as Retaliation for Tariffs on Certain Canadian Exports to the U.S."
 date: 2026-07-21
 category: "Media Recognition"
-tags: ["Aluminum Tariffs", "American Trade Lawyer", "Auto Parts Tariffs", "Automobile Tariffs", "Canadian Trade Lawyer", "CUSMA", "International Business Lawyer", "LCBO", "NAFTA", "Section 232", "Section 338 Tariffs", "Softwood Lumber Tariffs", "Steel Tariffs", "Trade Disputes", "Trade Lawyer", "Trade Negotiations", "Trade Remedies", "USMCA", "Wines and Spirits"]
-excerpt: "Mark Warner was featured by Bloomberg about the bans on sale of U.S. wines and spirits and other alcoholic beverages in Canadian provincial liquor monopolies as retaliation for President Trump’s tariffs on certain Canadian exports and the impact on the USMCA / CUSMA renewal negotiations. (July 21…"
+tags: ["Aluminum Tariffs", "American Trade Lawyer", "Auto Parts Tariffs", "Automobile Tariffs", "Canadian Trade Lawyer", "CUSMA", "International Business Lawyer", "LCBO", "NAFTA", "Section 232"]
+excerpt: "Mark Warner was featured by Bloomberg about the bans on sale of U.S. wines and spirits and other alcoholic beverages in Canadian provincial liquor monopolies as retaliation for President Trump’s tariffs on certain Canadian exports and the impact on the USMCA / CUSMA renewal negotiations. (July…"
 sourceUrl: "https://www.bloomberg.com/news/articles/2026-07-21/canadian-provinces-defy-trump-s-tariff-threat-keep-us-alcohol-bans"
 sourceName: "Bloomberg"
 ---

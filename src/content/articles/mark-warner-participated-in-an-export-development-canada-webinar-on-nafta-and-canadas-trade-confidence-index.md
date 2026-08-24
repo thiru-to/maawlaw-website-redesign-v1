@@ -1,0 +1,11 @@
+---
+title: "Mark Warner Participated in an Export Development Canada Webinar on NAFTA and Canada’s Trade Confidence Index"
+date: 2018-02-01
+category: "Speeches and Conference Panels"
+tags: ["American Trade Lawyer", "Canadian Trade Lawyer", "Export Development Canada", "Intellectual Property", "Mexico", "NAFTA", "Trade Agreements", "Trade and Environment", "Trade and Labour", "Trade Disputes"]
+excerpt: "Mark Warner participated in Export Development Canada (EDC) Webinar about how the negotiations of an update of the North American Free Trade Agreement (NAFTA) affects Canada’s Trade Confidence Index. (February 1, 2018) Mr. Warner is a Canadian and U.S. lawyer who has practiced in Toronto,…"
+sourceUrl: "https://www.edc.ca/EN/About-Us/Pages/default.aspx"
+sourceName: "Export Development Canada"
+---
+
+Mark Warner participated in [Export Development Canada](https://www.edc.ca/EN/About-Us/Pages/default.aspx) (EDC) [Webinar](https://www.edc.ca/en/events/webinar/nafta-trade-confidence.html) about how the negotiations of an update of the North American Free Trade Agreement (NAFTA) affects Canada’s [Trade Confidence](https://www.edc.ca/en/article/nafta-talks-trade-confidence.html) Index. (February 1, 2018) Mr. Warner is a Canadian and U.S. lawyer who has practiced in Toronto, Washington, DC and New York and has advised governments on trade policy and trade negotiations and previously worked on trade and competition issues as counsel in the [OECD Trade Directorate](http://www.oecd.org/tad/). Mr. Warner was Legal Director of the Ontario [Ministry of Economic Development & Trade](http://www.ontario.ca/government/about-ministry-economic-development-employment-and-infrastructure) led Ontario’s legal team in the CETA negotiations, provided advice on the design of the Green Energy Act and related WTO [dispute settlement proceedings](https://www.wto.org/english/tratop_e/dispu_e/cases_e/ds412_e.htm), advised on various NAFTA Chapter 11 investor-state arbitration and on procurement issues in the Canada-U.S. Agreement on Government Procurement and led the Province’s legal team for the insolvency / restructuring of General Motors and Chrysler. He is co-author of a leading Canadian trade law treatise, has also published numerous articles and has been invited to speak at conferences around the world.

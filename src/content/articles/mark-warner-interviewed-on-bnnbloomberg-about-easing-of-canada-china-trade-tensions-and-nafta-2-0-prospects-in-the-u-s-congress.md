@@ -1,0 +1,14 @@
+---
+title: "Mark Warner Interviewed on BNNBloomberg about Easing of Canada-China Trade Tensions and NAFTA 2.0 Prospects in the U.S. Congress"
+date: 2019-11-06
+category: "Media Interviews"
+tags: ["American Trade Lawyer", "Beef", "Canadian Trade Lawyer", "Canola", "China", "Mexico", "NAFTA", "Pork", "Trade Disputes", "Trade Negotiations"]
+excerpt: "Mark Warner was interviewed on BNNBloomberg about the implications of China’s decision to lift its ban on Canadian pork imports for ongoing Canada – China trade disputes and prospects for passage of the United States Mexico Agreement (USMCA) / NAFTA 2.0 by the U.S. Congress. (November 6, 2019)…"
+sourceUrl: "https://www.bnnbloomberg.ca/video/china-lifting-the-ban-on-canadian-pork-is-an-invitation-to-dance-trade-lawyer~1822370"
+sourceName: "BNNBloomberg"
+video:
+  provider: bnn-bloomberg
+  embedUrl: "https://webapps.9c9media.com/vidi-player/1.5.6/share/iframe.html?currentId=1822370&#038;config=bnn/share.json&#038;kruxId=InSaVlLc&#038;rsid=ctvgmtvebnndesktop,ctvgmtvebnnglobalsuite&#038;siteName=&#038;cid=%5B%7B%22contentId%22%3A1822370%2C%22ad%22%3A%7B%22adsite%22%3A%22ctv.bnn%22%2C%22adzone%22%3A%22ctv.bnn%22%7D%7D%5D"
+---
+
+Mark Warner was interviewed on [BNNBloomberg](https://www.bnnbloomberg.ca/video/china-lifting-the-ban-on-canadian-pork-is-an-invitation-to-dance-trade-lawyer~1822370) about the implications of China’s decision to lift its ban on Canadian pork imports for ongoing Canada – China trade disputes and prospects for passage of the United States Mexico Agreement (USMCA) / NAFTA 2.0 by the U.S. Congress. (November 6, 2019) Mark was Legal Director of the Ontario [Ministry of Economic Development & Trade](http://www.ontario.ca/government/about-ministry-economic-development-employment-and-infrastructure) advising on trade negotiations and dispute settlement and on economic development, research and innovation grants and loans to corporations, including Huawei. Mr. Warner, a Canadian and American lawyer,  previously worked on trade and competition issues as counsel in the [OECD Trade Directorate](http://www.oecd.org/tad/). Mark has been an adviser to the Governments of Cambodia, Indonesia, Thailand and Vietnam on competition and trade policy and at the invitation of the U.S. Department of State lectured in five cities in Japan on international antitrust law and policy. As Assistant Director of the University of Baltimore’s Centre for International and Comparative Law, Mark hired a Chinese scholar to begin a research program on reforming anti-monopoly law in China, one of the first such efforts at the time. He is frequently interviewed in print, radio and television on the [Trans-Pacific Partnership Trade Agreement](http://www.international.gc.ca/trade-agreements-accords-commerciaux/agr-acc/tpp-ptp/index.aspx?lang=eng).

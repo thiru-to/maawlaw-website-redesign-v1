@@ -1,0 +1,18 @@
+---
+title: "Mark Warner Discusses Implications for Canada from the FDA Approval of Florida’s Drug Import Program on Global National"
+date: 2024-01-05
+category: "Media Interviews"
+tags: ["American Antitrust Lawyer", "American Trade Lawyer", "AstraZeneca", "Biden", "Canadian Competition Lawyer", "Canadian Trade Lawyer", "Colorado", "Compliance", "Drug Distributor", "Drug Exports"]
+excerpt: "Mark Warner was featured on Global News National talking about Florida getting U.S. Food and Drug Administration approval to import cheaper drugs from Canada and Canada’s ability to block some bulk prescription drug exports. (January 5, 2024) Mr. Warner was Legal Director of the Ontario Ministry…"
+sourceUrl: "https://globalnews.ca/video/10207987/florida-gets-fda-approval-to-import-cheaper-drugs-from-canada/"
+sourceName: "Global News National"
+video:
+  provider: other
+  embedUrl: "https://globalnews.ca/video/embed/10207987/"
+---
+
+Mark Warner was featured on[Global News National](https://globalnews.ca/video/10207987/florida-gets-fda-approval-to-import-cheaper-drugs-from-canada/) talking about [Florida](https://www.nytimes.com/2024/01/05/health/drug-imports-canada-florida.html) getting U.S. Food and Drug Administration approval to import cheaper drugs from Canada and Canada’s [ability to block](https://www.canada.ca/en/health-canada/news/2020/11/backgrounder-interim-order-respecting-drug-shortages-safeguarding-the-drug-supply.html) some bulk prescription drug exports. (January 5, 2024) Mr. Warner was Legal Director of the Ontario [Ministry of Economic Development & Trade](http://www.ontario.ca/government/about-ministry-economic-development-employment-and-infrastructure) and advised Ontario trade and investment negotiation and dispute settlement matters including NAFTA . Mr. Warner, a Canadian and U.S. lawyer, who has practiced in Toronto, Washington, D.C., New York and Brussels, and has advised pharmaceutical companies on pricing, distribution and other competition and trade matters. Mr. Warner has also advised governments on trade policy and trade negotiations and previously worked on trade and competition issues as counsel in the [OECD Trade Directorate](http://www.oecd.org/tad/), where he represented the OECD at meetings of the WTO [Working Group on Trade and Competition Policy](https://www.wto.org/english/tratop_e/comp_e/comp_e.htm).
+
+Mr. Warner has assisted pharmaceutical clients in the global distribution of HIV / AIDS anti-retroviral drugs and the development of innovative patient access programs in the developing world, advised a U.S.-based pharmaceutical company and its French and South African subsidiaries in a cartel investigation involving 11 leading global Pharmaceutical companies in South Africa and advised a U.S.-based pharmaceutical company on competition law issues relating to the distribution of various nuclear medicine imaging agents in Canada.  
+
+As Legal Director of the Ontario [Ministry of Economic Development & Trade](http://www.ontario.ca/government/about-ministry-economic-development-employment-and-infrastructure), Mr. Warner advised Ontario on the negotiations of the Canada-EU Trade Agreement (CETA) including on IP, patent litigation and drug reimbursement issues and on economic development, research and innovation grants and loans to corporations, including leading global pharmaceutical companies for research, manufacture and clinical trial projects. As Legal Director of the Ontario Ministry of Research and Innovation, Mr. Warner also led Ontario’s legal team in creating the $250 million Ontario Emerging Technologies Fund with an emphasis on life-sciences companies and advised on legal and corporate governance issues in the formation of Clinical Trials Ontario.

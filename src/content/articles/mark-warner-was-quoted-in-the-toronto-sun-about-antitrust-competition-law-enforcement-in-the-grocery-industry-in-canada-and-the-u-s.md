@@ -1,0 +1,15 @@
+---
+title: "Mark Warner was Quoted in the Toronto Sun About Antitrust / Competition Law Enforcement in the Grocery Industry in Canada and the U.S."
+date: 2023-09-16
+category: "Media Recognition"
+tags: ["Albertsons", "American Antitrust Lawyer", "American Trade Lawyer", "Canadian Competition Lawyer", "Canadian Trade Lawyer", "Competition Bureau", "Consumer Protection", "Grocery Competition", "Grocery Prices", "Inflation"]
+excerpt: "Mark Warner was featured in a Toronto Sun article about the Kroger / Albertsons grocery store merger in the U.S. and how it compares and contrasts with Canadian antitrust / competition law enforcement trends. (September 13, 2023) Mr. Warner is a Canadian and U.S. lawyer who has practiced in…"
+sourceUrl: "https://torontosun.com/opinion/columnists/charlebois-want-to-learn-grocery-competition-look-at-the-u-s"
+sourceName: "Toronto Sun"
+---
+
+Mark Warner was featured in a [Toronto Sun](https://torontosun.com/opinion/columnists/charlebois-want-to-learn-grocery-competition-look-at-the-u-s) article about the [Kroger / Albertsons](https://www.reuters.com/markets/deals/kroger-albertsons-talks-sell-stores-cs-softbank-bloomberg-news-2023-09-06/) grocery store merger in the U.S. and how it compares and contrasts with [Canadian antitrust / competition](https://www.theglobeandmail.com/business/article-ottawa-introducing-changes-to-competition-act-summoning-grocery/) law enforcement trends. (September 13, 2023) Mr. Warner is a Canadian and U.S. lawyer who has practiced in Toronto, Washington, D.C., New York and Brussels and has advised governments on trade policy and trade negotiations and previously worked on trade and competition issues as counsel in the [OECD](http://www.oecd.org/tad/) Trade Directorate in Paris. Mark has assisted a national grocery in connection with an ongoing cartel investigation.
+
+As a former Acting Legal Director for the [Ontario Ministry of Consumer Services](http://www.sse.gov.on.ca/mcs/en/Pages/default.aspx), Mark was responsible for prosecutions under the provincial consumer protection laws and regulations (including for door to door water cooler salespeople and the introduction of the Province’s pay day lending laws). Mark’s experience with online technologies and e-commerce includes: participating in OECD-wide policy work on laws and regulations affecting e-commerce, acting as Chair, [ICC Competition Commission](http://www.iccwbo.org/about-icc/policy-commissions/competition/) Working Party on E-Commerce and Competition Policy, serving as an original ICANN domain name dispute resolution arbitrator for eResolution and [WIPO](http://www.wipo.int/amc/en/domains/panel/panelists.html) and as Rapporteur of the Hague Conference on Private International Law Commission on Jurisdiction for Torts in Electronic Commerce.
+
+Mark is a past Chair of the International and Economics Committees of the American Bar Association Section of Antitrust Law as well as a member of the Section’s Task Forces on Competition Policy and NAFTA and Antitrust in the Global Economy. In addition to being a lawyer, Mr. Warner has a Masters Degree in International Economics from the University of Toronto.

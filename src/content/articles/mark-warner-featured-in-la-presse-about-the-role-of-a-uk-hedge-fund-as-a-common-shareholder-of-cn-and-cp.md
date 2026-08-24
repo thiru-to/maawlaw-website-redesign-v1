@@ -1,0 +1,15 @@
+---
+title: "Mark Warner Featured in La Presse About the Role of a UK Hedge Fund as a Common Shareholder of Canadian National and Canadian Pacific Railways"
+date: 2021-12-23
+category: "Media Recognition"
+tags: ["American Antitrust Lawyer", "American Trade Lawyer", "Biden", "Canadian Competition Lawyer", "Canadian National Railway", "Canadian Pacific Railway", "Canadian Trade Lawyer", "Competition Bureau", "Compliance", "Corporate Governance"]
+excerpt: "Mark Warner was featured in La Presse about the efforts of the UK hedge fund, TCI Fund Management, the largest shareholder of Canadian Pacific Railway Ltd. and a significant shareholder in Canadian National Railway Co. to replace the CN CEO following the decision of the U.S. Surface…"
+sourceUrl: "https://www.lapresse.ca/affaires/entreprises/2021-12-23/direction-du-cn/un-actionnaire-demande-une-pause-dans-la-recherche-d-un-nouveau-pdg.php"
+sourceName: "La Presse"
+---
+
+Mark Warner was featured in [La Presse](https://www.lapresse.ca/affaires/entreprises/2021-12-23/direction-du-cn/un-actionnaire-demande-une-pause-dans-la-recherche-d-un-nouveau-pdg.php) about the efforts of the UK hedge fund, TCI Fund Management, the largest shareholder of Canadian Pacific Railway Ltd. and a significant shareholder in Canadian National Railway Co. to replace the CN CEO following the decision of the U.S. Surface Transportation Board not to approve the CN voting trust for its bid for Kansas City Southern. (December 23, 2021) Mark is a Canadian and U.S. lawyer who has practiced in Toronto, Washington, D.C, New York and Brussels and has advised governments on competition law and policy. As counsel at the [OECD Trade Directorate](http://www.oecd.org/tad/) in Paris, Mark advised on on other trade and competition issues and represented the OECD at meetings of the WTO Working Group on Trade and Competition and Working Group on Trade and Investment. Mark has advised clients on a wide-range of antitrust / competition matters in the transport sector, including aviation and railway mergers. 
+
+Mark is a past Chair of the International and Economics Committees of the American Bar Association Section of Antitrust Law as well as a member of the Section’s Task Forces on Competition Policy and NAFTA and Antitrust in the Global Economy. He has been listed in the Euromoney / International Financial Law Review Guide to the World’s Leading Competition lawyers. In 2015, Mark was elected a Fellow of the American Bar Foundation. Mark is also a former Acting Legal Director of the Ontario Ministry of Consumer Services and was responsible for prosecutions under the Consumer Protection Act (Ontario).
+
+Mark provides international trade and investment law advice to natural resources clients on trade agreements, trade remedies, sanctions, export and import controls, anti-corruption, corporate social responsibility and compliance issues as a colleague at [Pilot Law](https://pilotlaw.ca/mission-statement/) which provides comprehensive legal services for developing resource businesses in the mining, energy and renewables sectors.

@@ -1,0 +1,18 @@
+---
+title: "Mark Warner Talks About Meta’s Stock Selloff, Spotify Responses to Takedown Orders and Wordle Sale to the NYT Issues on the CBC Weekend Business Panel"
+date: 2022-02-05
+category: "Media Interviews"
+tags: ["American Antitrust Lawyer", "Canadian Competition Lawyer", "CMAGOVUK", "Compliance", "Facebook", "India Arie", "Intellectual Property", "Joni Mitchell", "Meta", "Music Streaming"]
+excerpt: "Mark Warner was featured on the CBC Weekend Business Panel talking about the Meta / Facebook unprecedented stock selloff, Spotify‘s response to takedown orders from musicians and the sale of the Wordle online game to the New York Times. (January 15, 2022) Mr. Warner is a Canadian and U.S. lawyer…"
+sourceUrl: "https://www.cbc.ca/player/play/2000094787618/"
+sourceName: "CBC Weekend Business Panel"
+video:
+  provider: other
+  embedUrl: "https://www.cbc.ca/i/caffeine/syndicate/?mediaId=2000094787618"
+---
+
+Mark Warner was featured on the [CBC Weekend Business Panel](https://www.cbc.ca/player/play/2000094787618/) talking about the [Meta / Facebook](https://www.theguardian.com/technology/2022/feb/03/facebook-stock-shares-meta-mark-zuckerberg) unprecedented stock selloff, [Spotify](https://www.wsj.com/articles/spotify-joe-rogan-neil-young-covid-vaccine-11643987429?mod=e2tw)‘s response to takedown orders from musicians and the sale of the [Wordle](https://www.theverge.com/2022/2/1/22912711/wordle-web-save-download-webpage-local-personal) online game to the New York Times. (January 15, 2022) Mr. Warner is a Canadian and U.S. lawyer who has practiced in Toronto, Washington, DC and New York and has advised governments on trade policy and trade negotiations and previously worked on trade and competition issues as counsel in the [OECD Trade Directorate](http://www.oecd.org/tad/) and participated in the negotiations of the proposed Multilateral Agreement on Investment and represented the OECD at meetings of the WTO Working Groups on Trade and Competition Policies and Trade and Investment Policies. 
+
+Mr. Warner has assisted pharmaceutical clients in the global distribution of HIV / AIDS anti-retroviral drugs and the development of innovative patient access programs in the developing world. As Legal Director of the Ontario [Ministry of Economic Development & Trade](http://www.ontario.ca/government/about-ministry-economic-development-employment-and-infrastructure) and the Ontario Ministry of Research and Innovation, Mr. Warner advised Ontario on the negotiations of the Canada-EU Trade Agreement (CETA) including on IP, patent litigation and drug reimbursement issues. 
+
+Mark chaired an [Insight Research](http://www.insightinfo.com/) Canadian [Sharing Economy Symposium](http://www.insightinfo.com/canadian-sharing-economy-symposium/) in Toronto in 2015. As a former Acting Legal Director for the Ontario [Ministry of Consumer Services](http://www.sse.gov.on.ca/mcs/en/Pages/default.aspx), Mark was responsible for prosecutions under the provincial consumer protection laws and regulations. Mark’s experience with online technologies and e-commerce includes: participating in [OECD](http://www.oecd.org/)-wide policy work on laws and regulations affecting e-commerce, acting as Chair, [ICC](http://www.iccwbo.org/about-icc/policy-commissions/competition/) Competition Commission Working Party on E-Commerce and Competition Policy, serving as an original ICANN domain name dispute resolution arbitrator for eResolution and [WIPO](http://www.wipo.int/amc/en/domains/panel/panelists.html) and as Rapporteur of the Hague Conference on Private International Law Commission on Jurisdiction for Torts in Electronic Commerce.

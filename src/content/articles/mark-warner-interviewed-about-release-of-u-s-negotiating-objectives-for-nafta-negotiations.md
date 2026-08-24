@@ -1,0 +1,18 @@
+---
+title: "Mark Warner Interviewed About Release of U.S. Negotiating Objectives for NAFTA Negotiations"
+date: 2017-07-17
+category: "Media Interviews"
+tags: ["Autos", "Canadian Lawyer", "Chapter 19", "International Business Lawyer", "NAFTA", "Trade Lawyer", "Trade Negotiations", "Trade Remedies", "Trump"]
+excerpt: "Mark Warner was interviewed on BNN, CBC On the Money and 1310News (32:09-41:21) and by the Globe and Mail, the Wall Street Journal, the Financial Post, Maclean’s ,Vice Canada and the National Post about the release of the Negotiating Objectives for the Initiation of North American Free Trade…"
+sourceUrl: "http://www.bnn.ca/business-day-am/how-the-nafta-process-could-shape-out~1168781"
+sourceName: "BNN"
+video:
+  provider: bnn-bloomberg
+  embedUrl: "https://bmplayer-a.akamaihd.net/shareable/embedssl.html?dc=bnn_web&amp;cid=1168781&amp;col=766&amp;w=480&amp;h=270&amp;pl=0&amp;plh=0&amp;adSite=ctv.bnn&amp;adZone=&amp;omniAcct=ctvgmtvebnndesktop,ctvgmtvebnnglobalsuite&amp;section=business day am&amp;site=business day am&amp;shareUrl=http://www.bnn.ca/business-day-am/how-the-nafta-process-could-shape-out~1168781&amp;v7=video&amp;v8=&amp;v9=&amp;v10="
+---
+
+Mark Warner was interviewed on [BNN](http://www.bnn.ca/business-day-am/how-the-nafta-process-could-shape-out~1168781), [CBC On the Money](http://www.cbc.ca/player/play/1002067011810/) and [1310News](http://www.1310news.com/2017/07/17/ottawa-today-july-17-1000-1100/) (32:09-41:21) and by the [Globe and Mail](https://www.pressreader.com/canada/the-globe-and-mail-bc-edition/20170718/281487866401265),  the [Wall Street Journal](https://www.wsj.com/articles/white-house-releases-its-plans-for-remaking-nafta-1500329545), the [Financial Post](http://business.financialpost.com/transportation/u-s-eyes-changes-to-naftas-rule-of-origin-potential-disruptor-for-auto-sector/wcm/198a47e0-9be0-4dd9-8c1f-dff942a0f840), [Maclean’s](http://www.macleans.ca/politics/ottawa/where-canada-should-draw-a-red-line-with-donald-trump-on-nafta/) ,[Vice Canada](https://news.vice.com/story/trumps-vague-plans-to-overhaul-nafta-could-make-online-shopping-cheaper?utm_source=vicetwitterca) and the [National Post](http://business.financialpost.com/news/economy/five-key-nafta-battlegrounds-to-watch-when-negotiations-get-underway/wcm/b0f14a85-7763-4710-9aff-3ad9bf3b3e7d) about the release of the [Negotiating Objectives](https://ustr.gov/sites/default/files/files/Press/Releases/NAFTAObjectives.pdf) for the Initiation of North American Free Trade Agreement (NAFTA) Negotiations and the implications for Canada. (July 17-18, 2017) Mr. Warner is a Canadian and U.S. lawyer who has practiced in Toronto, Washington, DC and New York and has advised governments on trade policy and trade negotiations and previously worked on trade and competition issues as counsel in the [OECD Trade Directorate](http://www.oecd.org/tad/). Mr. Warner was Legal Director of the Ontario [Ministry of Economic Development & Trade](http://www.ontario.ca/government/about-ministry-economic-development-employment-and-infrastructure) led Ontario’s legal team in the CETA negotiations, provided advice on the design of the Green Energy Act and related WTO [dispute settlement proceedings](https://www.wto.org/english/tratop_e/dispu_e/cases_e/ds412_e.htm), advised on various NAFTA Chapter 11 investor-state arbitration, and on procurement issues in the Canada-U.S. Agreement on Government Procurement. He is co-author of a leading Canadian trade law treatise, has also published numerous articles and has been invited to speak at conferences around the world.
+
+**BNN**
+
+**CBC On the Money**

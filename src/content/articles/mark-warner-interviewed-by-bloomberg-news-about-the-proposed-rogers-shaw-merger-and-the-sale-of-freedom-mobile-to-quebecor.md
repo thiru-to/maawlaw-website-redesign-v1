@@ -1,0 +1,11 @@
+---
+title: "Mark Warner Interviewed by Bloomberg News About the Proposed Rogers / Shaw Merger and the Sale of Freedom Mobile to Quebecor"
+date: 2022-07-18
+category: "Media Recognition"
+tags: ["American Antitrust Lawyer", "Canadian Competition Lawyer", "Competition Bureau", "Competition Tribunal", "Freedom Mobile", "Quebecor", "Rogers Communications", "Shaw Communications", "Telecoms", "Wireless"]
+excerpt: "Mark Warner was featured in a Bloomberg News story about the prospects for the Rogers Communications Inc. / Shaw Communications merger and proposed sale of Shaw’s Freedom Mobile to Quebecor gaining regulatory approval as the deal deadline approaches. (July 18, 2022) Mark is a Canadian and U.S.…"
+sourceUrl: "https://www.bnnbloomberg.ca/rogers-ceo-goes-on-apology-tour-with-13-days-to-close-shaw-deal-1.1793413"
+sourceName: "Bloomberg News"
+---
+
+Mark Warner was featured in a [Bloomberg News](https://www.bnnbloomberg.ca/rogers-ceo-goes-on-apology-tour-with-13-days-to-close-shaw-deal-1.1793413) story about the prospects for the Rogers Communications Inc. / Shaw Communications merger and proposed sale of Shaw’s Freedom Mobile to Quebecor gaining regulatory approval as the deal deadline approaches. (July 18, 2022) Mark is a Canadian and U.S. lawyer who has practiced in Toronto, Washington, D.C, New York and Brussels and has advised governments on competition law and policy. As counsel at the [OECD Trade Directorate](http://www.oecd.org/tad/) in Paris, Mark advised on on other trade and competition issues and represented the OECD at meetings of the WTO Working Group on Trade and Competition and Working Group on Trade and Investment. Mark is a past Chair of the International and Economics Committees of the American Bar Association Section of Antitrust Law as well as a member of the Section’s Task Forces on Competition Policy and NAFTA and Antitrust in the Global Economy. He has been listed in the Euromoney / International Financial Law Review Guide to the World’s Leading Competition lawyers. In 2015, Mark was elected a Fellow of the American Bar Foundation. Mark is also a former Acting Legal Director of the Ontario Ministry of Consumer Services and was responsible for prosecutions under the Consumer Protection Act (Ontario).

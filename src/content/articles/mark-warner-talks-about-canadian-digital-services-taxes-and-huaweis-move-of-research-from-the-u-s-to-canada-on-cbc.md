@@ -1,0 +1,14 @@
+---
+title: "Mark Warner Talks About Canadian Digital Services Taxes and Huawei’s Move of Research From the U.S. to Canada on CBC"
+date: 2019-12-07
+category: "Media Interviews"
+tags: ["American Trade Lawyer", "Bank of Canada", "Canadian Trade Lawyer", "China", "Digital Tax", "Extradition", "Huawei", "Meng Wanzhou"]
+excerpt: "Mark Warner discussed Canadian job loss statistics, Bank of Canada interest rate policy, the Canadian Throne Speech commitments and trade risks from campaign digital service tax promises and trade and other risks from Huawei’s promise to move its research from the U.S. to Canada on the CBC…"
+sourceUrl: "https://www.theglobeandmail.com/business/economy/article-canadian-economy-posts-worst-month-for-job-losses-in-a-more-than/"
+sourceName: "job loss"
+video:
+  provider: other
+  embedUrl: "https://www.cbc.ca/i/caffeine/syndicate/?mediaId=1654399555941"
+---
+
+Mark Warner discussed Canadian [job loss](https://www.theglobeandmail.com/business/economy/article-canadian-economy-posts-worst-month-for-job-losses-in-a-more-than/) statistics, Bank of Canada interest rate [policy](https://www.bnnbloomberg.ca/bank-of-canada-s-lane-says-canadian-economy-resilient-1.1358011), the Canadian Throne Speech commitments and [trade risks](https://www.nytimes.com/2019/12/02/business/trump-tariff-france.html) from campaign digital service tax promises and trade and other risks from Huawei’s [promise](https://www.cbc.ca/news/business/huawei-research-centre-1.5382725) to move its research from the U.S. to Canada on the [CBC Weekend Business Panel](http://www.cbc.ca/player/play/1654399555941/). (December 7, 2019)  Mr. Warner is a Canadian and U.S. lawyer who has practiced in Toronto, Washington, DC and New York and has advised governments on trade policy and trade negotiations. As counsel at the [OECD Trade Directorate](http://www.oecd.org/tad/), Mr. Warner advised on [harmful tax competition](http://www.oecd.org/tax/aggressive/) issues and worked on other trade and competition issues. As Legal Director for the Ontario Ministry of Research & Innovation, Mr. Warner led Ontario’s legal team in creating the $250 million Ontario Emerging Technologies Fund, the $205 million Ontario Venture Capital Fund and establishing the Ontario Capital Growth Corporation. As Legal Director of the Ontario [Ministry of Economic Development & Trade](http://www.ontario.ca/government/about-ministry-economic-development-employment-and-infrastructure)   provided strategic legal advice with respect to the Ontario’s economic development, research and innovation grants and loans to corporations and led Ontario’s legal team for trade negotiations and trade and investment disputes. He is co-author of a leading Canadian trade law treatise, has also published numerous articles and has been invited to speak at conferences around the world.

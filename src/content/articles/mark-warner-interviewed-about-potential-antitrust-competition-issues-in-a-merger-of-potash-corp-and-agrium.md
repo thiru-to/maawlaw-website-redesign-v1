@@ -1,0 +1,11 @@
+---
+title: "Mark Warner Interviewed About Potential Antitrust / Competition Issues in A Merger of Potash Corp and Agrium"
+date: 2016-08-30
+category: "Media Interviews"
+tags: ["Agrium", "Antitrust Lawyer", "Canadian Lawyer", "Canpotex", "Competition Lawyer", "International Business Lawyer", "Mosaic", "Potash", "Potash Corp"]
+excerpt: "Mark Warner was interviewed on Bloomberg TV Canada and the Financial Post about the antitrust / competition notification and approval issues in the potential merger between the two leading Canadian potash producers, Potash Corp. of Saskatchewan Inc. and Agrium Inc. (August 30, 2016) The merged…"
+sourceUrl: "http://bloombergtv.ca/2016-08-30/news/industries/mining/potash-agrium-to-face-regulatory-scrutiny/"
+sourceName: "Bloomberg TV Canada"
+---
+
+Mark Warner was interviewed on [Bloomberg TV Canada](http://bloombergtv.ca/2016-08-30/news/industries/mining/potash-agrium-to-face-regulatory-scrutiny/) and the [Financial Post](http://business.financialpost.com/news/agriculture/potash-agrium-merger-seen-as-likely-to-clear-regulatory-hurdles) about the antitrust / competition notification and approval issues in the potential merger between the two leading Canadian potash producers, Potash Corp. of Saskatchewan Inc. and Agrium Inc. (August 30, 2016)  The merged firm would create a company with more than 46% of North American potash production volume or  62% of potash capacity, 30% of phosphate production capability and 29% of nitrogen capacity. Mark, a Canadian and U.S. attorney, has advised clients on international competition and trade matters in the potash industry in the past. Mark is a past Chair of the International and Economics Committees of the American Bar Association Section of Antitrust Law as well as a member of various Section Task Forces and has been listed in the Euromoney / International Financial Law Review Guide to the World’s Leading Competition lawyers.  In 2015, Mark was elected a Fellow of the American Bar Foundation. Mark is also a former Acting Legal Director of the Ontario [Ministry of Consumer Services](http://www.sse.gov.on.ca/mcs/en/pages/default.aspx) and was responsible for prosecutions under the *Consumer Protection Act (Ontario)*.

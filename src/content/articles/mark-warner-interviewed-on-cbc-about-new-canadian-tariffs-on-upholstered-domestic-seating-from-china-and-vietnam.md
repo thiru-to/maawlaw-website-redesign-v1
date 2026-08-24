@@ -1,0 +1,14 @@
+---
+title: "Mark Warner Interviewed on CBC About New Canadian Tariffs on Upholstered Domestic Seating from China and Vietnam"
+date: 2021-05-31
+category: "Media Interviews"
+tags: ["American Trade Lawyer", "Antidumping Duties", "Canada-China Trade", "Canadian Trade Lawyer", "CBSA", "China", "Countervailing Duties", "CUSMA", "NAFTA", "U.S.-China Trade"]
+excerpt: "Mark Warner was interviewed by CBC News about the Canada Border Services Agency preliminary determinations of dumping and subsidizing with respect to certain upholstered domestic seating from China and Vietnam and similar tariffs in the U.S. (May 31, 2021) Mark is a Canadian and U.S. lawyer who…"
+sourceUrl: "https://www.cbc.ca/player/play/1903505987559/"
+sourceName: "CBC News"
+video:
+  provider: other
+  embedUrl: "https://www.cbc.ca/i/caffeine/syndicate/?mediaId=1903505987559"
+---
+
+Mark Warner was interviewed by [CBC News](https://www.cbc.ca/player/play/1903505987559/) about the [Canada Border Services Agency](https://www.cbsa-asfc.gc.ca/sima-lmsi/i-e/uds2020/uds2020-np-eng.html) preliminary determinations of dumping and subsidizing with respect to certain upholstered domestic seating from China and Vietnam and similar tariffs in the U.S. (May 31, 2021) Mark is a Canadian and U.S. lawyer who has practiced in Toronto, Washington, DC and New York and has advised governments on trade policy and trade negotiations and previously worked on trade and competition issues as counsel in the [OECD Trade Directorate](http://www.oecd.org/tad/). Mark was Legal Director of the Ontario [Ministry of Economic Development & Trade](http://www.ontario.ca/government/about-ministry-economic-development-employment-and-infrastructure)and  led Ontario’s legal team for trade negotiations (including the Canada-EU Trade Agreement and the Canada-U.S. Agreement on Government Procurement), advised on trade disputes (including the Green Energy Act and softwood lumber) and various NAFTA Chapter 11 investor-state arbitration matters. As MEDT Legal Director, Mark advised on economic development, research and innovation grants and loans to corporations, including Huawei. Mark has been an adviser to the Governments of Cambodia, Indonesia, Thailand and Vietnam on competition and trade policy and at the invitation of the U.S. Department of State lectured in five cities in Japan on international antitrust law and policy. As Assistant Director of the University of Baltimore’s Centre for International and Comparative Law, Mark hired a Chinese scholar to begin a research program on reforming anti-monopoly law in China, one of the first such efforts at the time. He is frequently interviewed in print, radio and television on the [Trans-Pacific Partnership Trade Agreement](http://www.international.gc.ca/trade-agreements-accords-commerciaux/agr-acc/tpp-ptp/index.aspx?lang=eng).
