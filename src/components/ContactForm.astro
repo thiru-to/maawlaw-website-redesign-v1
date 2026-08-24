@@ -7,13 +7,14 @@ import { Icon } from 'astro-icon/components';
 	<div class="grid gap-5 sm:grid-cols-2">
 		<div>
 			<label class="block text-xs font-bold uppercase tracking-wider text-[#363636] mb-1.5" for="form-name">
-				Name <span class="text-error">*</span>
+				Name <span class="text-error" aria-hidden="true">*</span><span class="sr-only"> (required)</span>
 			</label>
 			<input
 				id="form-name"
 				type="text"
 				name="name"
 				required
+				aria-required="true"
 				class="input input-bordered w-full rounded-sm border-base-300 bg-base-100 text-sm text-[#363636] focus:border-primary"
 				placeholder="Your Name"
 				autocomplete="name"
@@ -21,13 +22,14 @@ import { Icon } from 'astro-icon/components';
 		</div>
 		<div>
 			<label class="block text-xs font-bold uppercase tracking-wider text-[#363636] mb-1.5" for="form-email">
-				Email <span class="text-error">*</span>
+				Email <span class="text-error" aria-hidden="true">*</span><span class="sr-only"> (required)</span>
 			</label>
 			<input
 				id="form-email"
 				type="email"
 				name="email"
 				required
+				aria-required="true"
 				class="input input-bordered w-full rounded-sm border-base-300 bg-base-100 text-sm text-[#363636] focus:border-primary"
 				placeholder="your.email@example.com"
 				autocomplete="email"
@@ -38,13 +40,14 @@ import { Icon } from 'astro-icon/components';
 	<!-- Subject -->
 	<div>
 		<label class="block text-xs font-bold uppercase tracking-wider text-[#363636] mb-1.5" for="form-subject">
-			Subject <span class="text-error">*</span>
+			Subject <span class="text-error" aria-hidden="true">*</span><span class="sr-only"> (required)</span>
 		</label>
 		<input
 			id="form-subject"
 			type="text"
 			name="subject"
 			required
+			aria-required="true"
 			class="input input-bordered w-full rounded-sm border-base-300 bg-base-100 text-sm text-[#363636] focus:border-primary"
 			placeholder="Subject"
 		/>
@@ -53,12 +56,13 @@ import { Icon } from 'astro-icon/components';
 	<!-- Message -->
 	<div>
 		<label class="block text-xs font-bold uppercase tracking-wider text-[#363636] mb-1.5" for="form-message">
-			Message <span class="text-error">*</span>
+			Message <span class="text-error" aria-hidden="true">*</span><span class="sr-only"> (required)</span>
 		</label>
 		<textarea
 			id="form-message"
 			name="message"
 			required
+			aria-required="true"
 			rows="5"
 			class="textarea textarea-bordered min-h-32 w-full rounded-sm border-base-300 bg-base-100 text-sm text-[#363636] focus:border-primary"
 			placeholder="Your Message..."
@@ -73,12 +77,11 @@ import { Icon } from 'astro-icon/components';
 		</label>
 	</div>
 
-	<p class="text-[#777777] text-xs leading-relaxed">
+	<p class="text-[#555555] text-xs leading-relaxed">
 		Sending this form does not create a solicitor-client relationship. Please do not include confidential information.
 	</p>
 
-
-	<button type="submit" class="btn btn-primary min-h-10 self-start rounded-sm px-6 text-xs font-bold tracking-wider uppercase shadow-xs hover:bg-primary/90 flex items-center gap-2">
+	<button type="submit" class="btn btn-primary min-h-11 self-start rounded-sm px-6 text-xs font-bold tracking-wider uppercase shadow-xs hover:bg-primary/90 flex items-center gap-2">
 		<span>Send Message</span>
 		<Icon name="lucide:send" class="h-3.5 w-3.5" />
 	</button>

@@ -60,45 +60,75 @@ const year = new Date().getFullYear();
 				</nav>
 			</div>
 
-			<!-- Social Column (Right-aligned, top-aligned with section titles) -->
-			<div class="flex md:justify-end items-start">
-				<div class="flex gap-3">
-					<a
-						href="https://twitter.com/maawlaw"
-						target="_blank"
-						rel="noopener noreferrer"
-						class="flex h-8 w-8 items-center justify-center rounded-sm bg-white/15 text-white hover:bg-primary transition-colors"
-						aria-label="Twitter / X @maawlaw"
-					>
-						<Icon name="lucide:twitter" class="h-4 w-4 text-white" />
-					</a>
-					<a
-						href="https://ca.linkedin.com/pub/mark-warner/56/84/14a"
-						target="_blank"
-						rel="noopener noreferrer"
-						class="flex h-8 w-8 items-center justify-center rounded-sm bg-white/15 text-white hover:bg-primary transition-colors"
-						aria-label="Mark Warner on LinkedIn"
-					>
-						<Icon name="lucide:linkedin" class="h-4 w-4 text-white" />
-					</a>
-					<a
-						href="https://flip.it/0B14E"
-						target="_blank"
-						rel="noopener noreferrer"
-						class="flex h-8 w-8 items-center justify-center rounded-sm bg-white/15 text-white hover:bg-primary transition-colors"
-						aria-label="Mark Warner on Flipboard"
-					>
-						<Icon name="lucide:rss" class="h-4 w-4 text-white" />
-					</a>
+			<!-- Media Downloads & Connect Column -->
+			<div class="space-y-4">
+				<div class="space-y-2">
+					<h2 class="text-white text-xs font-bold tracking-widest uppercase">Profile Pictures for Download</h2>
+					<ul class="space-y-1.5 text-xs">
+						<li>
+							<a
+								href="/downloads/mark-warner_color.jpg"
+								download="mark-warner_color.jpg"
+								class="inline-flex items-center gap-1.5 text-slate-200 hover:text-white hover:underline transition-colors py-1"
+								aria-label="Download Mark Warner profile picture in color (JPG)"
+							>
+								<Icon name="lucide:download" class="h-3.5 w-3.5 text-slate-300 shrink-0" />
+								<span>Mark Warner profile picture color</span>
+							</a>
+						</li>
+						<li>
+							<a
+								href="/downloads/mark-warner_bw.jpg"
+								download="mark-warner_bw.jpg"
+								class="inline-flex items-center gap-1.5 text-slate-200 hover:text-white hover:underline transition-colors py-1"
+								aria-label="Download Mark Warner profile picture in black and white (JPG)"
+							>
+								<Icon name="lucide:download" class="h-3.5 w-3.5 text-slate-300 shrink-0" />
+								<span>Mark Warner profile picture bw</span>
+							</a>
+						</li>
+					</ul>
+				</div>
+
+				<div class="pt-2">
+					<div class="flex gap-3">
+						<a
+							href="https://twitter.com/maawlaw"
+							target="_blank"
+							rel="noopener noreferrer"
+							class="flex h-10 w-10 items-center justify-center rounded-sm bg-white/15 text-white hover:bg-primary transition-colors focus-visible:ring-2 focus-visible:ring-white"
+							aria-label="Twitter / X @maawlaw (opens in a new tab)"
+						>
+							<Icon name="lucide:twitter" class="h-4 w-4 text-white" />
+						</a>
+						<a
+							href="https://ca.linkedin.com/pub/mark-warner/56/84/14a"
+							target="_blank"
+							rel="noopener noreferrer"
+							class="flex h-10 w-10 items-center justify-center rounded-sm bg-white/15 text-white hover:bg-primary transition-colors focus-visible:ring-2 focus-visible:ring-white"
+							aria-label="Mark Warner on LinkedIn (opens in a new tab)"
+						>
+							<Icon name="lucide:linkedin" class="h-4 w-4 text-white" />
+						</a>
+						<a
+							href="https://flip.it/0B14E"
+							target="_blank"
+							rel="noopener noreferrer"
+							class="flex h-10 w-10 items-center justify-center rounded-sm bg-white/15 text-white hover:bg-primary transition-colors focus-visible:ring-2 focus-visible:ring-white"
+							aria-label="Mark Warner on Flipboard (opens in a new tab)"
+						>
+							<Icon name="lucide:rss" class="h-4 w-4 text-white" />
+						</a>
+					</div>
 				</div>
 			</div>
 		</div>
 
 		<!-- Bottom Bar -->
-		<div class="mt-10 border-t border-slate-700/80 pt-6 text-[11px] text-slate-400 flex flex-col sm:flex-row items-center justify-between gap-3">
+		<div class="mt-10 border-t border-slate-700/80 pt-6 text-[11px] text-slate-300 flex flex-col sm:flex-row items-center justify-between gap-3">
 			<p>&copy; {year} MAAWLAW. All Rights Reserved.</p>
 			<p>
-				Website optimized by <a href="https://yyz.digital" target="_blank" rel="noopener noreferrer" class="text-slate-300 hover:text-white transition-colors underline decoration-slate-600 underline-offset-2">YYZ Digital</a>
+				Website optimized by <a href="https://yyz.digital" target="_blank" rel="noopener noreferrer" class="text-slate-200 hover:text-white transition-colors underline decoration-slate-400 underline-offset-2">YYZ Digital<span class="sr-only"> (opens in a new tab)</span></a>
 			</p>
 		</div>
 	</div>

@@ -28,7 +28,7 @@ const { id, title, kind, paragraphs, items, groups, entries, open = false } = As
 
 <details id={id} class="collapse collapse-arrow bg-base-100 border border-base-300 rounded-sm shadow-2xs transition-all duration-150 open:border-primary/40 open:bg-base-100" open={open}>
 	<summary class="collapse-title min-h-12 flex items-center px-5 py-3 font-sans text-sm sm:text-base font-bold text-[#363636] uppercase tracking-wide cursor-pointer hover:text-primary transition-colors">
-		<span>{title}</span>
+		<h2 class="font-sans text-sm sm:text-base font-bold text-inherit uppercase tracking-wide inline m-0 p-0">{title}</h2>
 	</summary>
 	<div class="collapse-content px-5 pb-5 pt-1">
 		<div class="border-t border-base-300/80 pt-4 space-y-4 text-xs sm:text-sm leading-relaxed text-[#555555]">
@@ -68,14 +68,20 @@ const { id, title, kind, paragraphs, items, groups, entries, open = false } = As
 						<div class="flex flex-wrap items-baseline justify-between gap-2">
 							<p class="font-bold text-sm text-[#363636]">
 								{entry.url ? (
-									<a href={entry.url} target="_blank" rel="noopener noreferrer" class="hover:text-primary transition-colors underline decoration-primary/40 underline-offset-2">
+									<a
+										href={entry.url}
+										target="_blank"
+										rel="noopener noreferrer"
+										class="hover:text-primary transition-colors underline decoration-primary/40 underline-offset-2"
+										aria-label={`${entry.org} (opens in a new tab)`}
+									>
 										{entry.org}
 									</a>
 								) : (
 									entry.org
 								)}
 							</p>
-							{entry.dates && <span class="text-[11px] font-semibold text-[#888888] uppercase tracking-wider">{entry.dates}</span>}
+							{entry.dates && <span class="text-[11px] font-semibold text-slate-600 uppercase tracking-wider">{entry.dates}</span>}
 						</div>
 						{entry.description && <p class="text-xs text-[#555555] leading-relaxed">{entry.description}</p>}
 					</div>

@@ -3,6 +3,7 @@ import type { GetStaticPaths } from 'astro';
 import Layout from '../layouts/Layout.astro';
 import TagBadge from '../components/TagBadge.astro';
 import AuthorBio from '../components/AuthorBio.astro';
+import SocialShare from '../components/SocialShare.astro';
 import { getCollection, render } from 'astro:content';
 import { Icon } from 'astro-icon/components';
 
@@ -41,9 +42,8 @@ const articleJsonLd = {
 	<article class="site-shell py-12 sm:py-16 md:py-20">
 		<div class="max-w-7xl mx-auto">
 			<!-- Back Link -->
-
 			<div class="mb-8">
-				<a href="/news/" class="inline-flex items-center gap-1.5 text-xs font-bold text-primary uppercase tracking-wider hover:underline transition-all">
+				<a href="/news/" class="inline-flex items-center gap-1.5 text-xs font-bold text-primary uppercase tracking-wider hover:underline transition-all min-h-10 py-1">
 					<Icon name="lucide:arrow-left" class="h-4 w-4" />
 					<span>Back to News</span>
 				</a>
@@ -53,20 +53,23 @@ const articleJsonLd = {
 			<div class="flex flex-wrap items-center gap-2.5 text-xs mb-5">
 				<TagBadge label={category} variant="primary" />
 				{sourceName && (
-					<span class="inline-flex items-center gap-1 text-[11px] font-semibold text-primary bg-primary/5 border border-primary/15 px-2.5 py-1 rounded-full leading-none">
+					<span class="inline-flex items-center gap-1 text-[11px] font-semibold text-primary bg-primary/5 border border-primary/15 px-2.5 py-1 rounded-sm leading-none">
 						<Icon name="lucide:newspaper" class="h-3 w-3" />
 						{sourceName}
 					</span>
 				)}
-				<time datetime={isoDate} class="text-[#888888] text-xs font-normal ml-1">{displayDate}</time>
+				<time datetime={isoDate} class="text-slate-600 text-xs font-medium ml-1">{displayDate}</time>
 			</div>
-
-
 
 			<!-- Article Headline -->
 			<h1 class="font-sans text-2xl sm:text-3xl md:text-4xl font-bold leading-tight text-[#363636] mb-6">
 				{title}
 			</h1>
+
+			<!-- Social Share Bar (Top) -->
+			<div class="mb-8 pb-6 border-b border-base-200">
+				<SocialShare title={title} description={excerpt} label="Share this article:" />
+			</div>
 
 			<!-- Video Embed Container (if video exists) -->
 			{
@@ -75,7 +78,7 @@ const articleJsonLd = {
 						<div class="aspect-video w-full">
 							<iframe
 								src={video.embedUrl}
-								title={title}
+								title={`Video: ${title}`}
 								class="h-full w-full"
 								loading="lazy"
 								allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture"
@@ -103,7 +106,8 @@ const articleJsonLd = {
 								href={sourceUrl}
 								target="_blank"
 								rel="noopener noreferrer"
-								class="btn btn-sm btn-primary rounded-sm text-xs font-bold uppercase tracking-wider flex items-center gap-1"
+								class="btn btn-sm btn-primary min-h-10 rounded-sm text-xs font-bold uppercase tracking-wider flex items-center gap-1"
+								aria-label={`Visit ${sourceName ?? 'Source'} (opens in a new tab)`}
 							>
 								<span>Visit {sourceName ?? 'Source'}</span>
 								<Icon name="lucide:external-link" class="h-3.5 w-3.5" />
@@ -113,12 +117,20 @@ const articleJsonLd = {
 				}
 			</div>
 
+			<!-- Social Share CTA (Bottom) -->
+			<div class="mt-10 p-5 sm:p-6 rounded-sm bg-base-200 border border-base-300 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+				<div>
+					<p class="text-sm font-bold text-[#363636] uppercase tracking-wide">Share this article</p>
+					<p class="text-xs text-[#555555] mt-0.5">Share this insight with your network or send via email.</p>
+				</div>
+				<SocialShare title={title} description={excerpt} showLabel={false} />
+			</div>
 
 			<!-- Tags Cloud -->
 			{
 				tags.length > 0 && (
 					<div class="mt-10 pt-6 border-t border-base-200">
-						<p class="text-xs font-bold text-base-content/60 uppercase tracking-wider mb-3">Topic Keywords:</p>
+						<p class="text-xs font-bold text-slate-700 uppercase tracking-wider mb-3">Topic Keywords:</p>
 						<div class="flex flex-wrap gap-2">
 							{tags.map((tag) => (
 								<TagBadge label={tag} variant="default" />

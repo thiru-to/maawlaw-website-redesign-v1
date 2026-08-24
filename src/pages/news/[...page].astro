@@ -34,24 +34,26 @@ const categories = [
 	<section class="site-shell py-12 sm:py-16 md:py-20">
 		<div class="max-w-7xl mx-auto">
 			<!-- Category filter buttons -->
-
-			<div class="mb-10 flex flex-wrap items-center justify-center gap-2.5">
+			<div role="group" aria-label="Filter news by category" class="mb-10 flex flex-wrap items-center justify-center gap-2.5">
 				{categories.map((cat, idx) => (
 					<button
 						type="button"
 						class:list={[
-							'news-filter-btn px-4 py-2 rounded-full text-xs font-semibold tracking-wider uppercase transition-all cursor-pointer border',
+							'news-filter-btn px-4 py-2 min-h-10 rounded-sm text-xs font-semibold tracking-wider uppercase transition-all cursor-pointer border',
 							idx === 0
 								? 'is-active bg-primary text-white border-primary shadow-xs'
 								: 'bg-base-100 text-[#555555] border-base-300 hover:bg-base-200 hover:text-primary hover:border-primary/40'
 						]}
 						data-category={cat === 'All' ? 'all' : cat}
+						aria-pressed={idx === 0 ? 'true' : 'false'}
 					>
 						{cat}
 					</button>
 				))}
 			</div>
 
+			<!-- Live filter status for screen readers -->
+			<div id="filter-status" class="sr-only" role="status" aria-live="polite" aria-atomic="true"></div>
 
 			<!-- Articles Grid -->
 			<div id="articles-grid" class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
@@ -84,25 +86,36 @@ const categories = [
 <script>
 	const buttons = document.querySelectorAll('.news-filter-btn');
 	const items = document.querySelectorAll('.article-item') as NodeListOf<HTMLElement>;
+	const status = document.getElementById('filter-status');
 
 	buttons.forEach((btn) => {
 		btn.addEventListener('click', () => {
 			const target = btn.getAttribute('data-category');
+			const label = btn.textContent?.trim() || '';
+			let count = 0;
+
 			buttons.forEach((b) => {
 				b.classList.remove('is-active', 'bg-primary', 'text-white');
-				b.classList.add('bg-base-200', 'text-base-content/75');
+				b.classList.add('bg-base-100', 'text-[#555555]');
+				b.setAttribute('aria-pressed', 'false');
 			});
 			btn.classList.add('is-active', 'bg-primary', 'text-white');
-			btn.classList.remove('bg-base-200', 'text-base-content/75');
+			btn.classList.remove('bg-base-100', 'text-[#555555]');
+			btn.setAttribute('aria-pressed', 'true');
 
 			items.forEach((item) => {
 				const cat = item.getAttribute('data-category');
 				if (target === 'all' || cat === target) {
 					item.style.display = 'block';
+					count++;
 				} else {
 					item.style.display = 'none';
 				}
 			});
+
+			if (status) {
+				status.textContent = `Showing ${count} article${count === 1 ? '' : 's'} for ${label}`;
+			}
 		});
 	});
 </script>

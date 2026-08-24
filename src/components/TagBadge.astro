@@ -8,8 +8,7 @@ const { label, variant = 'default' } = Astro.props;
 
 <span
 	class:list={[
-		'inline-flex items-center px-2.5 py-1 rounded-full text-[11px] font-semibold tracking-wider uppercase leading-none transition-colors',
-		variant === 'accent' && 'bg-accent/15 text-accent-content border border-accent/30',
+		'inline-flex items-center px-2.5 py-1 rounded-sm text-[11px] font-semibold tracking-wider uppercase leading-none transition-colors',
 		variant === 'primary' && 'bg-primary/10 text-primary border border-primary/25',
 		variant === 'muted' && 'bg-base-200 text-[#555555] border border-base-300',
 		variant === 'default' && 'bg-base-200 text-[#363636] border border-base-300 hover:border-primary/40',

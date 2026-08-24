@@ -43,8 +43,13 @@ const TitleTag = titleAs;
 			<div class="absolute inset-0 z-0">
 				{images.map((image, i) => (
 					<figure
+						id={`hero-slide-${i}`}
 						class:list={['hero-cycle__slide absolute inset-0 m-0', i === 0 ? 'is-active' : '']}
 						data-index={i}
+						role="group"
+						aria-roledescription="slide"
+						aria-label={`Slide ${i + 1} of ${images.length}: ${alts[i] || 'Featured location'}`}
+						aria-hidden={i === 0 ? 'false' : 'true'}
 					>
 						<Image
 							src={image}
@@ -63,24 +68,36 @@ const TitleTag = titleAs;
 			</div>
 
 			<!-- Navigation Arrow Controls -->
-			<button type="button" class="btn btn-circle btn-sm hero-cycle__btn left-3 sm:left-6" data-dir="-1" aria-label="Previous slide">
+			<button type="button" class="btn btn-circle btn-sm min-h-10 min-w-10 hero-cycle__btn left-3 sm:left-6" data-dir="-1" aria-label="Previous slide">
 				<Icon name="lucide:chevron-left" class="h-5 w-5" />
 			</button>
-			<button type="button" class="btn btn-circle btn-sm hero-cycle__btn right-3 sm:right-6" data-dir="1" aria-label="Next slide">
+			<button type="button" class="btn btn-circle btn-sm min-h-10 min-w-10 hero-cycle__btn right-3 sm:right-6" data-dir="1" aria-label="Next slide">
 				<Icon name="lucide:chevron-right" class="h-5 w-5" />
 			</button>
 
-			<!-- Slide Indicator Tabs -->
-			<div class="absolute inset-x-0 bottom-4 z-20 flex justify-center items-center gap-2 px-4" role="tablist" aria-label="Hero slide indicators">
+			<!-- Pause / Play Toggle Control -->
+			<button
+				type="button"
+				class="btn btn-circle btn-xs min-h-8 min-w-8 hero-cycle__btn hero-cycle__pause-btn right-3 sm:right-6 bottom-3 sm:bottom-4 !top-auto !translate-y-0"
+				aria-label="Pause slideshow animation"
+				data-state="playing"
+			>
+				<Icon name="lucide:pause" class="h-3.5 w-3.5 icon-pause" />
+				<Icon name="lucide:play" class="h-3.5 w-3.5 icon-play hidden" />
+			</button>
+
+			<!-- Slide Indicator Controls -->
+			<div class="absolute inset-x-0 bottom-4 z-20 flex justify-center items-center gap-2 px-4" role="group" aria-label="Slide indicator controls">
 				{images.map((_, i) => (
 					<button
 						type="button"
 						class:list={[
-							'hero-cycle__dot h-2.5 rounded-full transition-all duration-300',
-							i === 0 ? 'is-active w-8 bg-white' : 'w-2.5 bg-white/50 hover:bg-white/80'
+							'hero-cycle__dot h-3 rounded-full transition-all duration-300 cursor-pointer min-w-3',
+							i === 0 ? 'is-active w-8 bg-white' : 'w-3 bg-white/60 hover:bg-white/90'
 						]}
 						data-index={i}
-						aria-label={alts[i] || `Show slide ${i + 1}`}
+						aria-label={`Go to slide ${i + 1}: ${alts[i] || ''}`}
+						aria-controls={`hero-slide-${i}`}
 						aria-current={i === 0 ? 'true' : undefined}
 					/>
 				))}
@@ -100,7 +117,7 @@ const TitleTag = titleAs;
 			<div class="absolute inset-0 z-[1] bg-primary/80"></div>
 			<div class="hero-content relative z-10 max-w-7xl w-full flex-col items-center px-4 text-center">
 				{kicker && (
-					<p class="mb-2 text-xs font-bold tracking-[0.25em] text-accent uppercase">{kicker}</p>
+					<p class="mb-2 text-xs font-bold tracking-[0.25em] text-slate-200 uppercase">{kicker}</p>
 				)}
 				{title && (
 					<TitleTag class="font-sans text-2xl sm:text-3xl md:text-4xl font-bold tracking-wider text-white uppercase">
@@ -108,7 +125,7 @@ const TitleTag = titleAs;
 					</TitleTag>
 				)}
 				{subtitle && (
-					<p class="mt-2 text-xs sm:text-sm text-white/85 max-w-xl">
+					<p class="mt-2 text-xs sm:text-sm text-white/90 max-w-xl">
 						{subtitle}
 					</p>
 				)}
@@ -136,18 +153,22 @@ const TitleTag = titleAs;
 		z-index: 25;
 		transform: translateY(-50%);
 		border: 1px solid rgba(255, 255, 255, 0.4);
-		background: rgba(43, 49, 65, 0.6);
+		background: rgba(43, 49, 65, 0.7);
 		color: #ffffff;
 		backdrop-filter: blur(4px);
 		transition: all 0.2s ease;
 	}
 
 	.hero-cycle__btn:hover {
-		background: rgba(27, 54, 93, 0.9);
+		background: rgba(27, 54, 93, 0.95);
 		color: #ffffff;
-		border-color: #1b365d;
+		border-color: #ffffff;
 	}
 
+	.hero-cycle__btn:focus-visible {
+		outline: 2px solid #ffffff;
+		outline-offset: 2px;
+	}
 
 	@media (prefers-reduced-motion: reduce) {
 		.hero-cycle__slide {
@@ -163,67 +184,100 @@ const TitleTag = titleAs;
 			if (root) {
 				const slides = [...root.querySelectorAll('.hero-cycle__slide')];
 				const dots = [...root.querySelectorAll('.hero-cycle__dot')];
+				const pauseBtn = root.querySelector('.hero-cycle__pause-btn') as HTMLButtonElement | null;
+				const iconPause = pauseBtn?.querySelector('.icon-pause');
+				const iconPlay = pauseBtn?.querySelector('.icon-play');
 				const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 				const autoplayMs = reduceMotion ? 0 : Number(root.getAttribute('data-autoplay') || 0);
+				let isUserPaused = reduceMotion;
 				let index = 0;
 				let timer = 0;
 
 				const show = (next: number) => {
 					index = (next + slides.length) % slides.length;
-					slides.forEach((slide, i) => slide.classList.toggle('is-active', i === index));
+					slides.forEach((slide, i) => {
+						const active = i === index;
+						slide.classList.toggle('is-active', active);
+						slide.setAttribute('aria-hidden', active ? 'false' : 'true');
+					});
 					dots.forEach((dot, i) => {
 						dot.classList.toggle('is-active', i === index);
 						if (i === index) {
 							dot.classList.add('w-8', 'bg-white');
-							dot.classList.remove('w-2.5', 'bg-white/50');
+							dot.classList.remove('w-3', 'bg-white/60');
 							dot.setAttribute('aria-current', 'true');
 						} else {
 							dot.classList.remove('w-8', 'bg-white');
-							dot.classList.add('w-2.5', 'bg-white/50');
+							dot.classList.add('w-3', 'bg-white/60');
 							dot.removeAttribute('aria-current');
 						}
 					});
 				};
 
 				const start = () => {
-					if (!autoplayMs) return;
+					if (!autoplayMs || isUserPaused) return;
 					stop();
 					timer = window.setInterval(() => show(index + 1), autoplayMs);
 				};
 
 				const stop = () => window.clearInterval(timer);
 
+				const togglePlayPause = () => {
+					isUserPaused = !isUserPaused;
+					if (isUserPaused) {
+						stop();
+						pauseBtn?.setAttribute('aria-label', 'Start slideshow animation');
+						pauseBtn?.setAttribute('data-state', 'paused');
+						iconPause?.classList.add('hidden');
+						iconPlay?.classList.remove('hidden');
+					} else {
+						pauseBtn?.setAttribute('aria-label', 'Pause slideshow animation');
+						pauseBtn?.setAttribute('data-state', 'playing');
+						iconPlay?.classList.add('hidden');
+						iconPause?.classList.remove('hidden');
+						start();
+					}
+				};
+
+				pauseBtn?.addEventListener('click', togglePlayPause);
+
 				root.querySelectorAll('[data-dir]').forEach((button) => {
 					button.addEventListener('click', () => {
 						show(index + Number((button as HTMLElement).dataset.dir));
-						start();
+						if (!isUserPaused) start();
 					});
 				});
 
 				dots.forEach((dot) => {
 					dot.addEventListener('click', () => {
 						show(Number((dot as HTMLElement).dataset.index));
-						start();
+						if (!isUserPaused) start();
 					});
 				});
 
 				root.addEventListener('mouseenter', stop);
-				root.addEventListener('mouseleave', start);
+				root.addEventListener('mouseleave', () => {
+					if (!isUserPaused) start();
+				});
 				root.addEventListener('focusin', stop);
-				root.addEventListener('focusout', start);
+				root.addEventListener('focusout', () => {
+					if (!isUserPaused) start();
+				});
 				root.addEventListener('keydown', (event) => {
 					if (event.key === 'ArrowLeft') {
 						event.preventDefault();
 						show(index - 1);
-						start();
+						if (!isUserPaused) start();
 					} else if (event.key === 'ArrowRight') {
 						event.preventDefault();
 						show(index + 1);
-						start();
+						if (!isUserPaused) start();
 					}
 				});
 
-				start();
+				if (!isUserPaused) {
+					start();
+				}
 			}
 		</script>
 	)

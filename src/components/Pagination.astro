@@ -15,7 +15,7 @@ const pageHref = (page: number) => (page === 1 ? root : `${root}${page}/`);
 	lastPage > 1 && (
 		<nav class="mt-8 flex items-center justify-center gap-2" aria-label="Pagination">
 			{currentPage > 1 && (
-				<a href={pageHref(currentPage - 1)} class="btn btn-outline btn-sm min-h-11">
+				<a href={pageHref(currentPage - 1)} class="btn btn-outline btn-sm min-h-11 px-3.5" aria-label="Previous page">
 					Prev
 				</a>
 			)}
@@ -23,7 +23,8 @@ const pageHref = (page: number) => (page === 1 ? root : `${root}${page}/`);
 				{Array.from({ length: lastPage }, (_, i) => i + 1).map((page) => (
 					<a
 						href={pageHref(page)}
-						class={`join-item btn btn-sm ${page === currentPage ? 'btn-primary' : 'btn-outline'}`}
+						class={`join-item btn btn-sm min-h-11 min-w-11 ${page === currentPage ? 'btn-primary' : 'btn-outline'}`}
+						aria-label={`Page ${page}`}
 						aria-current={page === currentPage ? 'page' : undefined}
 					>
 						{page}
@@ -31,7 +32,7 @@ const pageHref = (page: number) => (page === 1 ? root : `${root}${page}/`);
 				))}
 			</div>
 			{currentPage < lastPage && (
-				<a href={pageHref(currentPage + 1)} class="btn btn-outline btn-sm min-h-11">
+				<a href={pageHref(currentPage + 1)} class="btn btn-outline btn-sm min-h-11 px-3.5" aria-label="Next page">
 					Next
 				</a>
 			)}

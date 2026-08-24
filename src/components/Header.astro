@@ -38,7 +38,13 @@ const currentPath = Astro.url.pathname;
 				</ul>
 			</nav>
 
-			<label for="mobile-nav" class="btn btn-ghost btn-square drawer-button lg:hidden" aria-label="Open menu">
+			<label
+				for="mobile-nav"
+				class="btn btn-ghost btn-square drawer-button lg:hidden min-h-11 min-w-11"
+				aria-label="Open navigation menu"
+				role="button"
+				tabindex="0"
+			>
 				<Icon name="lucide:menu" class="h-6 w-6 text-primary" />
 			</label>
 		</div>

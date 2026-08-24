@@ -6,7 +6,7 @@ import { Image } from 'astro:assets';
 import { getCollection } from 'astro:content';
 import { Icon } from 'astro-icon/components';
 
-import toronto from '../assets/images/hero/toronto.webp';
+import toronto from '../assets/images/hero/toronto-panorama.webp';
 import nyc from '../assets/images/hero/nyc.webp';
 import paris from '../assets/images/hero/paris.webp';
 import capetown from '../assets/images/hero/capetown.webp';
@@ -34,6 +34,8 @@ const latestArticles = articles.slice(0, 3);
 	title="MAAW LAW | International Business and Regulatory Law"
 	description="MAAW LAW is a boutique international business and regulatory law firm in Toronto and New York advising on the magic circle of international competition, foreign investment, and international trade."
 >
+	<h1 class="sr-only">MAAW LAW &ndash; International Business and Regulatory Law Firm</h1>
+
 	<!-- 1. Hero Slideshow -->
 	<Hero
 		variant="cycle"
@@ -57,7 +59,7 @@ const latestArticles = articles.slice(0, 3);
 
 				<div class="space-y-4">
 					<div>
-						<h1 class="section-title">ABOUT US</h1>
+						<h2 class="section-title">ABOUT US</h2>
 						<div class="section-title-line"></div>
 					</div>
 
@@ -66,12 +68,12 @@ const latestArticles = articles.slice(0, 3);
 					</p>
 
 					<div class="pt-3 flex flex-wrap gap-4 text-xs font-bold uppercase tracking-wider">
-						<a href="/about/" class="text-primary hover:underline flex items-center gap-1 transition-colors">
+						<a href="/about/" class="text-primary hover:underline flex items-center gap-1 transition-colors py-1">
 							<span>Read More About the Firm</span>
 							<Icon name="lucide:arrow-right" class="h-3.5 w-3.5" />
 						</a>
-						<span class="text-base-300">&bull;</span>
-						<a href="/people/" class="text-primary hover:underline flex items-center gap-1 transition-colors">
+						<span class="text-base-300 self-center" aria-hidden="true">&bull;</span>
+						<a href="/people/" class="text-primary hover:underline flex items-center gap-1 transition-colors py-1">
 							<span>Mark Warner Biography</span>
 							<Icon name="lucide:arrow-right" class="h-3.5 w-3.5" />
 						</a>
@@ -97,6 +99,7 @@ const latestArticles = articles.slice(0, 3);
 					target="_blank"
 					rel="noopener noreferrer"
 					class="text-white hover:text-accent transition-colors underline decoration-accent/60 underline-offset-4"
+					aria-label="Follow us @ maawlaw on Twitter / X (opens in a new tab)"
 				>
 					<em>Follow us @ maawlaw</em>
 				</a>
@@ -135,8 +138,8 @@ const latestArticles = articles.slice(0, 3);
 			</div>
 
 			<div class="mt-12 text-center">
-				<a href="/news/" class="btn btn-outline btn-primary rounded-sm px-6 text-xs font-bold tracking-wider uppercase">
-					View All News &rarr;
+				<a href="/news/" class="btn btn-outline btn-primary rounded-sm px-6 text-xs font-bold tracking-wider uppercase min-h-11 inline-flex items-center">
+					View All News <span aria-hidden="true">&rarr;</span>
 				</a>
 			</div>
 		</div>

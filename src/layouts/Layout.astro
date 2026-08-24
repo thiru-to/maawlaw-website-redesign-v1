@@ -45,7 +45,7 @@ const currentPath = Astro.url.pathname;
 			<input id="mobile-nav" type="checkbox" class="drawer-toggle" />
 			<div class="drawer-content flex min-h-screen flex-col">
 				<Header />
-				<main id="main" class="flex-1">
+				<main id="main" class="flex-1 focus:outline-none" tabindex="-1">
 					<slot />
 				</main>
 				<Footer />
@@ -58,7 +58,7 @@ const currentPath = Astro.url.pathname;
 							<a href="/" class="text-primary inline-flex" aria-label="MAAW LAW home">
 								<Logo class="h-10 w-auto text-primary" />
 							</a>
-							<label for="mobile-nav" class="btn btn-ghost btn-circle btn-sm" aria-label="Close menu">
+							<label for="mobile-nav" class="btn btn-ghost btn-circle btn-sm min-h-11 min-w-11" aria-label="Close menu" role="button" tabindex="0">
 								<Icon name="lucide:x" class="h-5 w-5" />
 							</label>
 						</div>
@@ -85,32 +85,55 @@ const currentPath = Astro.url.pathname;
 						</ul>
 
 						<div class="mt-8 pt-6 border-t border-base-200">
-							<a href="/contact/" class="btn btn-primary w-full text-xs font-semibold tracking-wider uppercase rounded-sm">
+							<a href="/contact/" class="btn btn-primary w-full text-xs font-semibold tracking-wider uppercase rounded-sm min-h-11">
 								Get In Touch
 							</a>
 						</div>
 					</div>
 
-					<div class="mt-8 pt-6 border-t border-base-200 space-y-4 text-xs text-base-content/70">
+					<div class="mt-8 pt-6 border-t border-base-200 space-y-4 text-xs text-base-content/80">
 						<div>
-							<p class="text-accent font-bold uppercase tracking-wider text-[10px] mb-1">Direct Contacts</p>
+							<p class="text-slate-600 font-bold uppercase tracking-wider text-[10px] mb-1">Direct Contacts</p>
 							<p class="font-medium text-base-content">Toronto: +1.416.274.5957</p>
 							<p class="font-medium text-base-content">New York: +1.917.445.5992</p>
 							<p class="text-primary font-medium mt-1">info@maawlaw.com</p>
 						</div>
 
 						<div class="flex gap-3 pt-2">
-							<a href="https://twitter.com/maawlaw" target="_blank" rel="noopener noreferrer" class="btn btn-circle btn-xs btn-outline" aria-label="X">
-								<Icon name="lucide:twitter" class="h-3 w-3" />
+							<a href="https://twitter.com/maawlaw" target="_blank" rel="noopener noreferrer" class="btn btn-circle btn-sm btn-outline min-h-10 min-w-10" aria-label="X / Twitter (opens in a new tab)">
+								<Icon name="lucide:twitter" class="h-4 w-4" />
 							</a>
-							<a href="https://ca.linkedin.com/pub/mark-warner/56/84/14a" target="_blank" rel="noopener noreferrer" class="btn btn-circle btn-xs btn-outline" aria-label="LinkedIn">
-								<Icon name="lucide:linkedin" class="h-3 w-3" />
+							<a href="https://ca.linkedin.com/pub/mark-warner/56/84/14a" target="_blank" rel="noopener noreferrer" class="btn btn-circle btn-sm btn-outline min-h-10 min-w-10" aria-label="LinkedIn (opens in a new tab)">
+								<Icon name="lucide:linkedin" class="h-4 w-4" />
 							</a>
 						</div>
 					</div>
 				</nav>
 			</div>
 		</div>
+		<script>
+			// Keyboard accessibility for mobile drawer
+			const drawerToggle = document.getElementById('mobile-nav') as HTMLInputElement | null;
+			if (drawerToggle) {
+				document.addEventListener('keydown', (event) => {
+					if (event.key === 'Escape' && drawerToggle.checked) {
+						drawerToggle.checked = false;
+						drawerToggle.focus();
+					}
+				});
+
+				// Enable Enter/Space activation on label role="button" elements
+				document.querySelectorAll('label[for="mobile-nav"][role="button"]').forEach((el) => {
+					el.addEventListener('keydown', (event) => {
+						const e = event as KeyboardEvent;
+						if (e.key === 'Enter' || e.key === ' ') {
+							e.preventDefault();
+							drawerToggle.checked = !drawerToggle.checked;
+						}
+					});
+				});
+			}
+		</script>
 	</body>
 </html>
 

@@ -17,7 +17,7 @@ import { Icon } from 'astro-icon/components';
 
 			<div class="space-y-8">
 				<div>
-					<h1 class="section-title">GET IN TOUCH</h1>
+					<h2 class="section-title">GET IN TOUCH</h2>
 					<div class="section-title-line mb-6"></div>
 					<p class="text-sm text-base-content/85 leading-relaxed">
 						MAAW is located in Toronto, Canada and New York, NY, providing international business and regulatory legal advisory.
@@ -27,10 +27,10 @@ import { Icon } from 'astro-icon/components';
 				<div class="space-y-6 text-sm text-[#555555]">
 					<!-- Toronto -->
 					<div class="space-y-1">
-						<h2 class="font-sans text-xs font-bold uppercase tracking-wider text-[#363636] flex items-center gap-2">
+						<h3 class="font-sans text-xs font-bold uppercase tracking-wider text-[#363636] flex items-center gap-2">
 							<Icon name="lucide:map-pin" class="h-4 w-4 text-primary" />
 							<span>Toronto Office</span>
-						</h2>
+						</h3>
 						<p class="pl-6 text-sm">
 							<a href="tel:+14162745957" class="text-[#555555] hover:text-primary transition-colors font-medium">+1.416.274.5957</a>
 						</p>
@@ -38,10 +38,10 @@ import { Icon } from 'astro-icon/components';
 
 					<!-- New York -->
 					<div class="space-y-1">
-						<h2 class="font-sans text-xs font-bold uppercase tracking-wider text-[#363636] flex items-center gap-2">
+						<h3 class="font-sans text-xs font-bold uppercase tracking-wider text-[#363636] flex items-center gap-2">
 							<Icon name="lucide:map-pin" class="h-4 w-4 text-primary" />
 							<span>New York Office</span>
-						</h2>
+						</h3>
 						<p class="pl-6 text-sm">
 							<a href="tel:+19174455992" class="text-[#555555] hover:text-primary transition-colors font-medium">+1.917.445.5992</a>
 						</p>
@@ -49,10 +49,10 @@ import { Icon } from 'astro-icon/components';
 
 					<!-- Email -->
 					<div class="space-y-1">
-						<h2 class="font-sans text-xs font-bold uppercase tracking-wider text-[#363636] flex items-center gap-2">
+						<h3 class="font-sans text-xs font-bold uppercase tracking-wider text-[#363636] flex items-center gap-2">
 							<Icon name="lucide:mail" class="h-4 w-4 text-primary" />
 							<span>Email</span>
-						</h2>
+						</h3>
 						<p class="pl-6 text-sm">
 							<a href="mailto:info@maawlaw.com" class="text-[#555555] hover:text-primary transition-colors font-medium">info@maawlaw.com</a>
 						</p>
@@ -60,17 +60,35 @@ import { Icon } from 'astro-icon/components';
 
 					<!-- Social -->
 					<div class="pt-4 border-t border-base-300 space-y-3">
-						<h2 class="font-sans text-xs font-bold uppercase tracking-wider text-[#363636]">
+						<h3 class="font-sans text-xs font-bold uppercase tracking-wider text-[#363636]">
 							Follow Us
-						</h2>
+						</h3>
 						<div class="flex flex-wrap gap-4 text-xs font-medium">
-							<a href="https://twitter.com/maawlaw" target="_blank" rel="noopener noreferrer" class="text-[#555555] hover:text-primary flex items-center gap-1.5 transition-colors">
+							<a
+								href="https://twitter.com/maawlaw"
+								target="_blank"
+								rel="noopener noreferrer"
+								class="text-[#555555] hover:text-primary flex items-center gap-1.5 transition-colors py-1"
+								aria-label="Twitter @maawlaw (opens in a new tab)"
+							>
 								<Icon name="lucide:twitter" class="h-4 w-4 text-primary" /> Twitter (@maawlaw)
 							</a>
-							<a href="https://ca.linkedin.com/pub/mark-warner/56/84/14a" target="_blank" rel="noopener noreferrer" class="text-[#555555] hover:text-primary flex items-center gap-1.5 transition-colors">
+							<a
+								href="https://ca.linkedin.com/pub/mark-warner/56/84/14a"
+								target="_blank"
+								rel="noopener noreferrer"
+								class="text-[#555555] hover:text-primary flex items-center gap-1.5 transition-colors py-1"
+								aria-label="Mark Warner on LinkedIn (opens in a new tab)"
+							>
 								<Icon name="lucide:linkedin" class="h-4 w-4 text-primary" /> LinkedIn
 							</a>
-							<a href="https://flip.it/0B14E" target="_blank" rel="noopener noreferrer" class="text-[#555555] hover:text-primary flex items-center gap-1.5 transition-colors">
+							<a
+								href="https://flip.it/0B14E"
+								target="_blank"
+								rel="noopener noreferrer"
+								class="text-[#555555] hover:text-primary flex items-center gap-1.5 transition-colors py-1"
+								aria-label="Mark Warner on Flipboard (opens in a new tab)"
+							>
 								<Icon name="lucide:rss" class="h-4 w-4 text-primary" /> Flipboard
 							</a>
 						</div>
