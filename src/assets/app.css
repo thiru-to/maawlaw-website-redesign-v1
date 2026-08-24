@@ -39,8 +39,11 @@
 }
 
 @theme {
-	--font-sans: "Montserrat Variable", ui-sans-serif, system-ui, sans-serif;
-	--font-serif: "Libre Baskerville", "Times New Roman", Times, serif;
+	/* Font-polish experiment: a softer humanist sans paired with a more
+	 * traditional Baskerville display face. The bundled fonts remain fallbacks
+	 * so the branch stays self-contained when system fonts are unavailable. */
+	--font-sans: "Avenir Next", "Montserrat Variable", ui-sans-serif, system-ui, sans-serif;
+	--font-serif: "Baskerville", "Libre Baskerville", "Times New Roman", Times, serif;
 }
 
 @layer base {
