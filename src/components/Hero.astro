@@ -11,9 +11,10 @@ interface Props {
 	titleAs?: 'h1' | 'p';
 	images: ImageMetadata[];
 	alts?: string[];
+	objectPositions?: string[];
 }
 
-const { variant, title, kicker, titleAs = 'h1', images, alts = [] } = Astro.props;
+const { variant, title, kicker, titleAs = 'h1', images, alts = [], objectPositions = [] } = Astro.props;
 const autoplayMs = 6000;
 const TitleTag = titleAs;
 ---
@@ -40,6 +41,7 @@ const TitleTag = titleAs;
 							sizes="100vw"
 							loading={i === 0 ? 'eager' : 'lazy'}
 							fetchpriority={i === 0 ? 'high' : 'auto'}
+							style={`object-position: ${objectPositions[i] ?? 'center'};`}
 							class="h-full w-full object-cover object-center"
 						/>
 					</figure>

@@ -5,7 +5,7 @@ import ArticleCard from '../components/ArticleCard.astro';
 import { Image } from 'astro:assets';
 import { getCollection } from 'astro:content';
 
-import toronto from '../assets/images/hero/toronto.webp';
+import toronto from '../assets/images/hero/toronto-panorama.jpg';
 import nyc from '../assets/images/hero/nyc.webp';
 import paris from '../assets/images/hero/paris.webp';
 import capetown from '../assets/images/hero/capetown.webp';
@@ -33,7 +33,7 @@ const latestArticles = articles.slice(0, 3);
 	title="MAAW LAW"
 	description="MAAW LAW is a boutique international business and regulatory law firm in Toronto, Canada and New York, NY advising on international competition, foreign investment, and international trade."
 >
-	<Hero variant="cycle" images={heroImages} alts={heroAlts} />
+	<Hero variant="cycle" images={heroImages} alts={heroAlts} objectPositions={['center 30%', 'center', 'center', 'center', 'center', 'center']} />
 
 	<section class="site-shell py-14 sm:py-16 md:py-20">
 		<div class="grid gap-10 md:grid-cols-[220px_1fr] md:items-start">
@@ -66,7 +66,7 @@ const latestArticles = articles.slice(0, 3);
 		<div class="site-shell py-14 sm:py-16 md:py-20">
 			<p class="text-accent mb-3 text-center text-xs font-semibold tracking-[0.28em] uppercase">Commentary</p>
 			<h2 class="font-serif mb-10 text-center text-3xl font-bold tracking-wide md:text-4xl">News</h2>
-			<div class="mx-auto max-w-3xl">
+			<div class="mx-auto w-full max-w-7xl">
 				{
 					latestArticles.map((article) => (
 						<ArticleCard

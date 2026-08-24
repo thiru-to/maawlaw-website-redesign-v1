@@ -39,6 +39,8 @@
 }
 
 @theme {
+	/* Match the website typography to the logo lockup: Montserrat for the
+	 * descriptor/navigation and Libre Baskerville for the wordmark/headings. */
 	--font-sans: "Montserrat Variable", ui-sans-serif, system-ui, sans-serif;
 	--font-serif: "Libre Baskerville", "Times New Roman", Times, serif;
 }
@@ -96,6 +98,7 @@
 
 	@media (min-width: 90rem) {
 		.site-shell {
+			/* Tailwind's 7xl token is 80rem; use it for large-screen shells. */
 			max-width: 80rem;
 			padding-inline: 2rem;
 		}

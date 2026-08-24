@@ -1,9 +1,8 @@
 ---
 import Layout from '../layouts/Layout.astro';
-import Hero from '../components/Hero.astro';
+import PageIntro from '../components/PageIntro.astro';
 import ContactForm from '../components/ContactForm.astro';
 import { Icon } from 'astro-icon/components';
-import heroImage from '../assets/images/hero/nyc.webp';
 
 const directionsUrl =
 	'https://www.google.com/maps/search/?api=1&query=' +
@@ -11,9 +10,9 @@ const directionsUrl =
 ---
 
 <Layout title="Contact" description="Get in touch with MAAW LAW in Toronto, Canada and New York, NY.">
-	<Hero variant="static" title="Contact" kicker="Toronto · New York" images={[heroImage]} alts={['New York City skyline at sunset']} />
+	<PageIntro title="Contact" kicker="Toronto · New York" />
 
-	<section class="mx-auto grid max-w-5xl gap-12 px-4 py-16 md:grid-cols-[minmax(0,1fr)_minmax(0,1.4fr)] md:px-6 md:py-20">
+	<section class="site-shell grid gap-12 py-16 md:grid-cols-[minmax(0,1fr)_minmax(0,1.4fr)] md:py-20">
 		<div>
 			<h2 class="font-serif mb-4 text-2xl font-bold">Contact information</h2>
 			<ul class="space-y-3 text-sm">

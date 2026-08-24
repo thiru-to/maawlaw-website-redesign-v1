@@ -1,19 +1,20 @@
 ---
 import Layout from '../layouts/Layout.astro';
-import Hero from '../components/Hero.astro';
+import PageIntro from '../components/PageIntro.astro';
 import { getCollection, render } from 'astro:content';
-import heroImage from '../assets/images/hero/chambers.webp';
 
 const [aboutEntry] = await getCollection('about');
 const { Content } = await render(aboutEntry);
 ---
 
 <Layout title="About" description={aboutEntry.data.description}>
-	<Hero variant="static" title="About" kicker="The firm" images={[heroImage]} alts={['Classical stone columns']} />
+	<PageIntro title="About" kicker="The firm" />
 
-	<section class="mx-auto max-w-3xl px-4 py-16 md:px-6 md:py-20">
-		<div class="prose prose-headings:font-serif prose-headings:font-bold prose-h2:mb-6 prose-h2:mt-14 first:prose-h2:mt-0 prose-p:leading-relaxed prose-p:text-base-content/80 max-w-none">
-			<Content />
+	<section class="site-shell py-16 md:py-20">
+		<div class="mx-auto w-full max-w-7xl">
+			<div class="prose prose-headings:font-serif prose-headings:font-bold prose-h2:mb-6 prose-h2:mt-14 first:prose-h2:mt-0 prose-p:leading-relaxed prose-p:text-base-content/80 max-w-none">
+				<Content />
+			</div>
 		</div>
 	</section>
 </Layout>

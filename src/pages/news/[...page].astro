@@ -1,11 +1,10 @@
 ---
 import type { GetStaticPaths } from 'astro';
 import Layout from '../../layouts/Layout.astro';
-import Hero from '../../components/Hero.astro';
+import PageIntro from '../../components/PageIntro.astro';
 import ArticleCard from '../../components/ArticleCard.astro';
 import Pagination from '../../components/Pagination.astro';
 import { getCollection } from 'astro:content';
-import heroImage from '../../assets/images/hero/chambers.webp';
 
 export const getStaticPaths = (async ({ paginate }) => {
 	const articles = (await getCollection('articles')).sort(
@@ -18,22 +17,24 @@ const { page } = Astro.props;
 ---
 
 <Layout title="News" description="Media interviews, commentary, and press mentions from MAAW LAW.">
-	<Hero variant="static" title="News" kicker="Commentary" images={[heroImage]} alts={['Classical stone columns']} />
+	<PageIntro title="News" kicker="Commentary" />
 
-	<section class="mx-auto max-w-3xl px-4 py-16 md:px-6 md:py-20">
-		{
-			page.data.map((article) => (
-				<ArticleCard
-					title={article.data.title}
-					date={article.data.date}
-					category={article.data.category}
-					excerpt={article.data.excerpt}
-					href={`/${article.id}/`}
-					heading="h2"
-				/>
-			))
-		}
+	<section class="site-shell py-16 md:py-20">
+		<div class="mx-auto w-full max-w-7xl">
+			{
+				page.data.map((article) => (
+					<ArticleCard
+						title={article.data.title}
+						date={article.data.date}
+						category={article.data.category}
+						excerpt={article.data.excerpt}
+						href={`/${article.id}/`}
+						heading="h2"
+					/>
+				))
+			}
 
-		<Pagination currentPage={page.currentPage} lastPage={page.lastPage} basePath="/news/" />
+			<Pagination currentPage={page.currentPage} lastPage={page.lastPage} basePath="/news/" />
+		</div>
 	</section>
 </Layout>
