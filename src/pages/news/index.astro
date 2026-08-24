@@ -181,6 +181,22 @@ const categories = [...definedCategories, ...extraCategories];
 		return matching;
 	}
 
+	function getPaginationItems(totalPages: number, activePage: number): (number | 'ellipsis')[] {
+		if (totalPages <= 7) {
+			return Array.from({ length: totalPages }, (_, i) => i + 1);
+		}
+
+		if (activePage <= 4) {
+			return [1, 2, 3, 4, 5, 'ellipsis', totalPages];
+		}
+
+		if (activePage >= totalPages - 3) {
+			return [1, 'ellipsis', totalPages - 4, totalPages - 3, totalPages - 2, totalPages - 1, totalPages];
+		}
+
+		return [1, 'ellipsis', activePage - 1, activePage, activePage + 1, 'ellipsis', totalPages];
+	}
+
 	function renderPagination(totalPages: number, activePage: number) {
 		if (!paginationPages || !paginationContainer) return;
 
@@ -202,22 +218,32 @@ const categories = [...definedCategories, ...extraCategories];
 			nextBtn.setAttribute('aria-disabled', String(activePage >= totalPages));
 		}
 
-		for (let p = 1; p <= totalPages; p++) {
-			const pageBtn = document.createElement('button');
-			pageBtn.type = 'button';
-			pageBtn.textContent = String(p);
-			pageBtn.className = `join-item btn btn-sm min-h-11 min-w-11 cursor-pointer ${
-				p === activePage ? 'btn-primary' : 'btn-outline'
-			}`;
-			pageBtn.setAttribute('aria-label', `Page ${p}`);
-			if (p === activePage) {
-				pageBtn.setAttribute('aria-current', 'page');
+		const paginationItems = getPaginationItems(totalPages, activePage);
+		paginationItems.forEach((item) => {
+			if (item === 'ellipsis') {
+				const ellipsisSpan = document.createElement('span');
+				ellipsisSpan.textContent = '...';
+				ellipsisSpan.className =
+					'join-item btn btn-sm min-h-11 min-w-11 btn-disabled bg-base-100 text-[#777777] border-base-300 flex items-center justify-center cursor-default select-none pointer-events-none';
+				ellipsisSpan.setAttribute('aria-hidden', 'true');
+				paginationPages.appendChild(ellipsisSpan);
+			} else {
+				const pageBtn = document.createElement('button');
+				pageBtn.type = 'button';
+				pageBtn.textContent = String(item);
+				pageBtn.className = `join-item btn btn-sm min-h-11 min-w-11 cursor-pointer ${
+					item === activePage ? 'btn-primary' : 'btn-outline'
+				}`;
+				pageBtn.setAttribute('aria-label', `Page ${item}`);
+				if (item === activePage) {
+					pageBtn.setAttribute('aria-current', 'page');
+				}
+				pageBtn.addEventListener('click', () => {
+					goToPage(item, true);
+				});
+				paginationPages.appendChild(pageBtn);
 			}
-			pageBtn.addEventListener('click', () => {
-				goToPage(p, true);
-			});
-			paginationPages.appendChild(pageBtn);
-		}
+		});
 	}
 
 	function updateView(updateUrl = true, shouldScroll = false) {
